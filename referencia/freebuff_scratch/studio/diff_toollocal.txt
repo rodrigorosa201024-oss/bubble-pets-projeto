@@ -1,0 +1,101 @@
+--- 
++++ 
+@@ -25,5 +25,9 @@
+ local pressActive = false  -- true enquanto o botão está premido
+-local sessionStart = nil   -- os.clock() do início do sopro (o mesmo relógio do marcador)
++local sessionStart = nil   -- timestamp sincronizado do servidor no início do sopro
+ local activeBubble = nil   -- controller da bolha (.pop() rebenta onde estiver)
+-local cooldownUntil = 0    -- não aceita novo sopro antes disto
++local startBlow -- forward declaration para retomar assim que o release terminar
++local releasePending = false -- serializa release -> próximo prepare, sem cooldown
++local queuedStart = false
++local startRequestPending = false
++local blowToken = 0        -- invalida o limite de segurança quando a bolha acaba
+ 
+@@ -31,2 +35,3 @@
+ local function finishBubble()
++	blowToken += 1 -- cancela o limite de segurança deste sopro
+ 	local bubble = activeBubble
+@@ -34,3 +39,6 @@
+ 
+-	local elapsed = sessionStart and (os.clock() - sessionStart) or 0
++	-- Avalia o último tempo efetivamente mostrado no frame, não um tempo mais
++	-- recente que a bolha ainda não teve oportunidade de desenhar.
++	local elapsed = sessionStart and PrecisionUI.getDisplayedElapsed() or 0
++	local rimProgressOffset = sessionStart and PrecisionUI.getRimProgressOffset() or 0
+ 	local hadSession = sessionStart ~= nil
+@@ -38,3 +46,2 @@
+ 	holding = false
+-	cooldownUntil = os.clock() + BlowConfig.BLOW_COOLDOWN
+ 
+@@ -50,9 +57,20 @@
+ 
+-	-- o servidor mede a precisão com o MESMO tempo que animou o marcador
++	-- o servidor mede a precisão com o mesmo relógio que animou o enchimento
++	releasePending = true
+ 	task.spawn(function()
+ 		local ok, result = pcall(function()
+-			return releaseFunction:InvokeServer(elapsed)
++			return releaseFunction:InvokeServer(elapsed, rimProgressOffset)
+ 		end)
++		releasePending = false
+ 		if ok and typeof(result) == "table" then
+ 			PrecisionUI.showResult(result.quality)
++		end
++
++		-- Se o jogador já começou a segurar outra vez enquanto o release
++		-- estava a chegar ao servidor, inicia-a assim que a sessão anterior fechar.
++		if queuedStart and pressActive then
++			queuedStart = false
++			task.defer(startBlow)
++		else
++			queuedStart = false
+ 		end
+@@ -62,6 +80,11 @@
+ -- Premir: a bolha começa a crescer JÁ (o servidor sorteia antecipadamente).
+-local function startBlow()
+-	if holding or os.clock() < cooldownUntil then return end
++startBlow = function()
+ 	pressActive = true
++	if holding or startRequestPending then return end
++	if releasePending then
++		queuedStart = true
++		return
++	end
+ 
++	startRequestPending = true
+ 	local ok, config = pcall(function()
+@@ -69,4 +92,5 @@
+ 	end)
++	startRequestPending = false
+ 	if not ok or typeof(config) ~= "table" then
+-		return -- o servidor recusou (troca pendente, cooldown, sem personagem...)
++		return -- o servidor recusou (troca pendente, sem personagem...)
+ 	end
+@@ -74,3 +98,3 @@
+ 	holding = true
+-	sessionStart = os.clock()
++	sessionStart = config.startedAt or workspace:GetServerTimeNow()
+ 	PrecisionUI.beginSession(config)
+@@ -83,6 +107,18 @@
+ 
+-	activeBubble = BubbleFX.spawnBubble(tip, config.visual, BlowConfig.GROW_TIME,
+-		finishBubble, -- a bolha chegou ao tamanho máximo: rebenta sozinha
+-		finishBubble  -- a palhinha desapareceu a meio: entrega à mesma
++	activeBubble = BubbleFX.spawnBubble(tip, config.visual, 1 / config.speed,
++		nil,          -- a bolha NUNCA rebenta sozinha: só quando o jogador larga
++		finishBubble, -- a palhinha desapareceu a meio: entrega à mesma
++		false,
++		config.startedAt
+ 	)
++
++	-- limite de segurança: se o jogador segurar para sempre sem largar,
++	-- o sopro acaba sozinho (o servidor faz o mesmo)
++	blowToken += 1
++	local myToken = blowToken
++	task.delay(BlowConfig.SESSION_TIMEOUT + 0.1, function()
++		if myToken == blowToken and (holding or activeBubble) then
++			finishBubble()
++		end
++	end)
+ end

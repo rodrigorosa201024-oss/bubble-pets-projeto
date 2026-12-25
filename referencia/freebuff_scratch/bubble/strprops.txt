@@ -1,0 +1,1858 @@
+
+=== AnimationRigData . AttributesSerialize (2 values)
+  [0] ''
+  [1] ''
+
+=== AnimationRigData . Generic (2 values)
+  [0] '\x03\x00\x00\x00�̬?\x02\x00�@\x00\x00�@�\x08�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+  [1] '\x03\x00\x00\x00�̬?\x02\x00�@\x00\x00�@�\x08�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+=== AnimationRigData . Name (2 values)
+  [0] 'DummyAnimationRigData'
+  [1] 'DummyAnimationRigData'
+
+=== AnimationRigData . SerializedOverrides (2 values)
+  [0] ''
+  [1] ''
+
+=== AnimationRigData . label (2 values)
+  [0] '\x02\x00\x00\x00?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x00\x00\x0b\x00\x00\x00\x0c\x00\x00\x00\r\x00\x00\x00\x0e\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x10\x00\x00\x00\x11\x00\x00\x00\x12\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x14\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x03\x00\x00\x00\x04\x00\x00\x00\x05\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x07\x00\x00\x00\x08\x00\x00\x00\t\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+  [1] '\x02\x00\x00\x00?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x00\x00\x0b\x00\x00\x00\x0c\x00\x00\x00\r\x00\x00\x00\x0e\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x10\x00\x00\x00\x11\x00\x00\x00\x12\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x14\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x03\x00\x00\x00\x04\x00\x00\x00\x05\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x07\x00\x00\x00\x08\x00\x00\x00\t\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+=== AnimationRigData . name (2 values)
+  [0] '\x01\x00\x00\x00?\x00\x00\x00\x00\x00\x00\x00\x10\x00\x00\x00\x00\x00\x00\x00\n\x00\x00\x00\n\x00\x00\x00\x0c\x00\x00\x00\x0c\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\r\x00\x00\x00\r\x00\x00\x00\t\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x04\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x0c\x00\x00\x00\x0c\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\r\x00\x00\x00\r\x00\x00\x00\t\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00HumanoidRootPartLowerTorsoUpperTorsoLeft...<434 bytes>'
+  [1] '\x01\x00\x00\x00?\x00\x00\x00\x00\x00\x00\x00\x10\x00\x00\x00\x00\x00\x00\x00\n\x00\x00\x00\n\x00\x00\x00\x0c\x00\x00\x00\x0c\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\r\x00\x00\x00\r\x00\x00\x00\t\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x04\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x0c\x00\x00\x00\x0c\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\r\x00\x00\x00\r\x00\x00\x00\t\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00HumanoidRootPartLowerTorsoUpperTorsoLeft...<434 bytes>'
+
+=== AnimationRigData . parent (2 values)
+  [0] '\x01\x00\x00\x00?\x00\x00\x00\x00\x00\x01\x00\x00\x00\x02\x00\x04\x00\x05\x00\x06\x00\x07\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x05\x00\x10\x00\x11\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x05\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x04\x00)\x00*\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x04\x001\x002\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+  [1] '\x01\x00\x00\x00?\x00\x00\x00\x00\x00\x01\x00\x00\x00\x02\x00\x04\x00\x05\x00\x06\x00\x07\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x05\x00\x10\x00\x11\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x05\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x04\x00)\x00*\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x04\x001\x002\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+=== AnimationRigData . postTransform (2 values)
+  [0] '\x02\x00\x00\x00?\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?...<3032 bytes>'
+  [1] '\x02\x00\x00\x00?\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?...<3032 bytes>'
+
+=== AnimationRigData . preTransform (2 values)
+  [0] '\x02\x00\x00\x00?\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00���>퀴\x1f\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?p���\x00\x00�?\x00\x00\x00\x00\x00\x00�?\x00\x00...<3032 bytes>'
+  [1] '\x02\x00\x00\x00?\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00���>퀴\x1f\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?p���\x00\x00�?\x00\x00\x00\x00\x00\x00�?\x00\x00...<3032 bytes>'
+
+=== AnimationRigData . transform (2 values)
+  [0] '\x02\x00\x00\x00?\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00��\x06>��}?\x00\x00\x00\x00��}���\x06>\x00\x00\x00�\x00\x00\x00�\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?...<3032 bytes>'
+  [1] '\x02\x00\x00\x00?\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00��\x06>��}?\x00\x00\x00\x00��}���\x06>\x00\x00\x00�\x00\x00\x00�\x00\x00\x00\x00\x00\x00�?\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00�?...<3032 bytes>'
+
+=== Animator . AttributesSerialize (1 values)
+  [0] ''
+
+=== Animator . Name (1 values)
+  [0] 'Animator'
+
+=== Animator . SerializedOverrides (1 values)
+  [0] ''
+
+=== AssetService . AttributesSerialize (1 values)
+  [0] ''
+
+=== AssetService . Name (1 values)
+  [0] 'AssetService'
+
+=== AssetService . SerializedOverrides (1 values)
+  [0] ''
+
+=== Attachment . AttributesSerialize (47 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+  [15] ''
+  [16] ''
+  [17] ''
+  [18] ''
+  [19] ''
+  [20] ''
+  [21] ''
+  [22] ''
+  [23] ''
+  [24] ''
+  [25] ''
+  [26] ''
+  [27] ''
+  [28] ''
+  [29] ''
+  [30] ''
+  [31] ''
+  [32] ''
+  [33] ''
+  [34] ''
+  [35] ''
+  [36] ''
+  [37] ''
+  [38] ''
+  [39] ''
+  [40] ''
+  [41] ''
+  [42] ''
+  [43] ''
+  [44] ''
+  [45] ''
+  [46] ''
+
+=== Attachment . Name (47 values)
+  [0] 'RootRigAttachment'
+  [1] 'LeftWristRigAttachment'
+  [2] 'LeftGripAttachment'
+  [3] 'LeftElbowRigAttachment'
+  [4] 'LeftWristRigAttachment'
+  [5] 'LeftShoulderRigAttachment'
+  [6] 'LeftElbowRigAttachment'
+  [7] 'LeftShoulderAttachment'
+  [8] 'RightWristRigAttachment'
+  [9] 'RightGripAttachment'
+  [10] 'RightElbowRigAttachment'
+  [11] 'RightWristRigAttachment'
+  [12] 'RightShoulderRigAttachment'
+  [13] 'RightElbowRigAttachment'
+  [14] 'RightShoulderAttachment'
+  [15] 'WaistRigAttachment'
+  [16] 'NeckRigAttachment'
+  [17] 'LeftShoulderRigAttachment'
+  [18] 'RightShoulderRigAttachment'
+  [19] 'BodyFrontAttachment'
+  [20] 'BodyBackAttachment'
+  [21] 'LeftCollarAttachment'
+  [22] 'RightCollarAttachment'
+  [23] 'NeckAttachment'
+  [24] 'LeftAnkleRigAttachment'
+  [25] 'LeftKneeRigAttachment'
+  [26] 'LeftAnkleRigAttachment'
+  [27] 'LeftHipRigAttachment'
+  [28] 'LeftKneeRigAttachment'
+  [29] 'RightAnkleRigAttachment'
+  [30] 'RightKneeRigAttachment'
+  [31] 'RightAnkleRigAttachment'
+  [32] 'RightHipRigAttachment'
+  [33] 'RightKneeRigAttachment'
+  [34] 'RootRigAttachment'
+  [35] 'WaistRigAttachment'
+  [36] 'LeftHipRigAttachment'
+  [37] 'RightHipRigAttachment'
+  [38] 'WaistCenterAttachment'
+  [39] 'WaistFrontAttachment'
+  [40] 'WaistBackAttachment'
+  [41] 'FaceCenterAttachment'
+  [42] 'FaceFrontAttachment'
+  [43] 'HairAttachment'
+  [44] 'HatAttachment'
+  [45] 'NeckRigAttachment'
+  [46] 'BubbleTip'
+
+=== Attachment . SerializedOverrides (47 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+  [15] ''
+  [16] ''
+  [17] ''
+  [18] ''
+  [19] ''
+  [20] ''
+  [21] ''
+  [22] ''
+  [23] ''
+  [24] ''
+  [25] ''
+  [26] ''
+  [27] ''
+  [28] ''
+  [29] ''
+  [30] ''
+  [31] ''
+  [32] ''
+  [33] ''
+  [34] ''
+  [35] ''
+  [36] ''
+  [37] ''
+  [38] ''
+  [39] ''
+  [40] ''
+  [41] ''
+  [42] ''
+  [43] ''
+  [44] ''
+  [45] ''
+  [46] ''
+
+=== AvatarAbilityRules . AttributesSerialize (1 values)
+  [0] ''
+
+=== AvatarAbilityRules . Name (1 values)
+  [0] 'AvatarAbilityRules'
+
+=== AvatarAbilityRules . SerializedOverrides (1 values)
+  [0] ''
+
+=== AvatarAccessoryRules . AttributesSerialize (1 values)
+  [0] ''
+
+=== AvatarAccessoryRules . Name (1 values)
+  [0] 'AvatarAccessoryRules'
+
+=== AvatarAccessoryRules . SerializedOverrides (1 values)
+  [0] ''
+
+=== AvatarAnimationRules . AttributesSerialize (1 values)
+  [0] ''
+
+=== AvatarAnimationRules . Name (1 values)
+  [0] 'AvatarAnimationRules'
+
+=== AvatarAnimationRules . SerializedOverrides (1 values)
+  [0] ''
+
+=== AvatarBodyRules . AttributesSerialize (1 values)
+  [0] ''
+
+=== AvatarBodyRules . Name (1 values)
+  [0] 'AvatarBodyRules'
+
+=== AvatarBodyRules . SerializedOverrides (1 values)
+  [0] ''
+
+=== AvatarClothingRules . AttributesSerialize (1 values)
+  [0] ''
+
+=== AvatarClothingRules . Name (1 values)
+  [0] 'AvatarClothingRules'
+
+=== AvatarClothingRules . SerializedOverrides (1 values)
+  [0] ''
+
+=== AvatarCollisionRules . AttributesSerialize (1 values)
+  [0] ''
+
+=== AvatarCollisionRules . Name (1 values)
+  [0] 'AvatarCollisionRules'
+
+=== AvatarCollisionRules . SerializedOverrides (1 values)
+  [0] ''
+
+=== AvatarRules . AttributesSerialize (1 values)
+  [0] ''
+
+=== AvatarRules . Name (1 values)
+  [0] 'DefaultAvatarRules'
+
+=== AvatarRules . SerializedOverrides (1 values)
+  [0] ''
+
+=== AvatarSettings . AttributesSerialize (1 values)
+  [0] ''
+
+=== AvatarSettings . Name (1 values)
+  [0] 'AvatarSettings'
+
+=== AvatarSettings . SerializedOverrides (1 values)
+  [0] ''
+
+=== BubbleChatConfiguration . AdorneeName (1 values)
+  [0] 'HumanoidRootPart'
+
+=== BubbleChatConfiguration . AttributesSerialize (1 values)
+  [0] ''
+
+=== BubbleChatConfiguration . Name (1 values)
+  [0] 'BubbleChatConfiguration'
+
+=== BubbleChatConfiguration . SerializedOverrides (1 values)
+  [0] ''
+
+=== CSGDictionaryService . AttributesSerialize (1 values)
+  [0] ''
+
+=== CSGDictionaryService . Name (1 values)
+  [0] 'CSGDictionaryService'
+
+=== CSGDictionaryService . SerializedOverrides (1 values)
+  [0] ''
+
+=== Camera . AttributesSerialize (1 values)
+  [0] ''
+
+=== Camera . Name (1 values)
+  [0] 'Camera'
+
+=== Camera . SerializedOverrides (1 values)
+  [0] ''
+
+=== ChannelTabsConfiguration . AttributesSerialize (1 values)
+  [0] ''
+
+=== ChannelTabsConfiguration . Name (1 values)
+  [0] 'ChannelTabsConfiguration'
+
+=== ChannelTabsConfiguration . SerializedOverrides (1 values)
+  [0] ''
+
+=== Chat . AttributesSerialize (1 values)
+  [0] ''
+
+=== Chat . Name (1 values)
+  [0] 'Chat'
+
+=== Chat . SerializedOverrides (1 values)
+  [0] ''
+
+=== ChatInputBarConfiguration . AttributesSerialize (1 values)
+  [0] ''
+
+=== ChatInputBarConfiguration . Name (1 values)
+  [0] 'ChatInputBarConfiguration'
+
+=== ChatInputBarConfiguration . SerializedOverrides (1 values)
+  [0] ''
+
+=== ChatWindowConfiguration . AttributesSerialize (1 values)
+  [0] ''
+
+=== ChatWindowConfiguration . Name (1 values)
+  [0] 'ChatWindowConfiguration'
+
+=== ChatWindowConfiguration . SerializedOverrides (1 values)
+  [0] ''
+
+=== CollectionService . AttributesSerialize (1 values)
+  [0] ''
+
+=== CollectionService . Name (1 values)
+  [0] 'CollectionService'
+
+=== CollectionService . SerializedOverrides (1 values)
+  [0] ''
+
+=== ContextActionService . AttributesSerialize (1 values)
+  [0] ''
+
+=== ContextActionService . Name (1 values)
+  [0] 'ContextActionService'
+
+=== ContextActionService . SerializedOverrides (1 values)
+  [0] ''
+
+=== CookiesService . AttributesSerialize (1 values)
+  [0] ''
+
+=== CookiesService . Name (1 values)
+  [0] 'CookiesService'
+
+=== CookiesService . SerializedOverrides (1 values)
+  [0] ''
+
+=== Debris . AttributesSerialize (1 values)
+  [0] ''
+
+=== Debris . Name (1 values)
+  [0] 'Debris'
+
+=== Debris . SerializedOverrides (1 values)
+  [0] ''
+
+=== Decal . AttributesSerialize (2 values)
+  [0] ''
+  [1] ''
+
+=== Decal . MetalnessMap (2 values)
+  [0] ''
+  [1] ''
+
+=== Decal . Name (2 values)
+  [0] 'face'
+  [1] 'face'
+
+=== Decal . NormalMap (2 values)
+  [0] ''
+  [1] ''
+
+=== Decal . RoughnessMap (2 values)
+  [0] ''
+  [1] ''
+
+=== Decal . SerializedOverrides (2 values)
+  [0] ''
+  [1] ''
+
+=== Decal . Texture (2 values)
+  [0] 'rbxasset://textures/face.png'
+  [1] 'rbxasset://textures/face.png'
+
+=== Decal . TexturePack (2 values)
+  [0] ''
+  [1] ''
+
+=== Decal . TexturePackMetadata (2 values)
+  [0] ''
+  [1] ''
+
+=== Folder . AttributesSerialize (3 values)
+  [0] ''
+  [1] ''
+  [2] ''
+
+=== Folder . Name (3 values)
+  [0] 'PetModels'
+  [1] 'Catalog'
+  [2] 'Marketplace'
+
+=== Folder . SerializedOverrides (3 values)
+  [0] ''
+  [1] ''
+  [2] ''
+
+=== GamePassService . AttributesSerialize (1 values)
+  [0] ''
+
+=== GamePassService . Name (1 values)
+  [0] 'GamePassService'
+
+=== GamePassService . SerializedOverrides (1 values)
+  [0] ''
+
+=== GuidRegistryService . AttributesSerialize (1 values)
+  [0] ''
+
+=== GuidRegistryService . Name (1 values)
+  [0] 'GuidRegistryService'
+
+=== GuidRegistryService . SerializedOverrides (1 values)
+  [0] ''
+
+=== HttpService . AttributesSerialize (1 values)
+  [0] ''
+
+=== HttpService . Name (1 values)
+  [0] 'HttpService'
+
+=== HttpService . SerializedOverrides (1 values)
+  [0] ''
+
+=== Humanoid . AttributesSerialize (1 values)
+  [0] ''
+
+=== Humanoid . DisplayName (1 values)
+  [0] ''
+
+=== Humanoid . Name (1 values)
+  [0] 'Humanoid'
+
+=== Humanoid . SerializedOverrides (1 values)
+  [0] ''
+
+=== ImageLabel . AttributesSerialize (1 values)
+  [0] ''
+
+=== ImageLabel . Image (1 values)
+  [0] ''
+
+=== ImageLabel . Name (1 values)
+  [0] 'ImageLabel'
+
+=== ImageLabel . SerializedOverrides (1 values)
+  [0] ''
+
+=== InsertService . AttributesSerialize (1 values)
+  [0] ''
+
+=== InsertService . Name (1 values)
+  [0] 'InsertService'
+
+=== InsertService . SerializedOverrides (1 values)
+  [0] ''
+
+=== Instance . AttributesSerialize (5 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+
+=== Instance . Name (5 values)
+  [0] 'FilteredSelection'
+  [1] 'FilteredSelection'
+  [2] 'FilteredSelection'
+  [3] 'FilteredSelection'
+  [4] 'FilteredSelection'
+
+=== Instance . SerializedOverrides (5 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+
+=== Keyframe . AttributesSerialize (7 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+
+=== Keyframe . Name (7 values)
+  [0] 'Keyframe'
+  [1] 'Keyframe'
+  [2] 'Keyframe'
+  [3] 'Keyframe'
+  [4] 'Keyframe'
+  [5] 'Keyframe'
+  [6] 'Keyframe'
+
+=== Keyframe . SerializedOverrides (7 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+
+=== KeyframeSequence . AttributesSerialize (2 values)
+  [0] ''
+  [1] ''
+
+=== KeyframeSequence . GuidBinaryString (2 values)
+  [0] '������CB�)�\n�6Ъ'
+  [1] '������CB�)�\n�6Ъ'
+
+=== KeyframeSequence . Name (2 values)
+  [0] 'Automatic Save'
+  [1] 'Animação Palhinha'
+
+=== KeyframeSequence . SerializedOverrides (2 values)
+  [0] ''
+  [1] ''
+
+=== Lighting . AttributesSerialize (1 values)
+  [0] '\x02\x00\x00\x00&\x00\x00\x00RBX_LightingTechnologyUnifiedMigration\x03\x01 \x00\x00\x00RBX_OriginalTechnologyOnFileLoad\x04\x03\x00\x00\x00'
+
+=== Lighting . Name (1 values)
+  [0] 'Lighting'
+
+=== Lighting . SerializedOverrides (1 values)
+  [0] ''
+
+=== Lighting . TimeOfDay (1 values)
+  [0] '14:00:00'
+
+=== LocalScript . AttributesSerialize (5 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+
+=== LocalScript . LinkedSource (5 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+
+=== LocalScript . Name (5 values)
+  [0] 'BubbleViewer'
+  [1] 'PetClient'
+  [2] 'InventoryController'
+  [3] 'StreakHUD'
+  [4] 'LocalScript'
+
+=== LocalScript . ScriptGuid (5 values)
+  [0] '{7AEF3515-7D22-4412-AC94-1A0B08F7CFD7}'
+  [1] '{0DB2D9AE-A68F-4319-9CA2-58E0D0DD5E06}'
+  [2] '{7012C577-1CA9-4DC1-8AA1-C0051A9A2D6D}'
+  [3] '{57F94763-E479-47DA-B5A8-0E1CE906046B}'
+  [4] '{B7FB301D-EEB0-4C64-AC1D-DDF7BB17A7E9}'
+
+=== LocalScript . SerializedOverrides (5 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+
+=== LocalScript . Source (5 values)
+  [0] 'local ReplicatedStorage = game:GetService("ReplicatedStorage")\n\nlocal BubbleFX = require(ReplicatedStorage:WaitForChild("BubbleFX"))\nlocal showEvent = ReplicatedStorage:WaitForChild("BubbleShow")\n\nshowEvent.OnClientEvent:Connect(function(otherPlayer, visual)\n\tif typeof(otherPlayer) ~= "Instance" or ...<862 bytes>'
+  [1] 'local Players = game:GetService("Players")\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\nlocal RunService = game:GetService("RunService")\n\nlocal PetUtil = require(ReplicatedStorage:WaitForChild("PetUtil"))\nlocal PetConfig = require(ReplicatedStorage:WaitForChild("PetConfig"))\nlocal ...<5603 bytes>'
+  [2] 'local Players = game:GetService("Players")\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\nlocal RunService = game:GetService("RunService")\nlocal HttpService = game:GetService("HttpService")\nlocal TweenService = game:GetService("TweenService")\n\nlocal UIStyle = require(ReplicatedStorag...<32825 bytes>'
+  [3] 'local Players = game:GetService("Players")\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\nlocal RunService = game:GetService("RunService")\nlocal TweenService = game:GetService("TweenService")\nlocal Debris = game:GetService("Debris")\n\nlocal UIStyle = require(ReplicatedStorage:WaitForC...<10885 bytes>'
+  [4] 'local tool = script.Parent\nlocal handle = tool:WaitForChild("Handle")\nlocal tip = handle:WaitForChild("BubbleTip")\n\nlocal RunService = game:GetService("RunService")\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\n\nlocal BubbleFX = require(ReplicatedStorage:WaitForChild("BubbleFX"))\nlo...<4775 bytes>'
+
+=== LocalizationService . AttributesSerialize (1 values)
+  [0] ''
+
+=== LocalizationService . Name (1 values)
+  [0] 'LocalizationService'
+
+=== LocalizationService . SerializedOverrides (1 values)
+  [0] ''
+
+=== LodDataService . AttributesSerialize (1 values)
+  [0] ''
+
+=== LodDataService . Name (1 values)
+  [0] 'Instance'
+
+=== LodDataService . SerializedOverrides (1 values)
+  [0] ''
+
+=== LuaWebService . AttributesSerialize (1 values)
+  [0] ''
+
+=== LuaWebService . Name (1 values)
+  [0] 'LuaWebService'
+
+=== LuaWebService . SerializedOverrides (1 values)
+  [0] ''
+
+=== MaterialService . AsphaltName (1 values)
+  [0] 'Asphalt'
+
+=== MaterialService . AttributesSerialize (1 values)
+  [0] ''
+
+=== MaterialService . BasaltName (1 values)
+  [0] 'Basalt'
+
+=== MaterialService . BrickName (1 values)
+  [0] 'Brick'
+
+=== MaterialService . CardboardName (1 values)
+  [0] 'Cardboard'
+
+=== MaterialService . CarpetName (1 values)
+  [0] 'Carpet'
+
+=== MaterialService . CeramicTilesName (1 values)
+  [0] 'CeramicTiles'
+
+=== MaterialService . ClayRoofTilesName (1 values)
+  [0] 'ClayRoofTiles'
+
+=== MaterialService . CobblestoneName (1 values)
+  [0] 'Cobblestone'
+
+=== MaterialService . ConcreteName (1 values)
+  [0] 'Concrete'
+
+=== MaterialService . CorrodedMetalName (1 values)
+  [0] 'CorrodedMetal'
+
+=== MaterialService . CrackedLavaName (1 values)
+  [0] 'CrackedLava'
+
+=== MaterialService . DiamondPlateName (1 values)
+  [0] 'DiamondPlate'
+
+=== MaterialService . FabricName (1 values)
+  [0] 'Fabric'
+
+=== MaterialService . FoilName (1 values)
+  [0] 'Foil'
+
+=== MaterialService . GlacierName (1 values)
+  [0] 'Glacier'
+
+=== MaterialService . GraniteName (1 values)
+  [0] 'Granite'
+
+=== MaterialService . GrassName (1 values)
+  [0] 'Grass'
+
+=== MaterialService . GroundName (1 values)
+  [0] 'Ground'
+
+=== MaterialService . IceName (1 values)
+  [0] 'Ice'
+
+=== MaterialService . LeafyGrassName (1 values)
+  [0] 'LeafyGrass'
+
+=== MaterialService . LeatherName (1 values)
+  [0] 'Leather'
+
+=== MaterialService . LimestoneName (1 values)
+  [0] 'Limestone'
+
+=== MaterialService . MarbleName (1 values)
+  [0] 'Marble'
+
+=== MaterialService . MetalName (1 values)
+  [0] 'Metal'
+
+=== MaterialService . MudName (1 values)
+  [0] 'Mud'
+
+=== MaterialService . Name (1 values)
+  [0] 'MaterialService'
+
+=== MaterialService . PavementName (1 values)
+  [0] 'Pavement'
+
+=== MaterialService . PebbleName (1 values)
+  [0] 'Pebble'
+
+=== MaterialService . PlasterName (1 values)
+  [0] 'Plaster'
+
+=== MaterialService . PlasticName (1 values)
+  [0] 'Plastic'
+
+=== MaterialService . RockName (1 values)
+  [0] 'Rock'
+
+=== MaterialService . RoofShinglesName (1 values)
+  [0] 'RoofShingles'
+
+=== MaterialService . RubberName (1 values)
+  [0] 'Rubber'
+
+=== MaterialService . SaltName (1 values)
+  [0] 'Salt'
+
+=== MaterialService . SandName (1 values)
+  [0] 'Sand'
+
+=== MaterialService . SandstoneName (1 values)
+  [0] 'Sandstone'
+
+=== MaterialService . SerializedOverrides (1 values)
+  [0] ''
+
+=== MaterialService . SlateName (1 values)
+  [0] 'Slate'
+
+=== MaterialService . SmoothPlasticName (1 values)
+  [0] 'SmoothPlastic'
+
+=== MaterialService . SnowName (1 values)
+  [0] 'Snow'
+
+=== MaterialService . WoodName (1 values)
+  [0] 'Wood'
+
+=== MaterialService . WoodPlanksName (1 values)
+  [0] 'WoodPlanks'
+
+=== MeshPart . AttributesSerialize (16 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+  [15] ''
+
+=== MeshPart . CollisionGroup (16 values)
+  [0] 'Default'
+  [1] 'Default'
+  [2] 'Default'
+  [3] 'Default'
+  [4] 'Default'
+  [5] 'Default'
+  [6] 'Default'
+  [7] 'Default'
+  [8] 'Default'
+  [9] 'Default'
+  [10] 'Default'
+  [11] 'Default'
+  [12] 'Default'
+  [13] 'Default'
+  [14] 'Default'
+  [15] 'Default'
+
+=== MeshPart . MaterialVariantSerialized (16 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+  [15] ''
+
+=== MeshPart . MeshId (16 values)
+  [0] 'http://www.roblox.com/asset/?id=532219986'
+  [1] 'http://www.roblox.com/asset/?id=532219991'
+  [2] 'http://www.roblox.com/asset/?id=532219996'
+  [3] 'http://www.roblox.com/asset/?id=532219997'
+  [4] 'http://www.roblox.com/asset/?id=532219999'
+  [5] 'http://www.roblox.com/asset/?id=532220004'
+  [6] 'http://www.roblox.com/asset/?id=532220007'
+  [7] 'http://www.roblox.com/asset/?id=532220012'
+  [8] 'http://www.roblox.com/asset/?id=532220017'
+  [9] 'http://www.roblox.com/asset/?id=532220018'
+  [10] 'http://www.roblox.com/asset/?id=532220020'
+  [11] 'http://www.roblox.com/asset/?id=532220027'
+  [12] 'http://www.roblox.com/asset/?id=532220031'
+  [13] 'http://www.roblox.com/asset/?id=532220036'
+  [14] 'rbxassetid://128578927022989'
+  [15] 'rbxassetid://128578927022989'
+
+=== MeshPart . Name (16 values)
+  [0] 'LeftHand'
+  [1] 'LeftLowerArm'
+  [2] 'LeftUpperArm'
+  [3] 'RightHand'
+  [4] 'RightLowerArm'
+  [5] 'RightUpperArm'
+  [6] 'UpperTorso'
+  [7] 'LeftFoot'
+  [8] 'LeftLowerLeg'
+  [9] 'LeftUpperLeg'
+  [10] 'RightFoot'
+  [11] 'RightLowerLeg'
+  [12] 'RightUpperLeg'
+  [13] 'LowerTorso'
+  [14] 'sample_2026-10-24T235306.764'
+  [15] 'sample_2026-10-24T235306.764'
+
+=== MeshPart . PhysicsData (16 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+  [15] ''
+
+=== MeshPart . SerializedOverrides (16 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+  [15] ''
+
+=== MeshPart . TextureID (16 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+  [15] ''
+
+=== Model . AttributesSerialize (10 values)
+  [0] ''
+  [1] '\x03\x00\x00\x00\x0b\x00\x00\x00DisplayName\x02\r\x00\x00\x00Dragão Verde\t\x00\x00\x00FacingYaw\x06\x00\x00\x00\x00\x00\x00\x00\x00\x06\x00\x00\x00Rarity\x02\t\x00\x00\x00Lendário'
+  [2] '\x01\x00\x00\x00\x0e\x00\x00\x00RBX_ReimportId\x02$\x00\x00\x00bb54c13c-5843-4199-a540-ba859b0fb25c'
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] '\x01\x00\x00\x00\x0e\x00\x00\x00RBX_ReimportId\x02$\x00\x00\x00bb54c13c-5843-4199-a540-ba859b0fb25c'
+  [8] ''
+  [9] ''
+
+=== Model . Name (10 values)
+  [0] 'Dummy'
+  [1] 'Bubble Dragon'
+  [2] 'Dragão Lendário'
+  [3] 'Node0'
+  [4] 'sample_2026-10-24T235306.764_Node'
+  [5] 'RBX_ANIMSAVES'
+  [6] 'BACKUP_dragao bolha (original)'
+  [7] 'Dragão Lendário'
+  [8] 'Node0'
+  [9] 'sample_2026-10-24T235306.764_Node'
+
+=== Model . SerializedOverrides (10 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+
+=== ModuleScript . AttributesSerialize (8 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+
+=== ModuleScript . LinkedSource (8 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+
+=== ModuleScript . Name (8 values)
+  [0] 'PetUtil'
+  [1] 'PetConfig'
+  [2] 'BubbleFX'
+  [3] 'UIStyle'
+  [4] 'PrecisionConfig'
+  [5] 'PrecisionUI'
+  [6] 'BlowConfig'
+  [7] 'PlayerData'
+
+=== ModuleScript . ScriptGuid (8 values)
+  [0] '{85B390D7-CA38-45A5-901C-6493F88C1B62}'
+  [1] '{6BADBA19-03A4-49A6-A08E-460A4F100BEF}'
+  [2] '{9A7EE274-607F-42A9-8449-F7C2C5853DA3}'
+  [3] '{84066749-BCF4-442D-ACE7-9C3F00F3830C}'
+  [4] '{D5CDE4A9-5371-4F4B-9AED-F85CDBC8972A}'
+  [5] '{1C7A3169-8061-4CF1-A522-ECE226791DC6}'
+  [6] '{9F45B4E0-D125-488A-AB7C-6984DCFA7F80}'
+  [7] '{3A3EFFCA-09CF-4EBB-8A22-0042EADC2163}'
+
+=== ModuleScript . SerializedOverrides (8 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+
+=== ModuleScript . Source (8 values)
+  [0] '-- PetUtil: funções partilhadas entre o jogo (PetClient) e o inventário (InventoryController).\nlocal PetUtil = {}\n\n-- Clona o modelo do pet e deixa-o só visual:\n-- tudo anchored, sem colisões, sem luzes/scripts/sons (poupa performance).\n--\n-- Se o modelo tiver o Attribute "FacingYaw" (graus), roda o...<1430 bytes>'
+  [1] 'local PetConfig = {}\n\n-- chance = pesos (somam 100). sell = moedas que dá o quick sell.\nPetConfig.Rarities = {\n\t{ name = "Common",    chance = 75, sell = 10,   color = Color3.fromRGB(190, 190, 190) },\n\t{ name = "Uncommon",  chance = 10, sell = 25,   color = Color3.fromRGB(90, 200, 90) },\n\t{ name = "...<1639 bytes>'
+  [2] 'local TweenService = game:GetService("TweenService")\nlocal RunService = game:GetService("RunService")\nlocal Players = game:GetService("Players")\nlocal Debris = game:GetService("Debris")\n\nlocal BubbleFX = {}\n\nBubbleFX.GROW_TIME = 1.2 -- segundos que a bolha demora a crescer (cliente e servidor usam e...<14151 bytes>'
+  [3] 'local TweenService = game:GetService("TweenService")\n\nlocal UIStyle = {}\n\nUIStyle.Font = Enum.Font.FredokaOne\n\nUIStyle.Colors = {\n\tAqua = Color3.fromRGB(95, 220, 255),\n\tBlue = Color3.fromRGB(45, 140, 255),\n\tOcean = Color3.fromRGB(28, 88, 215),\n\tDeep = Color3.fromRGB(16, 40, 105),   -- contorno do te...<4907 bytes>'
+  [4] '-- PrecisionConfig: valores da mecânica de precisão, partilhados entre cliente e servidor.\n-- Mexe aqui para equilibrar: zona, velocidade, streaks e bónus.\n\nlocal PrecisionConfig = {}\n\n-- ===== Zona de precisão =====\nPrecisionConfig.BASE_ZONE_HALF = 0.11     -- metade da largura da zona (0-1) com st...<3501 bytes>'
+  [5] '-- PrecisionUI (só cliente): barra de sopro de precisão.\n-- A barra fica sempre no ecrã enquanto a palhinha está equipada:\n-- show() ao equipar, hide() ao largar, beginSession(config) ao PREMIR\n-- (a bolha cresce enquanto se segura), endSession() ao LARGAR,\n-- showResult(quality) para o feedback dep...<6522 bytes>'
+  [6] '-- BlowConfig: TODOS os valores da mecânica de soprar, partilhados entre\n-- cliente e servidor. Nada de números repetidos noutros scripts:\n-- mexe aqui para equilibrar zona, velocidade, streaks, bónus e recompensas.\n\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\nlocal BubbleFX = req...<4687 bytes>'
+  [7] 'local Players = game:GetService("Players")\nlocal DataStoreService = game:GetService("DataStoreService")\nlocal HttpService = game:GetService("HttpService")\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\n\nlocal petModelsFolder = ReplicatedStorage:WaitForChild("PetModels")\nlocal PetConf...<4630 bytes>'
+
+=== Motor6D . AttributesSerialize (15 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+
+=== Motor6D . Name (15 values)
+  [0] 'LeftWrist'
+  [1] 'LeftElbow'
+  [2] 'LeftShoulder'
+  [3] 'RightWrist'
+  [4] 'RightElbow'
+  [5] 'RightShoulder'
+  [6] 'Waist'
+  [7] 'LeftAnkle'
+  [8] 'LeftKnee'
+  [9] 'LeftHip'
+  [10] 'RightAnkle'
+  [11] 'RightKnee'
+  [12] 'RightHip'
+  [13] 'Root'
+  [14] 'Neck'
+
+=== Motor6D . SerializedOverrides (15 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+
+=== NonReplicatedCSGDictionaryService . AttributesSerialize (1 values)
+  [0] ''
+
+=== NonReplicatedCSGDictionaryService . Name (1 values)
+  [0] 'NonReplicatedCSGDictionaryService'
+
+=== NonReplicatedCSGDictionaryService . SerializedOverrides (1 values)
+  [0] ''
+
+=== ObjectValue . AttributesSerialize (2 values)
+  [0] ''
+  [1] ''
+
+=== ObjectValue . Name (2 values)
+  [0] 'AnimSaves'
+  [1] 'Dummy'
+
+=== ObjectValue . SerializedOverrides (2 values)
+  [0] ''
+  [1] ''
+
+=== Packages . AttributesSerialize (1 values)
+  [0] ''
+
+=== Packages . Name (1 values)
+  [0] 'Packages'
+
+=== Packages . SerializedOverrides (1 values)
+  [0] ''
+
+=== Part . AttributesSerialize (7 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+
+=== Part . CollisionGroup (7 values)
+  [0] 'Default'
+  [1] 'Default'
+  [2] 'Default'
+  [3] 'Default'
+  [4] 'Default'
+  [5] 'Default'
+  [6] 'Default'
+
+=== Part . MaterialVariantSerialized (7 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+
+=== Part . Name (7 values)
+  [0] 'Baseplate'
+  [1] 'HumanoidRootPart'
+  [2] 'Head'
+  [3] 'Bubble'
+  [4] 'Highlight1'
+  [5] 'Highlight2'
+  [6] 'Part'
+
+=== Part . SerializedOverrides (7 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+
+=== PermissionsService . AttributesSerialize (1 values)
+  [0] ''
+
+=== PermissionsService . Name (1 values)
+  [0] 'PermissionsService'
+
+=== PermissionsService . SerializedOverrides (1 values)
+  [0] ''
+
+=== PhysicsService . AttributesSerialize (1 values)
+  [0] ''
+
+=== PhysicsService . Name (1 values)
+  [0] 'PhysicsService'
+
+=== PhysicsService . SerializedOverrides (1 values)
+  [0] ''
+
+=== PlayerEmulatorService . AttributesSerialize (1 values)
+  [0] ''
+
+=== PlayerEmulatorService . EmulatedCountryCode (1 values)
+  [0] 'US'
+
+=== PlayerEmulatorService . EmulatedGameLocale (1 values)
+  [0] ''
+
+=== PlayerEmulatorService . Name (1 values)
+  [0] 'PlayerEmulatorService'
+
+=== PlayerEmulatorService . SerializedEmulatedPolicyInfo (1 values)
+  [0] ''
+
+=== PlayerEmulatorService . SerializedOverrides (1 values)
+  [0] ''
+
+=== Players . AttributesSerialize (1 values)
+  [0] ''
+
+=== Players . Name (1 values)
+  [0] 'Players'
+
+=== Players . SerializedOverrides (1 values)
+  [0] ''
+
+=== PointLight . AttributesSerialize (2 values)
+  [0] ''
+  [1] ''
+
+=== PointLight . Name (2 values)
+  [0] 'PointLight'
+  [1] 'PointLight'
+
+=== PointLight . SerializedOverrides (2 values)
+  [0] ''
+  [1] ''
+
+=== Pose . AttributesSerialize (40 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+  [15] ''
+  [16] ''
+  [17] ''
+  [18] ''
+  [19] ''
+  [20] ''
+  [21] ''
+  [22] ''
+  [23] ''
+  [24] ''
+  [25] ''
+  [26] ''
+  [27] ''
+  [28] ''
+  [29] ''
+  [30] ''
+  [31] ''
+  [32] ''
+  [33] ''
+  [34] ''
+  [35] ''
+  [36] ''
+  [37] ''
+  [38] ''
+  [39] ''
+
+=== Pose . Name (40 values)
+  [0] 'HumanoidRootPart'
+  [1] 'LowerTorso'
+  [2] 'UpperTorso'
+  [3] 'LeftUpperArm'
+  [4] 'LeftLowerArm'
+  [5] 'LeftHand'
+  [6] 'Head'
+  [7] 'RightUpperArm'
+  [8] 'RightLowerArm'
+  [9] 'RightHand'
+  [10] 'LeftUpperLeg'
+  [11] 'LeftLowerLeg'
+  [12] 'LeftFoot'
+  [13] 'RightUpperLeg'
+  [14] 'RightLowerLeg'
+  [15] 'RightFoot'
+  [16] 'HumanoidRootPart'
+  [17] 'LowerTorso'
+  [18] 'UpperTorso'
+  [19] 'RightUpperArm'
+  [20] 'HumanoidRootPart'
+  [21] 'LowerTorso'
+  [22] 'UpperTorso'
+  [23] 'RightUpperArm'
+  [24] 'HumanoidRootPart'
+  [25] 'LowerTorso'
+  [26] 'UpperTorso'
+  [27] 'RightUpperArm'
+  [28] 'HumanoidRootPart'
+  [29] 'LowerTorso'
+  [30] 'UpperTorso'
+  [31] 'RightUpperArm'
+  [32] 'HumanoidRootPart'
+  [33] 'LowerTorso'
+  [34] 'UpperTorso'
+  [35] 'RightUpperArm'
+  [36] 'HumanoidRootPart'
+  [37] 'LowerTorso'
+  [38] 'UpperTorso'
+  [39] 'RightUpperArm'
+
+=== Pose . SerializedOverrides (40 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+  [13] ''
+  [14] ''
+  [15] ''
+  [16] ''
+  [17] ''
+  [18] ''
+  [19] ''
+  [20] ''
+  [21] ''
+  [22] ''
+  [23] ''
+  [24] ''
+  [25] ''
+  [26] ''
+  [27] ''
+  [28] ''
+  [29] ''
+  [30] ''
+  [31] ''
+  [32] ''
+  [33] ''
+  [34] ''
+  [35] ''
+  [36] ''
+  [37] ''
+  [38] ''
+  [39] ''
+
+=== ProcessInstancePhysicsService . AttributesSerialize (1 values)
+  [0] ''
+
+=== ProcessInstancePhysicsService . Name (1 values)
+  [0] 'ProcessInstancePhysicsService'
+
+=== ProcessInstancePhysicsService . SerializedOverrides (1 values)
+  [0] ''
+
+=== ProximityPromptService . AttributesSerialize (1 values)
+  [0] ''
+
+=== ProximityPromptService . Name (1 values)
+  [0] 'ProximityPromptService'
+
+=== ProximityPromptService . SerializedOverrides (1 values)
+  [0] ''
+
+=== RemoteEvent . AttributesSerialize (2 values)
+  [0] ''
+  [1] ''
+
+=== RemoteEvent . Name (2 values)
+  [0] 'EquipPet'
+  [1] 'UnequipPet'
+
+=== RemoteEvent . SerializedOverrides (2 values)
+  [0] ''
+  [1] ''
+
+=== ReplicatedFirst . AttributesSerialize (1 values)
+  [0] ''
+
+=== ReplicatedFirst . Name (1 values)
+  [0] 'ReplicatedFirst'
+
+=== ReplicatedFirst . SerializedOverrides (1 values)
+  [0] ''
+
+=== ReplicatedStorage . AttributesSerialize (1 values)
+  [0] ''
+
+=== ReplicatedStorage . Name (1 values)
+  [0] 'ReplicatedStorage'
+
+=== ReplicatedStorage . SerializedOverrides (1 values)
+  [0] ''
+
+=== Script . AttributesSerialize (13 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+
+=== Script . LinkedSource (13 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+
+=== Script . Name (13 values)
+  [0] ' '
+  [1] 'Fix'
+  [2] 'Welding'
+  [3] 'Welding'
+  [4] 'Welding'
+  [5] 'Debounce'
+  [6] 'Debounce'
+  [7] 'Debounce'
+  [8] 'Fix'
+  [9] ' '
+  [10] 'Welding'
+  [11] 'MouthGrip'
+  [12] 'PetServer'
+
+=== Script . ScriptGuid (13 values)
+  [0] '{1F7ED958-3822-450F-A0C0-5647F69B1722}'
+  [1] '{34C1915A-3F25-4678-B66C-76815473689D}'
+  [2] '{95512B04-F1CA-4851-8396-D19CA09B473A}'
+  [3] '{3ACFD35C-F210-4BFD-9DB7-8B10885F8CDE}'
+  [4] '{36215CC1-8CE5-4218-BCB0-1751E7C2346C}'
+  [5] '{FD1893C8-04BA-44BC-9BAF-F3F2C0240F42}'
+  [6] '{0EAA9274-3BA2-4C74-9334-79BD773F4088}'
+  [7] '{B2BD117A-FCF1-4A57-A612-265760590B2A}'
+  [8] '{6AAD10B9-30DD-45F7-BCC7-FA4FCD5159CC}'
+  [9] '{7AC1E9F2-3FF7-4ACF-B4A4-FD0ACDFA2D59}'
+  [10] '{0B770E5F-6C98-4676-BF3C-3BCF7478D307}'
+  [11] '{5404C6A5-B9E1-445E-8243-265B7D710FA6}'
+  [12] '{C6672F68-624A-4DD7-837E-FC100BD562F4}'
+
+=== Script . SerializedOverrides (13 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+
+=== Script . Source (13 values)
+  [0] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [1] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [2] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [3] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [4] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [5] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [6] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [7] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [8] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [9] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [10] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [11] '-- Script (NÃO LocalScript) dentro da Tool "palhinha inicial".\n-- 1) Enquanto o braço sobe, a palhinha fica na mão.\n-- 2) Passado MouthDelay segundos, desliza para a boca (em MouthBlend segundos).\n-- 3) Na boca: uma ponta fica nos lábios e a outra aponta para cima.\n--\n-- Afina com o jogo a correr: T...<5740 bytes>'
+  [12] '-- PetServer: equip/unequip/sell + sorteio antecipado + streak de precisão + bolhinhas de moedas + troca de pets.\n-- Fluxo do sopro (segurar para encher, largar para rebentar):\n--   1) premir: BubblePrepare -> o servidor sorteia JÁ o prémio e abre a sessão\n--      (a bolha começa a crescer no própri...<16991 bytes>'
+
+=== ScriptService . AttributesSerialize (1 values)
+  [0] ''
+
+=== ScriptService . Name (1 values)
+  [0] 'Instance'
+
+=== ScriptService . SerializedOverrides (1 values)
+  [0] ''
+
+=== Selection . AttributesSerialize (1 values)
+  [0] ''
+
+=== Selection . Name (1 values)
+  [0] 'Selection'
+
+=== Selection . SerializedOverrides (1 values)
+  [0] ''
+
+=== SerializationService . AttributesSerialize (1 values)
+  [0] ''
+
+=== SerializationService . Name (1 values)
+  [0] 'SerializationService'
+
+=== SerializationService . SerializedOverrides (1 values)
+  [0] ''
+
+=== ServerScriptService . AttributesSerialize (1 values)
+  [0] ''
+
+=== ServerScriptService . Name (1 values)
+  [0] 'ServerScriptService'
+
+=== ServerScriptService . SerializedOverrides (1 values)
+  [0] ''
+
+=== ServerStorage . AttributesSerialize (1 values)
+  [0] ''
+
+=== ServerStorage . Name (1 values)
+  [0] 'ServerStorage'
+
+=== ServerStorage . SerializedOverrides (1 values)
+  [0] ''
+
+=== ServiceVisibilityService . AttributesSerialize (1 values)
+  [0] ''
+
+=== ServiceVisibilityService . HiddenServices (1 values)
+  [0] '\x00\x00\x00\x00'
+
+=== ServiceVisibilityService . Name (1 values)
+  [0] 'ServiceVisibilityService'
+
+=== ServiceVisibilityService . SerializedOverrides (1 values)
+  [0] ''
+
+=== ServiceVisibilityService . VisibleServices (1 values)
+  [0] '\x00\x00\x00\x00'
+
+=== SoundService . AttributesSerialize (1 values)
+  [0] ''
+
+=== SoundService . Name (1 values)
+  [0] 'SoundService'
+
+=== SoundService . SerializedOverrides (1 values)
+  [0] ''
+
+=== SpecialMesh . AttributesSerialize (1 values)
+  [0] ''
+
+=== SpecialMesh . MeshId (1 values)
+  [0] ''
+
+=== SpecialMesh . Name (1 values)
+  [0] 'Mesh'
+
+=== SpecialMesh . SerializedOverrides (1 values)
+  [0] ''
+
+=== SpecialMesh . TextureId (1 values)
+  [0] ''
+
+=== StarterCharacterScripts . AttributesSerialize (1 values)
+  [0] ''
+
+=== StarterCharacterScripts . Name (1 values)
+  [0] 'StarterCharacterScripts'
+
+=== StarterCharacterScripts . SerializedOverrides (1 values)
+  [0] ''
+
+=== StarterGui . AttributesSerialize (1 values)
+  [0] ''
+
+=== StarterGui . Name (1 values)
+  [0] 'StarterGui'
+
+=== StarterGui . SerializedOverrides (1 values)
+  [0] ''
+
+=== StarterPack . AttributesSerialize (1 values)
+  [0] ''
+
+=== StarterPack . Name (1 values)
+  [0] 'StarterPack'
+
+=== StarterPack . SerializedOverrides (1 values)
+  [0] ''
+
+=== StarterPlayer . AttributesSerialize (1 values)
+  [0] ''
+
+=== StarterPlayer . Name (1 values)
+  [0] 'StarterPlayer'
+
+=== StarterPlayer . SerializedOverrides (1 values)
+  [0] ''
+
+=== StarterPlayerScripts . AttributesSerialize (1 values)
+  [0] ''
+
+=== StarterPlayerScripts . Name (1 values)
+  [0] 'StarterPlayerScripts'
+
+=== StarterPlayerScripts . SerializedOverrides (1 values)
+  [0] ''
+
+=== StringValue . AttributesSerialize (1 values)
+  [0] ''
+
+=== StringValue . Name (1 values)
+  [0] 'InsertionHash'
+
+=== StringValue . SerializedOverrides (1 values)
+  [0] ''
+
+=== StringValue . Value (1 values)
+  [0] '{FD5CF8B9-E683-4774-BCAF-84C305CF1766}'
+
+=== StudioData . AttributesSerialize (1 values)
+  [0] ''
+
+=== StudioData . Name (1 values)
+  [0] 'StudioData'
+
+=== StudioData . SerializedOverrides (1 values)
+  [0] ''
+
+=== SurfaceAppearance . AttributesSerialize (2 values)
+  [0] ''
+  [1] ''
+
+=== SurfaceAppearance . ColorMap (2 values)
+  [0] 'rbxassetid://138227402648003'
+  [1] 'rbxassetid://138227402648003'
+
+=== SurfaceAppearance . MetalnessMap (2 values)
+  [0] 'rbxassetid://93811143783862'
+  [1] 'rbxassetid://93811143783862'
+
+=== SurfaceAppearance . Name (2 values)
+  [0] 'SurfaceAppearance'
+  [1] 'SurfaceAppearance'
+
+=== SurfaceAppearance . NormalMap (2 values)
+  [0] 'rbxassetid://70581068841849'
+  [1] 'rbxassetid://70581068841849'
+
+=== SurfaceAppearance . RoughnessMap (2 values)
+  [0] 'rbxassetid://116321852341196'
+  [1] 'rbxassetid://116321852341196'
+
+=== SurfaceAppearance . SerializedOverrides (2 values)
+  [0] ''
+  [1] ''
+
+=== SurfaceAppearance . TexturePack (2 values)
+  [0] 'rbxassetid://83394421768644'
+  [1] 'rbxassetid://83394421768644'
+
+=== Teams . AttributesSerialize (1 values)
+  [0] ''
+
+=== Teams . Name (1 values)
+  [0] 'Teams'
+
+=== Teams . SerializedOverrides (1 values)
+  [0] ''
+
+=== TeleportService . AttributesSerialize (1 values)
+  [0] ''
+
+=== TeleportService . Name (1 values)
+  [0] 'Teleport Service'
+
+=== TeleportService . SerializedOverrides (1 values)
+  [0] ''
+
+=== Terrain . AttributesSerialize (1 values)
+  [0] ''
+
+=== Terrain . CollisionGroup (1 values)
+  [0] 'Default'
+
+=== Terrain . MaterialColors (1 values)
+  [0] '\x00\x00\x00\x00\x00\x00o~>XYV����aI�˧��lcdf�������|_ypbKJJ��h�\x18CPTT��v���j�@���������'
+
+=== Terrain . MaterialVariantSerialized (1 values)
+  [0] ''
+
+=== Terrain . Name (1 values)
+  [0] 'Terrain'
+
+=== Terrain . PhysicsGrid (1 values)
+  [0] '\x02\x03\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+=== Terrain . SerializedOverrides (1 values)
+  [0] ''
+
+=== Terrain . SmoothGrid (1 values)
+  [0] '\x01\x05'
+
+=== TestService . AttributesSerialize (1 values)
+  [0] ''
+
+=== TestService . Description (1 values)
+  [0] ''
+
+=== TestService . Name (1 values)
+  [0] 'TestService'
+
+=== TestService . SerializedOverrides (1 values)
+  [0] ''
+
+=== TextChatService . AttributesSerialize (1 values)
+  [0] ''
+
+=== TextChatService . Name (1 values)
+  [0] 'TextChatService'
+
+=== TextChatService . SerializedOverrides (1 values)
+  [0] ''
+
+=== TimerService . AttributesSerialize (1 values)
+  [0] ''
+
+=== TimerService . Name (1 values)
+  [0] 'Instance'
+
+=== TimerService . SerializedOverrides (1 values)
+  [0] ''
+
+=== Tool . AttributesSerialize (1 values)
+  [0] ''
+
+=== Tool . Name (1 values)
+  [0] 'palhinha inicial'
+
+=== Tool . SerializedOverrides (1 values)
+  [0] ''
+
+=== Tool . TextureId (1 values)
+  [0] ''
+
+=== Tool . ToolTip (1 values)
+  [0] ''
+
+=== TouchInputService . AttributesSerialize (1 values)
+  [0] ''
+
+=== TouchInputService . Name (1 values)
+  [0] 'TouchInputService'
+
+=== TouchInputService . SerializedOverrides (1 values)
+  [0] ''
+
+=== TweenService . AttributesSerialize (1 values)
+  [0] ''
+
+=== TweenService . Name (1 values)
+  [0] 'TweenService'
+
+=== TweenService . SerializedOverrides (1 values)
+  [0] ''
+
+=== UGCAvatarService . AttributesSerialize (1 values)
+  [0] ''
+
+=== UGCAvatarService . Name (1 values)
+  [0] 'UGCAvatarService'
+
+=== UGCAvatarService . SerializedOverrides (1 values)
+  [0] ''
+
+=== UICorner . AttributesSerialize (1 values)
+  [0] ''
+
+=== UICorner . Name (1 values)
+  [0] 'UICorner'
+
+=== UICorner . SerializedOverrides (1 values)
+  [0] ''
+
+=== UIGradient . AttributesSerialize (1 values)
+  [0] ''
+
+=== UIGradient . Name (1 values)
+  [0] 'UIGradient'
+
+=== UIGradient . SerializedOverrides (1 values)
+  [0] ''
+
+=== UIPadding . AttributesSerialize (1 values)
+  [0] ''
+
+=== UIPadding . Name (1 values)
+  [0] 'UIPadding'
+
+=== UIPadding . SerializedOverrides (1 values)
+  [0] ''
+
+=== UnionOperation . AssetId (1 values)
+  [0] 'http://www.roblox.com//asset/?id=258508063'
+
+=== UnionOperation . AttributesSerialize (1 values)
+  [0] ''
+
+=== UnionOperation . ChildData (1 values)
+  [0] ''
+
+=== UnionOperation . CollisionGroup (1 values)
+  [0] 'Default'
+
+=== UnionOperation . MaterialVariantSerialized (1 values)
+  [0] ''
+
+=== UnionOperation . MeshData (1 values)
+  [0] ''
+
+=== UnionOperation . Name (1 values)
+  [0] 'Handle'
+
+=== UnionOperation . PhysicsData (1 values)
+  [0] ''
+
+=== UnionOperation . SerializedOverrides (1 values)
+  [0] ''
+
+=== VRService . AttributesSerialize (1 values)
+  [0] ''
+
+=== VRService . Name (1 values)
+  [0] 'VRService'
+
+=== VRService . SerializedOverrides (1 values)
+  [0] ''
+
+=== VideoCaptureService . AttributesSerialize (1 values)
+  [0] ''
+
+=== VideoCaptureService . Name (1 values)
+  [0] 'VideoCaptureService'
+
+=== VideoCaptureService . SerializedOverrides (1 values)
+  [0] ''
+
+=== VideoService . AttributesSerialize (1 values)
+  [0] ''
+
+=== VideoService . Name (1 values)
+  [0] 'VideoService'
+
+=== VideoService . SerializedOverrides (1 values)
+  [0] ''
+
+=== VirtualInputManager . AttributesSerialize (1 values)
+  [0] ''
+
+=== VirtualInputManager . Name (1 values)
+  [0] 'VirtualInputManager'
+
+=== VirtualInputManager . SerializedOverrides (1 values)
+  [0] ''
+
+=== VoiceChatService . AttributesSerialize (1 values)
+  [0] ''
+
+=== VoiceChatService . Name (1 values)
+  [0] 'VoiceChatService'
+
+=== VoiceChatService . SerializedOverrides (1 values)
+  [0] ''
+
+=== Workspace . AttributesSerialize (1 values)
+  [0] ''
+
+=== Workspace . CollisionGroupData (1 values)
+  [0] '\x01\x01\x00\x04����\x07Default'
+
+=== Workspace . Name (1 values)
+  [0] 'Workspace'
+
+=== Workspace . SerializedOverrides (1 values)
+  [0] ''

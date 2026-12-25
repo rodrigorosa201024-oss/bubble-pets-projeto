@@ -1,0 +1,595 @@
+
+=== AssetService . Name (1 values)
+  [0] 'AssetService'
+
+=== AvatarAbilityRules . Name (1 values)
+  [0] 'AvatarAbilityRules'
+
+=== AvatarAccessoryRules . Name (1 values)
+  [0] 'AvatarAccessoryRules'
+
+=== AvatarAnimationRules . Name (1 values)
+  [0] 'AvatarAnimationRules'
+
+=== AvatarBodyRules . Name (1 values)
+  [0] 'AvatarBodyRules'
+
+=== AvatarClothingRules . Name (1 values)
+  [0] 'AvatarClothingRules'
+
+=== AvatarCollisionRules . Name (1 values)
+  [0] 'AvatarCollisionRules'
+
+=== AvatarRules . Name (1 values)
+  [0] 'DefaultAvatarRules'
+
+=== AvatarSettings . Name (1 values)
+  [0] 'AvatarSettings'
+
+=== BubbleChatConfiguration . AdorneeName (1 values)
+  [0] 'HumanoidRootPart'
+
+=== BubbleChatConfiguration . Name (1 values)
+  [0] 'BubbleChatConfiguration'
+
+=== CSGDictionaryService . Name (1 values)
+  [0] 'CSGDictionaryService'
+
+=== Camera . Name (1 values)
+  [0] 'Camera'
+
+=== ChannelTabsConfiguration . Name (1 values)
+  [0] 'ChannelTabsConfiguration'
+
+=== Chat . Name (1 values)
+  [0] 'Chat'
+
+=== ChatInputBarConfiguration . Name (1 values)
+  [0] 'ChatInputBarConfiguration'
+
+=== ChatWindowConfiguration . Name (1 values)
+  [0] 'ChatWindowConfiguration'
+
+=== CollectionService . Name (1 values)
+  [0] 'CollectionService'
+
+=== ContextActionService . Name (1 values)
+  [0] 'ContextActionService'
+
+=== CookiesService . Name (1 values)
+  [0] 'CookiesService'
+
+=== Debris . Name (1 values)
+  [0] 'Debris'
+
+=== Folder . Name (3 values)
+  [0] 'PetModels'
+  [1] 'Catalog'
+  [2] 'Marketplace'
+
+=== GamePassService . Name (1 values)
+  [0] 'GamePassService'
+
+=== GuidRegistryService . Name (1 values)
+  [0] 'GuidRegistryService'
+
+=== HttpService . Name (1 values)
+  [0] 'HttpService'
+
+=== ImageLabel . Image (1 values)
+  [0] ''
+
+=== ImageLabel . Name (1 values)
+  [0] 'ImageLabel'
+
+=== InsertService . Name (1 values)
+  [0] 'InsertService'
+
+=== Instance . Name (5 values)
+  [0] 'FilteredSelection'
+  [1] 'FilteredSelection'
+  [2] 'FilteredSelection'
+  [3] 'FilteredSelection'
+  [4] 'FilteredSelection'
+
+=== Lighting . Name (1 values)
+  [0] 'Lighting'
+
+=== Lighting . TimeOfDay (1 values)
+  [0] '14:00:00'
+
+=== LocalScript . LinkedSource (5 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+
+=== LocalScript . Name (5 values)
+  [0] 'BubbleViewer'
+  [1] 'PetClient'
+  [2] 'InventoryController'
+  [3] 'StreakHUD'
+  [4] 'LocalScript'
+
+=== LocalScript . ScriptGuid (5 values)
+  [0] '{7AEF3515-7D22-4412-AC94-1A0B08F7CFD7}'
+  [1] '{0DB2D9AE-A68F-4319-9CA2-58E0D0DD5E06}'
+  [2] '{7012C577-1CA9-4DC1-8AA1-C0051A9A2D6D}'
+  [3] '{57F94763-E479-47DA-B5A8-0E1CE906046B}'
+  [4] '{B7FB301D-EEB0-4C64-AC1D-DDF7BB17A7E9}'
+
+=== LocalScript . Source (5 values)
+  [0] 'local ReplicatedStorage = game:GetService("ReplicatedStorage")\n\nlocal BubbleFX = require(ReplicatedStorage:WaitForChild("BubbleFX"))\nlocal showEvent = ReplicatedStorage:WaitForChild("BubbleShow")\n\nshowEvent.OnClientEvent:Connect(function(otherPlayer, visual)\n\tif typeof(otherPlayer) ~= "Instance" or ...<862 bytes>'
+  [1] 'local Players = game:GetService("Players")\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\nlocal RunService = game:GetService("RunService")\n\nlocal PetUtil = require(ReplicatedStorage:WaitForChild("PetUtil"))\nlocal PetConfig = require(ReplicatedStorage:WaitForChild("PetConfig"))\nlocal ...<5603 bytes>'
+  [2] 'local Players = game:GetService("Players")\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\nlocal RunService = game:GetService("RunService")\nlocal HttpService = game:GetService("HttpService")\nlocal TweenService = game:GetService("TweenService")\n\nlocal UIStyle = require(ReplicatedStorag...<32825 bytes>'
+  [3] 'local Players = game:GetService("Players")\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\nlocal RunService = game:GetService("RunService")\nlocal TweenService = game:GetService("TweenService")\nlocal Debris = game:GetService("Debris")\n\nlocal UIStyle = require(ReplicatedStorage:WaitForC...<10885 bytes>'
+  [4] 'local tool = script.Parent\nlocal handle = tool:WaitForChild("Handle")\nlocal tip = handle:WaitForChild("BubbleTip")\n\nlocal RunService = game:GetService("RunService")\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\n\nlocal BubbleFX = require(ReplicatedStorage:WaitForChild("BubbleFX"))\nlo...<4775 bytes>'
+
+=== LocalizationService . Name (1 values)
+  [0] 'LocalizationService'
+
+=== LodDataService . Name (1 values)
+  [0] 'Instance'
+
+=== LuaWebService . Name (1 values)
+  [0] 'LuaWebService'
+
+=== MaterialService . AsphaltName (1 values)
+  [0] 'Asphalt'
+
+=== MaterialService . BasaltName (1 values)
+  [0] 'Basalt'
+
+=== MaterialService . BrickName (1 values)
+  [0] 'Brick'
+
+=== MaterialService . CardboardName (1 values)
+  [0] 'Cardboard'
+
+=== MaterialService . CarpetName (1 values)
+  [0] 'Carpet'
+
+=== MaterialService . CeramicTilesName (1 values)
+  [0] 'CeramicTiles'
+
+=== MaterialService . ClayRoofTilesName (1 values)
+  [0] 'ClayRoofTiles'
+
+=== MaterialService . CobblestoneName (1 values)
+  [0] 'Cobblestone'
+
+=== MaterialService . ConcreteName (1 values)
+  [0] 'Concrete'
+
+=== MaterialService . CorrodedMetalName (1 values)
+  [0] 'CorrodedMetal'
+
+=== MaterialService . CrackedLavaName (1 values)
+  [0] 'CrackedLava'
+
+=== MaterialService . DiamondPlateName (1 values)
+  [0] 'DiamondPlate'
+
+=== MaterialService . FabricName (1 values)
+  [0] 'Fabric'
+
+=== MaterialService . FoilName (1 values)
+  [0] 'Foil'
+
+=== MaterialService . GlacierName (1 values)
+  [0] 'Glacier'
+
+=== MaterialService . GraniteName (1 values)
+  [0] 'Granite'
+
+=== MaterialService . GrassName (1 values)
+  [0] 'Grass'
+
+=== MaterialService . GroundName (1 values)
+  [0] 'Ground'
+
+=== MaterialService . IceName (1 values)
+  [0] 'Ice'
+
+=== MaterialService . LeafyGrassName (1 values)
+  [0] 'LeafyGrass'
+
+=== MaterialService . LeatherName (1 values)
+  [0] 'Leather'
+
+=== MaterialService . LimestoneName (1 values)
+  [0] 'Limestone'
+
+=== MaterialService . MarbleName (1 values)
+  [0] 'Marble'
+
+=== MaterialService . MetalName (1 values)
+  [0] 'Metal'
+
+=== MaterialService . MudName (1 values)
+  [0] 'Mud'
+
+=== MaterialService . Name (1 values)
+  [0] 'MaterialService'
+
+=== MaterialService . PavementName (1 values)
+  [0] 'Pavement'
+
+=== MaterialService . PebbleName (1 values)
+  [0] 'Pebble'
+
+=== MaterialService . PlasterName (1 values)
+  [0] 'Plaster'
+
+=== MaterialService . PlasticName (1 values)
+  [0] 'Plastic'
+
+=== MaterialService . RockName (1 values)
+  [0] 'Rock'
+
+=== MaterialService . RoofShinglesName (1 values)
+  [0] 'RoofShingles'
+
+=== MaterialService . RubberName (1 values)
+  [0] 'Rubber'
+
+=== MaterialService . SaltName (1 values)
+  [0] 'Salt'
+
+=== MaterialService . SandName (1 values)
+  [0] 'Sand'
+
+=== MaterialService . SandstoneName (1 values)
+  [0] 'Sandstone'
+
+=== MaterialService . SlateName (1 values)
+  [0] 'Slate'
+
+=== MaterialService . SmoothPlasticName (1 values)
+  [0] 'SmoothPlastic'
+
+=== MaterialService . SnowName (1 values)
+  [0] 'Snow'
+
+=== MaterialService . WoodName (1 values)
+  [0] 'Wood'
+
+=== MaterialService . WoodPlanksName (1 values)
+  [0] 'WoodPlanks'
+
+=== Model . Name (10 values)
+  [0] 'Dummy'
+  [1] 'Bubble Dragon'
+  [2] 'Dragão Lendário'
+  [3] 'Node0'
+  [4] 'sample_2026-10-24T235306.764_Node'
+  [5] 'RBX_ANIMSAVES'
+  [6] 'BACKUP_dragao bolha (original)'
+  [7] 'Dragão Lendário'
+  [8] 'Node0'
+  [9] 'sample_2026-10-24T235306.764_Node'
+
+=== ModuleScript . LinkedSource (8 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+
+=== ModuleScript . Name (8 values)
+  [0] 'PetUtil'
+  [1] 'PetConfig'
+  [2] 'BubbleFX'
+  [3] 'UIStyle'
+  [4] 'PrecisionConfig'
+  [5] 'PrecisionUI'
+  [6] 'BlowConfig'
+  [7] 'PlayerData'
+
+=== ModuleScript . ScriptGuid (8 values)
+  [0] '{85B390D7-CA38-45A5-901C-6493F88C1B62}'
+  [1] '{6BADBA19-03A4-49A6-A08E-460A4F100BEF}'
+  [2] '{9A7EE274-607F-42A9-8449-F7C2C5853DA3}'
+  [3] '{84066749-BCF4-442D-ACE7-9C3F00F3830C}'
+  [4] '{D5CDE4A9-5371-4F4B-9AED-F85CDBC8972A}'
+  [5] '{1C7A3169-8061-4CF1-A522-ECE226791DC6}'
+  [6] '{9F45B4E0-D125-488A-AB7C-6984DCFA7F80}'
+  [7] '{3A3EFFCA-09CF-4EBB-8A22-0042EADC2163}'
+
+=== ModuleScript . Source (8 values)
+  [0] '-- PetUtil: funções partilhadas entre o jogo (PetClient) e o inventário (InventoryController).\nlocal PetUtil = {}\n\n-- Clona o modelo do pet e deixa-o só visual:\n-- tudo anchored, sem colisões, sem luzes/scripts/sons (poupa performance).\n--\n-- Se o modelo tiver o Attribute "FacingYaw" (graus), roda o...<1430 bytes>'
+  [1] 'local PetConfig = {}\n\n-- chance = pesos (somam 100). sell = moedas que dá o quick sell.\nPetConfig.Rarities = {\n\t{ name = "Common",    chance = 75, sell = 10,   color = Color3.fromRGB(190, 190, 190) },\n\t{ name = "Uncommon",  chance = 10, sell = 25,   color = Color3.fromRGB(90, 200, 90) },\n\t{ name = "...<1639 bytes>'
+  [2] 'local TweenService = game:GetService("TweenService")\nlocal RunService = game:GetService("RunService")\nlocal Players = game:GetService("Players")\nlocal Debris = game:GetService("Debris")\n\nlocal BubbleFX = {}\n\nBubbleFX.GROW_TIME = 1.2 -- segundos que a bolha demora a crescer (cliente e servidor usam e...<14151 bytes>'
+  [3] 'local TweenService = game:GetService("TweenService")\n\nlocal UIStyle = {}\n\nUIStyle.Font = Enum.Font.FredokaOne\n\nUIStyle.Colors = {\n\tAqua = Color3.fromRGB(95, 220, 255),\n\tBlue = Color3.fromRGB(45, 140, 255),\n\tOcean = Color3.fromRGB(28, 88, 215),\n\tDeep = Color3.fromRGB(16, 40, 105),   -- contorno do te...<4907 bytes>'
+  [4] '-- PrecisionConfig: valores da mecânica de precisão, partilhados entre cliente e servidor.\n-- Mexe aqui para equilibrar: zona, velocidade, streaks e bónus.\n\nlocal PrecisionConfig = {}\n\n-- ===== Zona de precisão =====\nPrecisionConfig.BASE_ZONE_HALF = 0.11     -- metade da largura da zona (0-1) com st...<3501 bytes>'
+  [5] '-- PrecisionUI (só cliente): barra de sopro de precisão.\n-- A barra fica sempre no ecrã enquanto a palhinha está equipada:\n-- show() ao equipar, hide() ao largar, beginSession(config) ao PREMIR\n-- (a bolha cresce enquanto se segura), endSession() ao LARGAR,\n-- showResult(quality) para o feedback dep...<6522 bytes>'
+  [6] '-- BlowConfig: TODOS os valores da mecânica de soprar, partilhados entre\n-- cliente e servidor. Nada de números repetidos noutros scripts:\n-- mexe aqui para equilibrar zona, velocidade, streaks, bónus e recompensas.\n\nlocal ReplicatedStorage = game:GetService("ReplicatedStorage")\nlocal BubbleFX = req...<4687 bytes>'
+  [7] 'local Players = game:GetService("Players")\nlocal DataStoreService = game:GetService("DataStoreService")\nlocal HttpService = game:GetServic
+=== NonReplicatedCSGDictionaryService . Name (1 values)
+  [0] 'NonReplicatedCSGDictionaryService'
+
+=== ObjectValue . Name (2 values)
+  [0] 'AnimSaves'
+  [1] 'Dummy'
+
+=== Packages . Name (1 values)
+  [0] 'Packages'
+
+=== Part . CollisionGroup (7 values)
+  [0] 'Default'
+  [1] 'Default'
+  [2] 'Default'
+  [3] 'Default'
+  [4] 'Default'
+  [5] 'Default'
+  [6] 'Default'
+
+=== Part . MaterialVariantSerialized (7 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+
+=== Part . Name (7 values)
+  [0] 'Baseplate'
+  [1] 'HumanoidRootPart'
+  [2] 'Head'
+  [3] 'Bubble'
+  [4] 'Highlight1'
+  [5] 'Highlight2'
+  [6] 'Part'
+
+=== PermissionsService . Name (1 values)
+  [0] 'PermissionsService'
+
+=== PhysicsService . Name (1 values)
+  [0] 'PhysicsService'
+
+=== PlayerEmulatorService . EmulatedCountryCode (1 values)
+  [0] 'US'
+
+=== PlayerEmulatorService . EmulatedGameLocale (1 values)
+  [0] ''
+
+=== PlayerEmulatorService . Name (1 values)
+  [0] 'PlayerEmulatorService'
+
+=== PlayerEmulatorService . SerializedEmulatedPolicyInfo (1 values)
+  [0] ''
+
+=== Players . Name (1 values)
+  [0] 'Players'
+
+=== PointLight . Name (2 values)
+  [0] 'PointLight'
+  [1] 'PointLight'
+
+=== ProcessInstancePhysicsService . Name (1 values)
+  [0] 'ProcessInstancePhysicsService'
+
+=== ProximityPromptService . Name (1 values)
+  [0] 'ProximityPromptService'
+
+=== RemoteEvent . Name (2 values)
+  [0] 'EquipPet'
+  [1] 'UnequipPet'
+
+=== ReplicatedFirst . Name (1 values)
+  [0] 'ReplicatedFirst'
+
+=== ReplicatedStorage . Name (1 values)
+  [0] 'ReplicatedStorage'
+
+=== Script . LinkedSource (13 values)
+  [0] ''
+  [1] ''
+  [2] ''
+  [3] ''
+  [4] ''
+  [5] ''
+  [6] ''
+  [7] ''
+  [8] ''
+  [9] ''
+  [10] ''
+  [11] ''
+  [12] ''
+
+=== Script . Name (13 values)
+  [0] ' '
+  [1] 'Fix'
+  [2] 'Welding'
+  [3] 'Welding'
+  [4] 'Welding'
+  [5] 'Debounce'
+  [6] 'Debounce'
+  [7] 'Debounce'
+  [8] 'Fix'
+  [9] ' '
+  [10] 'Welding'
+  [11] 'MouthGrip'
+  [12] 'PetServer'
+
+=== Script . ScriptGuid (13 values)
+  [0] '{1F7ED958-3822-450F-A0C0-5647F69B1722}'
+  [1] '{34C1915A-3F25-4678-B66C-76815473689D}'
+  [2] '{95512B04-F1CA-4851-8396-D19CA09B473A}'
+  [3] '{3ACFD35C-F210-4BFD-9DB7-8B10885F8CDE}'
+  [4] '{36215CC1-8CE5-4218-BCB0-1751E7C2346C}'
+  [5] '{FD1893C8-04BA-44BC-9BAF-F3F2C0240F42}'
+  [6] '{0EAA9274-3BA2-4C74-9334-79BD773F4088}'
+  [7] '{B2BD117A-FCF1-4A57-A612-265760590B2A}'
+  [8] '{6AAD10B9-30DD-45F7-BCC7-FA4FCD5159CC}'
+  [9] '{7AC1E9F2-3FF7-4ACF-B4A4-FD0ACDFA2D59}'
+  [10] '{0B770E5F-6C98-4676-BF3C-3BCF7478D307}'
+  [11] '{5404C6A5-B9E1-445E-8243-265B7D710FA6}'
+  [12] '{C6672F68-624A-4DD7-837E-FC100BD562F4}'
+
+=== Script . Source (13 values)
+  [0] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [1] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [2] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [3] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n...<644 bytes>'
+  [4] '\n--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.\n\n--Thanks.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\
+=== ScriptService . Name (1 values)
+  [0] 'Instance'
+
+=== Selection . Name (1 values)
+  [0] 'Selection'
+
+=== SerializationService . Name (1 values)
+  [0] 'SerializationService'
+
+=== ServerScriptService . Name (1 values)
+  [0] 'ServerScriptService'
+
+=== ServerStorage . Name (1 values)
+  [0] 'ServerStorage'
+
+=== ServiceVisibilityService . HiddenServices (1 values)
+  [0] '\x00\x00\x00\x00'
+
+=== ServiceVisibilityService . Name (1 values)
+  [0] 'ServiceVisibilityService'
+
+=== ServiceVisibilityService . VisibleServices (1 values)
+  [0] '\x00\x00\x00\x00'
+
+=== SoundService . Name (1 values)
+  [0] 'SoundService'
+
+=== StarterCharacterScripts . Name (1 values)
+  [0] 'StarterCharacterScripts'
+
+=== StarterGui . Name (1 values)
+  [0] 'StarterGui'
+
+=== StarterPack . Name (1 values)
+  [0] 'StarterPack'
+
+=== StarterPlayer . Name (1 values)
+  [0] 'StarterPlayer'
+
+=== StarterPlayerScripts . Name (1 values)
+  [0] 'StarterPlayerScripts'
+
+=== StringValue . Name (1 values)
+  [0] 'InsertionHash'
+
+=== StringValue . Value (1 values)
+  [0] '{FD5CF8B9-E683-4774-BCAF-84C305CF1766}'
+
+=== StudioData . Name (1 values)
+  [0] 'StudioData'
+
+=== Teams . Name (1 values)
+  [0] 'Teams'
+
+=== TeleportService . Name (1 values)
+  [0] 'Teleport Service'
+
+=== Terrain . CollisionGroup (1 values)
+  [0] 'Default'
+
+=== Terrain . MaterialColors (1 values)
+  [0] '\x00\x00\x00\x00\x00\x00o~>XYV����aI�˧��lcdf�������|_ypbKJJ��h�\x18CPTT��v���j�@���������'
+
+=== Terrain . MaterialVariantSerialized (1 values)
+  [0] ''
+
+=== Terrain . Name (1 values)
+  [0] 'Terrain'
+
+=== Terrain . PhysicsGrid (1 values)
+  [0] '\x02\x03\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+=== Terrain . SmoothGrid (1 values)
+  [0] '\x01\x05'
+
+=== TestService . Description (1 values)
+  [0] ''
+
+=== TestService . Name (1 values)
+  [0] 'TestService'
+
+=== TextChatService . Name (1 values)
+  [0] 'TextChatService'
+
+=== TimerService . Name (1 values)
+  [0] 'Instance'
+
+=== Tool . Name (1 values)
+  [0] 'palhinha inicial'
+
+=== Tool . TextureId (1 values)
+  [0] ''
+
+=== Tool . ToolTip (1 values)
+  [0] ''
+
+=== TouchInputService . Name (1 values)
+  [0] 'TouchInputService'
+
+=== TweenService . Name (1 values)
+  [0] 'TweenService'
+
+=== UGCAvatarService . Name (1 values)
+  [0] 'UGCAvatarService'
+
+=== UICorner . Name (1 values)
+  [0] 'UICorner'
+
+=== UIGradient . Name (1 values)
+  [0] 'UIGradient'
+
+=== UIPadding . Name (1 values)
+  [0] 'UIPadding'
+
+=== UnionOperation . AssetId (1 values)
+  [0] 'http://www.roblox.com//asset/?id=258508063'
+
+=== UnionOperation . ChildData (1 values)
+  [0] ''
+
+=== UnionOperation . CollisionGroup (1 values)
+  [0] 'Default'
+
+=== UnionOperation . MaterialVariantSerialized (1 values)
+  [0] ''
+
+=== UnionOperation . MeshData (1 values)
+  [0] ''
+
+=== UnionOperation . Name (1 values)
+  [0] 'Handle'
+
+=== UnionOperation . PhysicsData (1 values)
+  [0] ''
+
+=== VRService . Name (1 values)
+  [0] 'VRService'
+
+=== VideoCaptureService . Name (1 values)
+  [0] 'VideoCaptureService'
+
+=== VideoService . Name (1 values)
+  [0] 'VideoService'
+
+=== VirtualInputManager . Name (1 values)
+  [0] 'VirtualInputManager'
+
+=== VoiceChatService . Name (1 values)
+  [0] 'VoiceChatService'
+
+=== Workspace . CollisionGroupData (1 values)
+  [0] '\x01\x01\x00\x04����\x07Default'
+
+=== Workspace . Name (1 values)
+  [0] 'Workspace'

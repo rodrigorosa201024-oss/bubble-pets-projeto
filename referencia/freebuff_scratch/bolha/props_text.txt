@@ -1,0 +1,13484 @@
+
+
+########## PROP CHUNK 97 (len 36) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 98 (len 37) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 99 (len 30) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 100 (len 124) ##########
+Generic
+@@@
+
+
+########## PROP CHUNK 101 (len 50) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 102 (len 63) ##########
+Name
+@@@
+DummyAnimationRigData
+@@@
+DummyAnimationRigData
+@@@
+
+
+########## PROP CHUNK 103 (len 36) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 104 (len 38) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 105 (len 21) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 106 (len 49) ##########
+UniqueId
+@@@
+eÑ6ô
+
+
+@@@
+Íjjdd>>ììiipp''??
+@@@
+
+
+########## PROP CHUNK 107 (len 542) ##########
+label
+@@@
+
+
+########## PROP CHUNK 108 (len 889) ##########
+name
+@@@
+HumanoidRootPartLowerTorsoUpperTorsoLeftUpperArmLeftLowerArmLeftHandRightUpperArmRightLowerArmRightHandHeadLeftUpperLegLeftLowerLegLeftFootRightUpperLegRightLowerLegRightFoot≤
+@@@
+HumanoidRootPartLowerTorsoUpperTorsoLeftUpperArmLeftLowerArmLeftHandRightUpperArmRightLowerArmRightHandHeadLeftUpperLegLeftLowerLegLeftFootRightUpperLegRightLowerLegRightFoot
+@@@
+
+
+########## PROP CHUNK 109 (len 291) ##########
+parent
+@@@
+
+
+########## PROP CHUNK 110 (len 6094) ##########
+postTransform
+@@@
+
+
+########## PROP CHUNK 111 (len 6093) ##########
+preTransform
+@@@
+ff&ø
+@@@
+>ff&ø
+@@@
+33≥æ
+@@@
+?33≥æ
+@@@
+ÃLø±O78
+@@@
+·°e8
+@@@
+ff&ø
+@@@
+>ff&ø
+@@@
+33≥æ
+@@@
+?33≥æ
+@@@
+ÃLø±O78
+@@@
+·°e8
+@@@
+
+
+########## PROP CHUNK 112 (len 6090) ##########
+transform
+@@@
+≈}øò
+@@@
+ƒ}?Ñ
+@@@
+À=ß°
+@@@
+#ü=ß!k8
+@@@
+≈}øò
+@@@
+ƒ}?Ñ
+@@@
+À=ß°
+@@@
+#ü=ß!k8
+@@@
+
+
+########## PROP CHUNK 113 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 114 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 115 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 116 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 117 (len 25) ##########
+Name
+@@@
+Animator
+@@@
+
+
+########## PROP CHUNK 118 (len 26) ##########
+PreferLodEnabled
+@@@
+
+
+########## PROP CHUNK 119 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 120 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 121 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 122 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 123 (len 31) ##########
+AllowInsertFreeAssets
+@@@
+
+
+########## PROP CHUNK 124 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 125 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 126 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 127 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 128 (len 29) ##########
+Name
+@@@
+AssetService
+@@@
+
+
+########## PROP CHUNK 129 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 130 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 131 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 132 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 133 (len 216) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 134 (len 842) ##########
+CFrame
+@@@
+21ç$
+@@@
+21ç$
+@@@
+21ç$
+@@@
+21ç$
+@@@
+2JUZ'≠:
+@@@
+Ó•JUZß
+@@@
+2JUZ'≠:
+@@@
+Ó•JUZß
+@@@
+2JUZ'≠:
+@@@
+Ó•JUZß
+@@@
+2JUZ'≠:
+@@@
+Ó•JUZß
+@@@
+shss}sii
+@@@
+hh}jkgg
+@@@
+gg~~
+@@@
+hh~}
+@@@
+ccdd
+@@@
+uuÅÅ
+@@@
+||}~}|~||}~}|~}~~~||~~~z|~~}z|~~}|~|||||
+@@@
+Ãôf33
+@@@
+Ãôf33
+@@@
+Ãôôôôôôôôü
+@@@
+33ôôôôôô
+@@@
+œòòò°°†òö
+@@@
+18úïïõõõ
+@@@
+gh??ggegh?Eggehhhh}~gf
+@@@
+jhjhhqpqgp
+@@@
+~~s~sss
+@@@
+:iiÄÄ
+@@@
+Q``úmú
+@@@
+xVxxx
+@@@
+
+
+########## PROP CHUNK 135 (len 397) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 136 (len 75) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 137 (len 770) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 138 (len 1154) ##########
+Name
+@@@
+RootRigAttachment
+@@@
+LeftWristRigAttachment
+@@@
+LeftGripAttachment
+@@@
+LeftElbowRigAttachment
+@@@
+LeftWristRigAttachment
+@@@
+LeftShoulderRigAttachment
+@@@
+LeftElbowRigAttachment
+@@@
+LeftShoulderAttachment
+@@@
+RightWristRigAttachment
+@@@
+RightGripAttachment
+@@@
+RightElbowRigAttachment
+@@@
+RightWristRigAttachment
+@@@
+RightShoulderRigAttachment
+@@@
+RightElbowRigAttachment
+@@@
+RightShoulderAttachment
+@@@
+WaistRigAttachment
+@@@
+NeckRigAttachment
+@@@
+LeftShoulderRigAttachment
+@@@
+RightShoulderRigAttachment
+@@@
+BodyFrontAttachment
+@@@
+BodyBackAttachment
+@@@
+LeftCollarAttachment
+@@@
+RightCollarAttachment
+@@@
+NeckAttachment
+@@@
+LeftAnkleRigAttachment
+@@@
+LeftKneeRigAttachment
+@@@
+LeftAnkleRigAttachment
+@@@
+LeftHipRigAttachment
+@@@
+LeftKneeRigAttachment
+@@@
+RightAnkleRigAttachment
+@@@
+RightKneeRigAttachment
+@@@
+RightAnkleRigAttachment
+@@@
+RightHipRigAttachment
+@@@
+RightKneeRigAttachment
+@@@
+RootRigAttachment
+@@@
+WaistRigAttachment
+@@@
+LeftHipRigAttachment
+@@@
+RightHipRigAttachment
+@@@
+WaistCenterAttachment
+@@@
+WaistFrontAttachment
+@@@
+WaistBackAttachment
+@@@
+FaceCenterAttachment
+@@@
+FaceFrontAttachment
+@@@
+HairAttachment
+@@@
+HatAttachment
+@@@
+NeckRigAttachment	
+@@@
+BubbleTip
+@@@
+
+
+########## PROP CHUNK 139 (len 216) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 140 (len 398) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 141 (len 201) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 142 (len 769) ##########
+UniqueId
+@@@
+''''''''''''''''''''''''''''''''''''''''''''''j
+@@@
+"#$'(+,/01456789:;<?BCFGJMNQRUVWXYZ[abcdeB
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@@@
+Íjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjddddddddddddddddddddddddddddddddddddddddddddddd>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>ìììììììììììììììììììììììììììììììììììììììììììììììiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiippppppppppppppppppppppppppppppppppppppppppppppp'''''''''''''''''''''''''''''''''''''''''''''''???????????????????????????????????????????????
+@@@
+
+
+########## PROP CHUNK 143 (len 63) ##########
+Visible
+@@@
+
+
+########## PROP CHUNK 144 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 145 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 146 (len 36) ##########
+CharacterControllerMode
+@@@
+
+
+########## PROP CHUNK 147 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 148 (len 24) ##########
+EnableClimbing
+@@@
+
+
+########## PROP CHUNK 149 (len 25) ##########
+EnableCrouching
+@@@
+
+
+########## PROP CHUNK 150 (len 27) ##########
+EnableFallingDown
+@@@
+
+
+########## PROP CHUNK 151 (len 25) ##########
+EnableGettingUp
+@@@
+
+
+########## PROP CHUNK 152 (len 23) ##########
+EnableHolding
+@@@
+
+
+########## PROP CHUNK 153 (len 23) ##########
+EnableJumping
+@@@
+
+
+########## PROP CHUNK 154 (len 24) ##########
+EnableReaching
+@@@
+
+
+########## PROP CHUNK 155 (len 23) ##########
+EnableRunning
+@@@
+
+
+########## PROP CHUNK 156 (len 23) ##########
+EnableSitting
+@@@
+
+
+########## PROP CHUNK 157 (len 25) ##########
+EnableSprinting
+@@@
+
+
+########## PROP CHUNK 158 (len 24) ##########
+EnableSwimming
+@@@
+
+
+########## PROP CHUNK 159 (len 23) ##########
+EnableTurning
+@@@
+
+
+########## PROP CHUNK 160 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 161 (len 35) ##########
+Name
+@@@
+AvatarAbilityRules
+@@@
+
+
+########## PROP CHUNK 162 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 163 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 164 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 165 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 166 (len 26) ##########
+AccessoryMode
+@@@
+
+
+########## PROP CHUNK 167 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 168 (len 38) ##########
+BackAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 169 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 170 (len 32) ##########
+CustomAccessoryMode
+@@@
+
+
+########## PROP CHUNK 171 (len 36) ##########
+CustomBackAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 172 (len 38) ##########
+CustomBackAccessoryId
+@@@
+
+
+########## PROP CHUNK 173 (len 36) ##########
+CustomFaceAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 174 (len 38) ##########
+CustomFaceAccessoryId
+@@@
+
+
+########## PROP CHUNK 175 (len 37) ##########
+CustomFrontAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 176 (len 39) ##########
+CustomFrontAccessoryId
+@@@
+
+
+########## PROP CHUNK 177 (len 36) ##########
+CustomHairAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 178 (len 38) ##########
+CustomHairAccessoryId
+@@@
+
+
+########## PROP CHUNK 179 (len 36) ##########
+CustomHeadAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 180 (len 38) ##########
+CustomHeadAccessoryId
+@@@
+
+
+########## PROP CHUNK 181 (len 36) ##########
+CustomNeckAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 182 (len 38) ##########
+CustomNeckAccessoryId
+@@@
+
+
+########## PROP CHUNK 183 (len 40) ##########
+CustomShoulderAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 184 (len 42) ##########
+CustomShoulderAccessoryId
+@@@
+
+
+########## PROP CHUNK 185 (len 37) ##########
+CustomWaistAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 186 (len 39) ##########
+CustomWaistAccessoryId
+@@@
+
+
+########## PROP CHUNK 187 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 188 (len 25) ##########
+EnableEmissives
+@@@
+
+
+########## PROP CHUNK 189 (len 21) ##########
+EnableSound
+@@@
+
+
+########## PROP CHUNK 190 (len 19) ##########
+EnableVFX
+@@@
+
+
+########## PROP CHUNK 191 (len 38) ##########
+FaceAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 192 (len 39) ##########
+FrontAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 193 (len 38) ##########
+HairAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 194 (len 38) ##########
+HeadAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 195 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 196 (len 32) ##########
+LimitBounds
+@@@
+
+
+########## PROP CHUNK 197 (len 24) ##########
+LimitMethod
+@@@
+
+
+########## PROP CHUNK 198 (len 37) ##########
+Name
+@@@
+AvatarAccessoryRules
+@@@
+
+
+########## PROP CHUNK 199 (len 38) ##########
+NeckAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 200 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 201 (len 42) ##########
+ShoulderAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 202 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 203 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 204 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 205 (len 39) ##########
+WaistAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 206 (len 31) ##########
+AnimationClipsMode
+@@@
+
+
+########## PROP CHUNK 207 (len 31) ##########
+AnimationPacksMode
+@@@
+
+
+########## PROP CHUNK 208 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 209 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 210 (len 39) ##########
+ClimbAnimationOverride
+@@@
+
+
+########## PROP CHUNK 211 (len 37) ##########
+CustomClimbAnimationEnabled
+@@@
+
+
+########## PROP CHUNK 212 (len 39) ##########
+CustomClimbAnimationId
+@@@
+
+
+########## PROP CHUNK 213 (len 36) ##########
+CustomFallAnimationEnabled
+@@@
+
+
+########## PROP CHUNK 214 (len 38) ##########
+CustomFallAnimationId
+@@@
+
+
+########## PROP CHUNK 215 (len 40) ##########
+CustomIdleAlt1AnimationEnabled
+@@@
+
+
+########## PROP CHUNK 216 (len 42) ##########
+CustomIdleAlt1AnimationId
+@@@
+
+
+########## PROP CHUNK 217 (len 40) ##########
+CustomIdleAlt2AnimationEnabled
+@@@
+
+
+########## PROP CHUNK 218 (len 42) ##########
+CustomIdleAlt2AnimationId
+@@@
+
+
+########## PROP CHUNK 219 (len 36) ##########
+CustomIdleAnimationEnabled
+@@@
+
+
+########## PROP CHUNK 220 (len 38) ##########
+CustomIdleAnimationId
+@@@
+
+
+########## PROP CHUNK 221 (len 36) ##########
+CustomJumpAnimationEnabled
+@@@
+
+
+########## PROP CHUNK 222 (len 38) ##########
+CustomJumpAnimationId
+@@@
+
+
+########## PROP CHUNK 223 (len 35) ##########
+CustomRunAnimationEnabled
+@@@
+
+
+########## PROP CHUNK 224 (len 37) ##########
+CustomRunAnimationId
+@@@
+
+
+########## PROP CHUNK 225 (len 36) ##########
+CustomSwimAnimationEnabled
+@@@
+
+
+########## PROP CHUNK 226 (len 38) ##########
+CustomSwimAnimationId
+@@@
+
+
+########## PROP CHUNK 227 (len 40) ##########
+CustomSwimIdleAnimationEnabled
+@@@
+
+
+########## PROP CHUNK 228 (len 42) ##########
+CustomSwimIdleAnimationId
+@@@
+
+
+########## PROP CHUNK 229 (len 36) ##########
+CustomWalkAnimationEnabled
+@@@
+
+
+########## PROP CHUNK 230 (len 38) ##########
+CustomWalkAnimationId
+@@@
+
+
+########## PROP CHUNK 231 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 232 (len 38) ##########
+FallAnimationOverride
+@@@
+
+
+########## PROP CHUNK 233 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 234 (len 41) ##########
+IdleAltAnimationOverride
+@@@
+
+
+########## PROP CHUNK 235 (len 38) ##########
+IdleAnimationOverride
+@@@
+
+
+########## PROP CHUNK 236 (len 38) ##########
+JumpAnimationOverride
+@@@
+
+
+########## PROP CHUNK 237 (len 38) ##########
+MoodAnimationOverride
+@@@
+
+
+########## PROP CHUNK 238 (len 37) ##########
+Name
+@@@
+AvatarAnimationRules
+@@@
+
+
+########## PROP CHUNK 239 (len 37) ##########
+RunAnimationOverride
+@@@
+
+
+########## PROP CHUNK 240 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 241 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 242 (len 38) ##########
+SwimAnimationOverride
+@@@
+
+
+########## PROP CHUNK 243 (len 42) ##########
+SwimIdleAnimationOverride
+@@@
+
+
+########## PROP CHUNK 244 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 245 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 246 (len 38) ##########
+WalkAnimationOverride
+@@@
+
+
+########## PROP CHUNK 247 (len 27) ##########
+AppearanceMode
+@@@
+
+
+########## PROP CHUNK 248 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 249 (len 23) ##########
+AvatarType
+@@@
+
+
+########## PROP CHUNK 250 (len 22) ##########
+BuildMode
+@@@
+
+
+########## PROP CHUNK 251 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 252 (len 35) ##########
+CustomBodyBundleId
+@@@
+
+
+########## PROP CHUNK 253 (len 27) ##########
+CustomBodyType
+@@@
+
+
+########## PROP CHUNK 254 (len 36) ##########
+CustomBodyTypeScale
+@@@
+
+
+########## PROP CHUNK 255 (len 36) ##########
+CustomBuildBodyType
+@@@
+
+
+########## PROP CHUNK 256 (len 32) ##########
+CustomBuildHead
+@@@
+33s?
+@@@
+
+
+########## PROP CHUNK 257 (len 34) ##########
+CustomBuildHeight
+@@@
+fff?ffÜ?
+@@@
+
+
+########## PROP CHUNK 258 (len 39) ##########
+CustomBuildProportions
+@@@
+
+
+########## PROP CHUNK 259 (len 33) ##########
+CustomBuildWidth
+@@@
+333?
+@@@
+
+
+########## PROP CHUNK 260 (len 30) ##########
+CustomEyebrowEnabled
+@@@
+
+
+########## PROP CHUNK 261 (len 32) ##########
+CustomEyebrowId
+@@@
+
+
+########## PROP CHUNK 262 (len 30) ##########
+CustomEyelashEnabled
+@@@
+
+
+########## PROP CHUNK 263 (len 32) ##########
+CustomEyelashId
+@@@
+
+
+########## PROP CHUNK 264 (len 27) ##########
+CustomFaceEnabled
+@@@
+
+
+########## PROP CHUNK 265 (len 29) ##########
+CustomFaceId
+@@@
+
+
+########## PROP CHUNK 266 (len 27) ##########
+CustomHeadEnabled
+@@@
+
+
+########## PROP CHUNK 267 (len 29) ##########
+CustomHeadId
+@@@
+
+
+########## PROP CHUNK 268 (len 32) ##########
+CustomHeadScale
+@@@
+33s?
+@@@
+
+
+########## PROP CHUNK 269 (len 29) ##########
+CustomHeight
+@@@
+fff@
+@@@
+
+
+########## PROP CHUNK 270 (len 34) ##########
+CustomHeightScale
+@@@
+fff?ffÜ?
+@@@
+
+
+########## PROP CHUNK 271 (len 30) ##########
+CustomLeftArmEnabled
+@@@
+
+
+########## PROP CHUNK 272 (len 32) ##########
+CustomLeftArmId
+@@@
+
+
+########## PROP CHUNK 273 (len 30) ##########
+CustomLeftLegEnabled
+@@@
+
+
+########## PROP CHUNK 274 (len 32) ##########
+CustomLeftLegId
+@@@
+
+
+########## PROP CHUNK 275 (len 27) ##########
+CustomMoodEnabled
+@@@
+
+
+########## PROP CHUNK 276 (len 29) ##########
+CustomMoodId
+@@@
+
+
+########## PROP CHUNK 277 (len 39) ##########
+CustomProportionsScale
+@@@
+
+
+########## PROP CHUNK 278 (len 31) ##########
+CustomRightArmEnabled
+@@@
+
+
+########## PROP CHUNK 279 (len 33) ##########
+CustomRightArmId
+@@@
+
+
+########## PROP CHUNK 280 (len 31) ##########
+CustomRightLegEnabled
+@@@
+
+
+########## PROP CHUNK 281 (len 33) ##########
+CustomRightLegId
+@@@
+
+
+########## PROP CHUNK 282 (len 28) ##########
+CustomTorsoEnabled
+@@@
+
+
+########## PROP CHUNK 283 (len 30) ##########
+CustomTorsoId
+@@@
+
+
+########## PROP CHUNK 284 (len 33) ##########
+CustomWidthScale
+@@@
+333?
+@@@
+
+
+########## PROP CHUNK 285 (len 34) ##########
+CustomWorldHeight
+@@@
+fff@
+@@@
+
+
+########## PROP CHUNK 286 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 287 (len 29) ##########
+HeadOverride
+@@@
+
+
+########## PROP CHUNK 288 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 289 (len 24) ##########
+KeepPlayerHead
+@@@
+
+
+########## PROP CHUNK 290 (len 32) ##########
+LeftArmOverride
+@@@
+
+
+########## PROP CHUNK 291 (len 32) ##########
+LeftLegOverride
+@@@
+
+
+########## PROP CHUNK 292 (len 32) ##########
+Name
+@@@
+AvatarBodyRules
+@@@
+
+
+########## PROP CHUNK 293 (len 33) ##########
+RightArmOverride
+@@@
+
+
+########## PROP CHUNK 294 (len 33) ##########
+RightLegOverride
+@@@
+
+
+########## PROP CHUNK 295 (len 22) ##########
+ScaleMode
+@@@
+
+
+########## PROP CHUNK 296 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 297 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 298 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 299 (len 30) ##########
+TorsoOverride
+@@@
+
+
+########## PROP CHUNK 300 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 301 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 302 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 303 (len 37) ##########
+ClassicPantsOverride
+@@@
+
+
+########## PROP CHUNK 304 (len 37) ##########
+ClassicShirtOverride
+@@@
+
+
+########## PROP CHUNK 305 (len 38) ##########
+ClassicTShirtOverride
+@@@
+
+
+########## PROP CHUNK 306 (len 25) ##########
+ClothingMode
+@@@
+
+
+########## PROP CHUNK 307 (len 44) ##########
+CustomClassicPantsAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 308 (len 46) ##########
+CustomClassicPantsAccessoryId
+@@@
+
+
+########## PROP CHUNK 309 (len 45) ##########
+CustomClassicShirtsAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 310 (len 47) ##########
+CustomClassicShirtsAccessoryId
+@@@
+
+
+########## PROP CHUNK 311 (len 46) ##########
+CustomClassicTShirtsAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 312 (len 48) ##########
+CustomClassicTShirtsAccessoryId
+@@@
+
+
+########## PROP CHUNK 313 (len 31) ##########
+CustomClothingMode
+@@@
+
+
+########## PROP CHUNK 314 (len 42) ##########
+CustomDressSkirtAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 315 (len 44) ##########
+CustomDressSkirtAccessoryId
+@@@
+
+
+########## PROP CHUNK 316 (len 38) ##########
+CustomJacketAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 317 (len 40) ##########
+CustomJacketAccessoryId
+@@@
+
+
+########## PROP CHUNK 318 (len 41) ##########
+CustomLeftShoesAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 319 (len 43) ##########
+CustomLeftShoesAccessoryId
+@@@
+
+
+########## PROP CHUNK 320 (len 37) ##########
+CustomPantsAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 321 (len 39) ##########
+CustomPantsAccessoryId
+@@@
+
+
+########## PROP CHUNK 322 (len 42) ##########
+CustomRightShoesAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 323 (len 44) ##########
+CustomRightShoesAccessoryId
+@@@
+
+
+########## PROP CHUNK 324 (len 37) ##########
+CustomShirtAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 325 (len 39) ##########
+CustomShirtAccessoryId
+@@@
+
+
+########## PROP CHUNK 326 (len 38) ##########
+CustomShortsAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 327 (len 40) ##########
+CustomShortsAccessoryId
+@@@
+
+
+########## PROP CHUNK 328 (len 39) ##########
+CustomSweaterAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 329 (len 41) ##########
+CustomSweaterAccessoryId
+@@@
+
+
+########## PROP CHUNK 330 (len 38) ##########
+CustomTShirtAccessoryEnabled
+@@@
+
+
+########## PROP CHUNK 331 (len 40) ##########
+CustomTShirtAccessoryId
+@@@
+
+
+########## PROP CHUNK 332 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 333 (len 44) ##########
+DressSkirtAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 334 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 335 (len 40) ##########
+JacketAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 336 (len 42) ##########
+LeftShoeAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 337 (len 32) ##########
+LimitBounds
+@@@
+
+
+########## PROP CHUNK 338 (len 36) ##########
+Name
+@@@
+AvatarClothingRules
+@@@
+
+
+########## PROP CHUNK 339 (len 39) ##########
+PantsAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 340 (len 43) ##########
+RightShoeAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 341 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 342 (len 39) ##########
+ShirtAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 343 (len 40) ##########
+ShortsAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 344 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 345 (len 41) ##########
+SweaterAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 346 (len 40) ##########
+TShirtAccessoryOverride
+@@@
+
+
+########## PROP CHUNK 347 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 348 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 349 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 350 (len 36) ##########
+BodyPartsCollidableOnDeath
+@@@
+
+
+########## PROP CHUNK 351 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 352 (len 26) ##########
+CollisionMode
+@@@
+
+
+########## PROP CHUNK 353 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 354 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 355 (len 37) ##########
+HitAndTouchDetectionMode
+@@@
+
+
+########## PROP CHUNK 356 (len 32) ##########
+LegacyCollisionMode
+@@@
+
+
+########## PROP CHUNK 357 (len 37) ##########
+Name
+@@@
+AvatarCollisionRules
+@@@
+
+
+########## PROP CHUNK 358 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 359 (len 39) ##########
+SingleColliderSize
+@@@
+
+
+########## PROP CHUNK 360 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 361 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 362 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 363 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 364 (len 23) ##########
+AvatarType
+@@@
+
+
+########## PROP CHUNK 365 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 366 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 367 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 368 (len 35) ##########
+Name
+@@@
+DefaultAvatarRules
+@@@
+
+
+########## PROP CHUNK 369 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 370 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 371 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 372 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 373 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 374 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 375 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 376 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 377 (len 31) ##########
+Name
+@@@
+AvatarSettings
+@@@
+
+
+########## PROP CHUNK 378 (len 31) ##########
+RulesSchemaVersion
+@@@
+
+
+########## PROP CHUNK 379 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 380 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 381 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 382 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 383 (len 40) ##########
+AdorneeName
+@@@
+HumanoidRootPart
+@@@
+
+
+########## PROP CHUNK 384 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 385 (len 37) ##########
+BackgroundColor3
+@@@
+
+
+########## PROP CHUNK 386 (len 39) ##########
+BackgroundTransparency
+@@@
+
+
+########## PROP CHUNK 387 (len 27) ##########
+BubbleDuration
+@@@
+
+
+########## PROP CHUNK 388 (len 27) ##########
+BubblesSpacing
+@@@
+
+
+########## PROP CHUNK 389 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 390 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 391 (len 17) ##########
+Enabled
+@@@
+
+
+########## PROP CHUNK 392 (len 17) ##########
+Font
+@@@
+
+
+########## PROP CHUNK 393 (len 109) ##########
+FontFace *
+@@@
+rbxasset://fonts/families/BuilderSans.json
+@@@
+rbxasset://fonts/BuilderSans-Medium.otf
+@@@
+
+
+########## PROP CHUNK 394 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 395 (len 43) ##########
+LocalPlayerStudsOffset
+@@@
+
+
+########## PROP CHUNK 396 (len 23) ##########
+MaxBubbles
+@@@
+
+
+########## PROP CHUNK 397 (len 24) ##########
+MaxDistance
+@@@
+
+
+########## PROP CHUNK 398 (len 29) ##########
+MinimizeDistance
+@@@
+
+
+########## PROP CHUNK 399 (len 40) ##########
+Name
+@@@
+BubbleChatConfiguration
+@@@
+
+
+########## PROP CHUNK 400 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 401 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 402 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 403 (len 21) ##########
+TailVisible
+@@@
+
+
+########## PROP CHUNK 404 (len 31) ##########
+TextColor3
+@@@
+
+
+########## PROP CHUNK 405 (len 25) ##########
+TextSize
+@@@
+
+
+########## PROP CHUNK 406 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 407 (len 32) ##########
+VerticalStudsOffset
+@@@
+
+
+########## PROP CHUNK 408 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 409 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 410 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 411 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 412 (len 37) ##########
+Name
+@@@
+CSGDictionaryService
+@@@
+
+
+########## PROP CHUNK 413 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 414 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 415 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 416 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 417 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 418 (len 64) ##########
+CFrame
+@@@
+,2ùΩ
+@@@
+5>M2{ø
+@@@
+{?Fß5>™>
+@@@
+Í≥öΩÉ¢ÑüÇz5&ÑPöî
+@@@
+
+
+########## PROP CHUNK 419 (len 26) ##########
+CameraSubject
+@@@
+
+
+########## PROP CHUNK 420 (len 23) ##########
+CameraType
+@@@
+
+
+########## PROP CHUNK 421 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 422 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 423 (len 24) ##########
+FieldOfView
+@@@
+
+
+########## PROP CHUNK 424 (len 28) ##########
+FieldOfViewMode
+@@@
+
+
+########## PROP CHUNK 425 (len 27) ##########
+Focus
+@@@
+⁄∞ÑQ
+@@@
+
+
+########## PROP CHUNK 426 (len 20) ##########
+HeadLocked
+@@@
+
+
+########## PROP CHUNK 427 (len 22) ##########
+HeadScale
+@@@
+
+
+########## PROP CHUNK 428 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 429 (len 23) ##########
+Name
+@@@
+Camera
+@@@
+
+
+########## PROP CHUNK 430 (len 29) ##########
+OrthographicMode
+@@@
+
+
+########## PROP CHUNK 431 (len 29) ##########
+OrthographicSize
+@@@
+
+
+########## PROP CHUNK 432 (len 27) ##########
+ProjectionType
+@@@
+
+
+########## PROP CHUNK 433 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 434 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 435 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 436 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 437 (len 30) ##########
+VRTiltAndRollEnabled
+@@@
+
+
+########## PROP CHUNK 438 (len 24) ##########
+ViewStretch
+@@@
+
+
+########## PROP CHUNK 439 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 440 (len 37) ##########
+BackgroundColor3
+@@@
+{ëëí{±±≤{
+@@@
+
+
+########## PROP CHUNK 441 (len 39) ##########
+BackgroundTransparency
+@@@
+
+
+########## PROP CHUNK 442 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 443 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 444 (len 17) ##########
+Enabled
+@@@
+
+
+########## PROP CHUNK 445 (len 107) ##########
+FontFace *
+@@@
+rbxasset://fonts/families/BuilderSans.jsonº
+@@@
+rbxasset://fonts/BuilderSans-Bold.otf
+@@@
+
+
+########## PROP CHUNK 446 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 447 (len 42) ##########
+HoverBackgroundColor3
+@@@
+
+
+########## PROP CHUNK 448 (len 41) ##########
+Name
+@@@
+ChannelTabsConfiguration
+@@@
+
+
+########## PROP CHUNK 449 (len 42) ##########
+SelectedTabTextColor3
+@@@
+
+
+########## PROP CHUNK 450 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 451 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 452 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 453 (len 31) ##########
+TextColor3
+@@@
+~__`~__`~__`
+@@@
+
+
+########## PROP CHUNK 454 (len 25) ##########
+TextSize
+@@@
+
+
+########## PROP CHUNK 455 (len 37) ##########
+TextStrokeColor3
+@@@
+
+
+########## PROP CHUNK 456 (len 39) ##########
+TextStrokeTransparency
+@@@
+
+
+########## PROP CHUNK 457 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 458 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 459 (len 27) ##########
+BubbleChatEnabled
+@@@
+
+
+########## PROP CHUNK 460 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 461 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 462 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 463 (len 24) ##########
+IsAutoMigrated
+@@@
+
+
+########## PROP CHUNK 464 (len 25) ##########
+LoadDefaultChat
+@@@
+
+
+########## PROP CHUNK 465 (len 21) ##########
+Name
+@@@
+Chat
+@@@
+
+
+########## PROP CHUNK 466 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 467 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 468 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 469 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 470 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 471 (len 29) ##########
+AutocompleteEnabled
+@@@
+
+
+########## PROP CHUNK 472 (len 37) ##########
+BackgroundColor3
+@@@
+{ëëí{±±≤{
+@@@
+
+
+########## PROP CHUNK 473 (len 39) ##########
+BackgroundTransparency
+@@@
+
+
+########## PROP CHUNK 474 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 475 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 476 (len 17) ##########
+Enabled
+@@@
+
+
+########## PROP CHUNK 477 (len 109) ##########
+FontFace *
+@@@
+rbxasset://fonts/families/BuilderSans.json
+@@@
+rbxasset://fonts/BuilderSans-Medium.otf
+@@@
+
+
+########## PROP CHUNK 478 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 479 (len 28) ##########
+KeyboardKeyCode
+@@@
+
+
+########## PROP CHUNK 480 (len 42) ##########
+Name
+@@@
+ChatInputBarConfiguration
+@@@
+
+
+########## PROP CHUNK 481 (len 38) ##########
+PlaceholderColor3
+@@@
+~eef~eef~eef
+@@@
+
+
+########## PROP CHUNK 482 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 483 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 484 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 485 (len 30) ##########
+TargetTextChannel
+@@@
+
+
+########## PROP CHUNK 486 (len 31) ##########
+TextColor3
+@@@
+
+
+########## PROP CHUNK 487 (len 25) ##########
+TextSize
+@@@
+
+
+########## PROP CHUNK 488 (len 37) ##########
+TextStrokeColor3
+@@@
+
+
+########## PROP CHUNK 489 (len 39) ##########
+TextStrokeTransparency
+@@@
+
+
+########## PROP CHUNK 490 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 491 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 492 (len 37) ##########
+BackgroundColor3
+@@@
+{ëëí{±±≤{
+@@@
+
+
+########## PROP CHUNK 493 (len 39) ##########
+BackgroundTransparency
+@@@
+333333
+@@@
+
+
+########## PROP CHUNK 494 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 495 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 496 (len 17) ##########
+Enabled
+@@@
+
+
+########## PROP CHUNK 497 (len 109) ##########
+FontFace *
+@@@
+rbxasset://fonts/families/BuilderSans.json
+@@@
+rbxasset://fonts/BuilderSans-Medium.otf
+@@@
+
+
+########## PROP CHUNK 498 (len 24) ##########
+HeightScale
+@@@
+
+
+########## PROP CHUNK 499 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 500 (len 32) ##########
+HorizontalAlignment
+@@@
+
+
+########## PROP CHUNK 501 (len 40) ##########
+Name
+@@@
+ChatWindowConfiguration
+@@@
+
+
+########## PROP CHUNK 502 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 503 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 504 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 505 (len 35) ##########
+TextChannelDisplayMode
+@@@
+
+
+########## PROP CHUNK 506 (len 31) ##########
+TextColor3
+@@@
+
+
+########## PROP CHUNK 507 (len 25) ##########
+TextSize
+@@@
+
+
+########## PROP CHUNK 508 (len 37) ##########
+TextStrokeColor3
+@@@
+
+
+########## PROP CHUNK 509 (len 39) ##########
+TextStrokeTransparency
+@@@
+
+
+########## PROP CHUNK 510 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 511 (len 30) ##########
+VerticalAlignment
+@@@
+
+
+########## PROP CHUNK 512 (len 23) ##########
+WidthScale
+@@@
+
+
+########## PROP CHUNK 513 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 514 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 515 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 516 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 517 (len 34) ##########
+Name
+@@@
+CollectionService
+@@@
+
+
+########## PROP CHUNK 518 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 519 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 520 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 521 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 522 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 523 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 524 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 525 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 526 (len 37) ##########
+Name
+@@@
+ContextActionService
+@@@
+
+
+########## PROP CHUNK 527 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 528 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 529 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 530 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 531 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 532 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 533 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 534 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 535 (len 31) ##########
+Name
+@@@
+CookiesService
+@@@
+
+
+########## PROP CHUNK 536 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 537 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 538 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 539 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 540 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 541 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 542 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 543 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 544 (len 21) ##########
+MaxItems
+@@@
+
+
+########## PROP CHUNK 545 (len 23) ##########
+Name
+@@@
+Debris
+@@@
+
+
+########## PROP CHUNK 546 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 547 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 548 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 549 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 550 (len 36) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 551 (len 23) ##########
+AutoLocalize
+@@@
+
+
+########## PROP CHUNK 552 (len 37) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 553 (len 39) ##########
+Color3
+@@@
+
+
+########## PROP CHUNK 554 (len 30) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 555 (len 48) ##########
+EmissiveMaskContent"
+@@@
+
+
+########## PROP CHUNK 556 (len 33) ##########
+EmissiveStrength
+@@@
+
+
+########## PROP CHUNK 557 (len 45) ##########
+EmissiveTint
+@@@
+
+
+########## PROP CHUNK 558 (len 21) ##########
+Face
+@@@
+
+
+########## PROP CHUNK 559 (len 50) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 560 (len 29) ##########
+MetalnessMap
+@@@
+
+
+########## PROP CHUNK 561 (len 29) ##########
+Name
+@@@
+face
+@@@
+face
+@@@
+
+
+########## PROP CHUNK 562 (len 26) ##########
+NormalMap
+@@@
+
+
+########## PROP CHUNK 563 (len 29) ##########
+ResampleMode
+@@@
+
+
+########## PROP CHUNK 564 (len 25) ##########
+Rotation
+@@@
+
+
+########## PROP CHUNK 565 (len 29) ##########
+RoughnessMap
+@@@
+
+
+########## PROP CHUNK 566 (len 36) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 567 (len 38) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 568 (len 21) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 569 (len 80) ##########
+Texture
+@@@
+rbxasset://textures/face.png
+@@@
+rbxasset://textures/face.png
+@@@
+
+
+########## PROP CHUNK 570 (len 28) ##########
+TexturePack
+@@@
+
+
+########## PROP CHUNK 571 (len 36) ##########
+TexturePackMetadata
+@@@
+
+
+########## PROP CHUNK 572 (len 29) ##########
+Transparency
+@@@
+
+
+########## PROP CHUNK 573 (len 33) ##########
+UVOffset
+@@@
+
+
+########## PROP CHUNK 574 (len 32) ##########
+UVScale
+@@@
+
+
+########## PROP CHUNK 575 (len 49) ##########
+UniqueId
+@@@
+''fx
+
+
+@@@
+Íjjdd>>ììiipp''??
+@@@
+
+
+########## PROP CHUNK 576 (len 23) ##########
+ZIndex
+@@@
+
+
+########## PROP CHUNK 577 (len 40) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 578 (len 45) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 579 (len 31) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 580 (len 66) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 581 (len 53) ##########
+IconTint
+@@@
+
+
+########## PROP CHUNK 582 (len 52) ##########
+Name
+@@@
+PetModels
+@@@
+Catalog
+@@@
+Marketplace
+@@@
+
+
+########## PROP CHUNK 583 (len 40) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 584 (len 46) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 585 (len 25) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 586 (len 65) ##########
+UniqueId
+@@@
+00YÉÑ
+
+
+
+@@@
+jj'dd≤>>
+@@@
+Òii∞pp
+@@@
+«''Ω??j
+@@@
+
+
+########## PROP CHUNK 587 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 588 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 589 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 590 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 591 (len 32) ##########
+Name
+@@@
+GamePassService
+@@@
+
+
+########## PROP CHUNK 592 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 593 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 594 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 595 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 596 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 597 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 598 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 599 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 600 (len 36) ##########
+Name
+@@@
+GuidRegistryService
+@@@
+
+
+########## PROP CHUNK 601 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 602 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 603 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 604 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 605 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 606 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 607 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 608 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 609 (len 21) ##########
+HttpEnabled
+@@@
+
+
+########## PROP CHUNK 610 (len 28) ##########
+Name
+@@@
+HttpService
+@@@
+
+
+########## PROP CHUNK 611 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 612 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 613 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 614 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 615 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 616 (len 25) ##########
+AutoJumpEnabled
+@@@
+
+
+########## PROP CHUNK 617 (len 20) ##########
+AutoRotate
+@@@
+
+
+########## PROP CHUNK 618 (len 33) ##########
+AutomaticScalingEnabled
+@@@
+
+
+########## PROP CHUNK 619 (len 28) ##########
+BreakJointsOnDeath
+@@@
+
+
+########## PROP CHUNK 620 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 621 (len 26) ##########
+CollisionType
+@@@
+
+
+########## PROP CHUNK 622 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 623 (len 32) ##########
+DisplayDistanceType
+@@@
+
+
+########## PROP CHUNK 624 (len 24) ##########
+DisplayName
+@@@
+
+
+########## PROP CHUNK 625 (len 30) ##########
+EvaluateStateMachine
+@@@
+
+
+########## PROP CHUNK 626 (len 34) ##########
+HealthDisplayDistance
+@@@
+
+
+########## PROP CHUNK 627 (len 30) ##########
+HealthDisplayType
+@@@
+
+
+########## PROP CHUNK 628 (len 23) ##########
+Health_XML
+@@@
+
+
+########## PROP CHUNK 629 (len 22) ##########
+HipHeight
+@@@
+
+
+########## PROP CHUNK 630 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 631 (len 38) ##########
+InternalBodyScale
+@@@
+
+
+########## PROP CHUNK 632 (len 30) ##########
+InternalHeadScale
+@@@
+
+
+########## PROP CHUNK 633 (len 23) ##########
+JumpHeight
+@@@
+
+
+########## PROP CHUNK 634 (len 22) ##########
+JumpPower
+@@@
+
+
+########## PROP CHUNK 635 (len 22) ##########
+MaxHealth
+@@@
+
+
+########## PROP CHUNK 636 (len 26) ##########
+MaxSlopeAngle
+@@@
+
+
+########## PROP CHUNK 637 (len 25) ##########
+Name
+@@@
+Humanoid
+@@@
+
+
+########## PROP CHUNK 638 (len 32) ##########
+NameDisplayDistance
+@@@
+
+
+########## PROP CHUNK 639 (len 26) ##########
+NameOcclusion
+@@@
+
+
+########## PROP CHUNK 640 (len 22) ##########
+RequiresNeck
+@@@
+
+
+########## PROP CHUNK 641 (len 20) ##########
+RigType
+@@@
+
+
+########## PROP CHUNK 642 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 643 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 644 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 645 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 646 (len 22) ##########
+UseJumpPower
+@@@
+
+
+########## PROP CHUNK 647 (len 22) ##########
+WalkSpeed
+@@@
+
+
+########## PROP CHUNK 648 (len 16) ##########
+Active
+@@@
+
+
+########## PROP CHUNK 649 (len 28) ##########
+AnchorPoint
+@@@
+
+
+########## PROP CHUNK 650 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 651 (len 22) ##########
+AutoLocalize
+@@@
+
+
+########## PROP CHUNK 652 (len 26) ##########
+AutomaticSize
+@@@
+
+
+########## PROP CHUNK 653 (len 37) ##########
+BackgroundColor3
+@@@
+
+
+########## PROP CHUNK 654 (len 35) ##########
+BackgroundTransparency
+@@@
+
+
+########## PROP CHUNK 655 (len 33) ##########
+BorderColor3
+@@@
+{±±¥|QQR|©©¨
+@@@
+
+
+########## PROP CHUNK 656 (len 23) ##########
+BorderMode
+@@@
+
+
+########## PROP CHUNK 657 (len 28) ##########
+BorderSizePixel
+@@@
+
+
+########## PROP CHUNK 658 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 659 (len 26) ##########
+ClipsDescendants
+@@@
+
+
+########## PROP CHUNK 660 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 661 (len 19) ##########
+Draggable
+@@@
+
+
+########## PROP CHUNK 662 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 663 (len 18) ##########
+Image
+@@@
+
+
+########## PROP CHUNK 664 (len 32) ##########
+ImageColor3
+@@@
+
+
+########## PROP CHUNK 665 (len 32) ##########
+ImageRectOffset
+@@@
+
+
+########## PROP CHUNK 666 (len 30) ##########
+ImageRectSize
+@@@
+
+
+########## PROP CHUNK 667 (len 30) ##########
+ImageTransparency
+@@@
+
+
+########## PROP CHUNK 668 (len 22) ##########
+Interactable
+@@@
+
+
+########## PROP CHUNK 669 (len 24) ##########
+LayoutOrder
+@@@
+
+
+########## PROP CHUNK 670 (len 27) ##########
+Name
+@@@
+ImageLabel
+@@@
+
+
+########## PROP CHUNK 671 (len 30) ##########
+NextSelectionDown
+@@@
+
+
+########## PROP CHUNK 672 (len 30) ##########
+NextSelectionLeft
+@@@
+
+
+########## PROP CHUNK 673 (len 31) ##########
+NextSelectionRight
+@@@
+
+
+########## PROP CHUNK 674 (len 28) ##########
+NextSelectionUp
+@@@
+
+
+########## PROP CHUNK 675 (len 33) ##########
+Position
+@@@
+
+
+########## PROP CHUNK 676 (len 25) ##########
+ResampleMode
+@@@
+
+
+########## PROP CHUNK 677 (len 34) ##########
+RootLocalizationTable
+@@@
+
+
+########## PROP CHUNK 678 (len 21) ##########
+Rotation
+@@@
+
+
+########## PROP CHUNK 679 (len 22) ##########
+ScaleType
+@@@
+
+
+########## PROP CHUNK 680 (len 20) ##########
+Selectable
+@@@
+
+
+########## PROP CHUNK 681 (len 34) ##########
+SelectionBehaviorDown
+@@@
+
+
+########## PROP CHUNK 682 (len 34) ##########
+SelectionBehaviorLeft
+@@@
+
+
+########## PROP CHUNK 683 (len 35) ##########
+SelectionBehaviorRight
+@@@
+
+
+########## PROP CHUNK 684 (len 32) ##########
+SelectionBehaviorUp
+@@@
+
+
+########## PROP CHUNK 685 (len 24) ##########
+SelectionGroup
+@@@
+
+
+########## PROP CHUNK 686 (len 33) ##########
+SelectionImageObject
+@@@
+
+
+########## PROP CHUNK 687 (len 27) ##########
+SelectionOrder
+@@@
+
+
+########## PROP CHUNK 688 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 689 (len 17) ##########
+Sink
+@@@
+
+
+########## PROP CHUNK 690 (len 29) ##########
+Size
+@@@
+
+
+########## PROP CHUNK 691 (len 27) ##########
+SizeConstraint
+@@@
+
+
+########## PROP CHUNK 692 (len 36) ##########
+SliceCenter
+@@@
+
+
+########## PROP CHUNK 693 (len 23) ##########
+SliceScale
+@@@
+
+
+########## PROP CHUNK 694 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 695 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 696 (len 33) ##########
+TileSize
+@@@
+
+
+########## PROP CHUNK 697 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 698 (len 17) ##########
+Visible
+@@@
+
+
+########## PROP CHUNK 699 (len 19) ##########
+ZIndex
+@@@
+
+
+########## PROP CHUNK 700 (len 31) ##########
+AllowInsertFreeModels
+@@@
+
+
+########## PROP CHUNK 701 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 702 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 703 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 704 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 705 (len 30) ##########
+Name
+@@@
+InsertService
+@@@
+
+
+########## PROP CHUNK 706 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 707 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 708 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 709 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 710 (len 48) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 711 (len 61) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 712 (len 33) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 713 (len 98) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 714 (len 118) ##########
+Name
+@@@
+FilteredSelection
+@@@
+FilteredSelection
+@@@
+FilteredSelection
+@@@
+FilteredSelection
+@@@
+FilteredSelection
+@@@
+
+
+########## PROP CHUNK 715 (len 48) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 716 (len 62) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 717 (len 33) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 718 (len 97) ##########
+UniqueId
+@@@
+ÈBCDE
+
+
+
+
+
+@@@
+LLLLL•••••JJJJJ
+@@@
+SSSSSCCCCC
+@@@
+
+
+########## PROP CHUNK 719 (len 56) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 720 (len 77) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 721 (len 35) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 722 (len 130) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 723 (len 97) ##########
+Name
+@@@
+Keyframe
+@@@
+Keyframe
+@@@
+Keyframe
+@@@
+Keyframe
+@@@
+Keyframe
+@@@
+Keyframe
+@@@
+Keyframe
+@@@
+
+
+########## PROP CHUNK 724 (len 56) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 725 (len 78) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 726 (len 41) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 727 (len 41) ##########
+Time
+@@@
+
+
+########## PROP CHUNK 728 (len 129) ##########
+UniqueId
+@@@
+eeeeÑÑÑ
+@@@
+',1äèî
+
+
+
+
+
+
+
+@@@
+Íjjjjjjjddddddd>>>>>>>ìììììììiiiiiiippppppp'''''''???????
+@@@
+
+
+########## PROP CHUNK 729 (len 36) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 730 (len 34) ##########
+AuthoredHipHeight
+@@@
+
+
+########## PROP CHUNK 731 (len 37) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 732 (len 30) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 733 (len 65) ##########
+GuidBinaryString
+@@@
+ÌCBê)µ
+
+@@@
+ÌCBê)µ
+
+@@@
+
+
+########## PROP CHUNK 734 (len 50) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 735 (len 15) ##########
+Loop
+@@@
+
+
+########## PROP CHUNK 736 (len 54) ##########
+Name
+@@@
+Automatic Save
+@@@
+Anima
+@@@
+√£o Palhinha
+@@@
+
+
+########## PROP CHUNK 737 (len 25) ##########
+Priority
+@@@
+
+
+########## PROP CHUNK 738 (len 36) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 739 (len 38) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 740 (len 21) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 741 (len 49) ##########
+UniqueId
+@@@
+Íjjdd>>ììiipp''??
+@@@
+
+
+########## PROP CHUNK 742 (len 28) ##########
+Ambient
+@@@
+
+
+########## PROP CHUNK 743 (len 121) ##########
+AttributesSerialize
+@@@
+RBX_LightingTechnologyUnifiedMigration
+@@@
+RBX_OriginalTechnologyOnFileLoad
+@@@
+
+
+########## PROP CHUNK 744 (len 23) ##########
+Brightness
+@@@
+
+
+########## PROP CHUNK 745 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 746 (len 38) ##########
+ColorShift_Bottom
+@@@
+
+
+########## PROP CHUNK 747 (len 35) ##########
+ColorShift_Top
+@@@
+
+
+########## PROP CHUNK 748 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 749 (len 36) ##########
+EnvironmentDiffuseScale
+@@@
+
+
+########## PROP CHUNK 750 (len 37) ##########
+EnvironmentSpecularScale
+@@@
+
+
+########## PROP CHUNK 751 (len 33) ##########
+ExposureCompensation
+@@@
+
+
+########## PROP CHUNK 752 (len 34) ##########
+ExtendLightRangeTo120
+@@@
+
+
+########## PROP CHUNK 753 (len 29) ##########
+FogColor
+@@@
+~ÅÅÑ~ÅÅÑ~ÅÅÑ
+@@@
+
+
+########## PROP CHUNK 754 (len 19) ##########
+FogEnd
+@@@
+
+
+########## PROP CHUNK 755 (len 21) ##########
+FogStart
+@@@
+
+
+########## PROP CHUNK 756 (len 31) ##########
+GeographicLatitude
+@@@
+
+
+########## PROP CHUNK 757 (len 23) ##########
+GlobalShadows
+@@@
+
+
+########## PROP CHUNK 758 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 759 (len 26) ##########
+LightingStyle
+@@@
+
+
+########## PROP CHUNK 760 (len 25) ##########
+Name
+@@@
+Lighting
+@@@
+
+
+########## PROP CHUNK 761 (len 35) ##########
+OutdoorAmbient
+@@@
+
+
+########## PROP CHUNK 762 (len 18) ##########
+Outlines
+@@@
+
+
+########## PROP CHUNK 763 (len 35) ##########
+PrioritizeLightingQuality
+@@@
+
+
+########## PROP CHUNK 764 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 765 (len 27) ##########
+ShadowSoftness
+@@@
+|ôôö
+@@@
+
+
+########## PROP CHUNK 766 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 767 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 768 (len 23) ##########
+Technology
+@@@
+
+
+########## PROP CHUNK 769 (len 30) ##########
+TimeOfDay
+@@@
+14:00:00
+@@@
+
+
+########## PROP CHUNK 770 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 771 (len 44) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 772 (len 53) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 773 (len 32) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 774 (len 21) ##########
+Disabled
+@@@
+
+
+########## PROP CHUNK 775 (len 82) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 776 (len 37) ##########
+LinkedSource
+@@@
+
+
+########## PROP CHUNK 777 (len 79) ##########
+Name
+@@@
+LocalScript	
+@@@
+PetClient
+@@@
+InventoryController
+@@@
+LocalScript
+@@@
+
+
+########## PROP CHUNK 778 (len 35) ##########
+RunContext
+@@@
+
+
+########## PROP CHUNK 779 (len 187) ##########
+ScriptGuid
+@@@
+{7AEF3515-7D22-4412-AC94-1A0B08F7CFD7}&
+@@@
+{0DB2D9AE-A68F-4319-9CA2-58E0D0DD5E06}&
+@@@
+{7012C577-1CA9-4DC1-8AA1-C0051A9A2D6D}&
+@@@
+{B7FB301D-EEB0-4C64-AC1D-DDF7BB17A7E9}
+@@@
+
+
+########## PROP CHUNK 780 (len 44) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 781 (len 13218) ##########
+Source
+@@@
+local SoundService = game:GetService("SoundService")
+
+-- Cria ou localiza o som no SoundService
+local backgroundMusic = Instance.new("Sound")
+backgroundMusic.SoundId = "rbxassetid://122555605301622"
+backgroundMusic.Volume = 0.5
+backgroundMusic.Looped = true
+backgroundMusic.Parent = SoundService
+
+-- Come
+@@@
+√ßa a tocar imediatamente
+backgroundMusic:Play()n
+@@@
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+
+local PetUtil = require(ReplicatedStorage:WaitForChild("PetUtil"))
+local petModelsFolder = ReplicatedStorage:WaitForChild("PetModels")
+
+-- X = lado, Y = altura, Z = para tr
+@@@
+√°s (valores maiores = mais atr
+@@@
+√°s)
+local BASE_OFFSET = CFrame.new(1.8, 2.6, 3.4)
+local FLOAT_HEIGHT = 0.45  -- quanto sobe e desce
+local FLOAT_SPEED = 1.8    -- velocidade do balan
+@@@
+√ßo
+local SWAY = 0.25          -- balan
+@@@
+√ßo lateral
+local TILT = 0.06          -- inclina
+@@@
+√£o em radianos
+local FOLLOW_SPEED = 10    -- menor = mais "pregui
+@@@
+√ßosa" a seguir
+
+local container = workspace:FindFirstChild("ClientPets")
+if not container then
+	container = Instance.new("Folder")
+	container.Name = "ClientPets"
+	container.Parent = workspace
+end
+
+local active = {}   -- [player] = model
+local smoothed = {} -- [player] = CFrame suavizado
+
+local function removePet(player)
+	local model = active[player]
+	if model then
+		model:Destroy()
+		active[player] = nil
+	end
+	smoothed[player] = nil
+end
+
+local function refreshPet(player)
+	removePet(player)
+
+	local petName = player:GetAttribute("EquippedPet")
+	if typeof(petName) ~= "string" then return end
+
+	local template = petModelsFolder:FindFirstChild(petName)
+	if not template or not template:IsA("Model") then
+		warn("[PetClient] Modelo n
+@@@
+√£o encontrado: " .. petName)
+		return
+	end
+
+	local model = PetUtil.clonePet(template)
+	if not model then
+		warn("[PetClient] clonePet falhou para: " .. petName)
+		return
+	end
+
+	model.Name = "PetBubble_" .. player.Name
+	model.Parent = container
+	active[player] = model
+end
+
+local function track(player)
+	refreshPet(player)
+	player:GetAttributeChangedSignal("EquippedPet"):Connect(function()
+		refreshPet(player)
+	end)
+end
+
+Players.PlayerAdded:Connect(track)
+for _, p in ipairs(Players:GetPlayers()) do
+	track(p)
+end
+
+Players.PlayerRemoving:Connect(removePet)
+
+RunService.RenderStepped:Connect(function(dt)
+	local t = os.clock()
+	local alpha = 1 - math.exp(-FOLLOW_SPEED * dt)
+
+	for player, model in pairs(active) do
+		local character = player.Character
+		local root = character and (
+			character:FindFirstChild("HumanoidRootPart")
+				or character:FindFirstChild("UpperTorso")
+				or character:FindFirstChild("Torso")
+		)
+		if root then
+			-- alvo: atr
+@@@
+√°s do jogador (sem o balan
+@@@
+√ßo)
+			local target = root.CFrame * BASE_OFFSET
+
+			-- suaviza o seguimento
+			local current = smoothed[player]
+			if not current then
+				current = target
+			else
+				current = current:Lerp(target, alpha)
+			end
+			smoothed[player] = current
+
+			-- balan
+@@@
+√ßo por cima do seguimento
+			local bob = math.sin(t * FLOAT_SPEED) * FLOAT_HEIGHT
+			local sway = math.sin(t * FLOAT_SPEED * 0.7) * SWAY
+			local tilt = math.sin(t * FLOAT_SPEED * 1.3) * TILT
+
+			model:PivotTo(current * CFrame.new(sway, bob, 0) * CFrame.Angles(0, 0, tilt))
+		end
+	end
+end)
+@@@
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local HttpService = game:GetService("HttpService")
+
+local PetUtil = require(ReplicatedStorage:WaitForChild("PetUtil"))
+local equipEvent = ReplicatedStorage:WaitForChild("EquipPet")
+local unequipEvent = ReplicatedStorage:WaitForChild("UnequipPet")
+local petModelsFolder = ReplicatedStorage:WaitForChild("PetModels")
+
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+
+local SLOT_COUNT = 20
+local GREEN = Color3.fromRGB(60, 180, 90)
+local RED = Color3.fromRGB(200, 70, 70)
+local PANEL_BG = Color3.fromRGB(24, 26, 34)
+local SLOT_BG = Color3.fromRGB(38, 41, 54)
+
+-- L
+@@@
+√™ a lista que o servidor publica no Attribute "OwnedPets"
+local function getOwnedPets()
+	local raw = player:GetAttribute("OwnedPets")
+	if typeof(raw) ~= "string" then return {} end
+	local ok, list = pcall(function()
+		return HttpService:JSONDecode(raw)
+	end)
+	if ok and type(list) == "table" then
+		return list
+	end
+	return {}
+end
+
+local function corner(parent, radius)
+	local c = Instance.new("UICorner")
+	c.CornerRadius = UDim.new(0, radius)
+	c.Parent = parent
+end
+
+-- ===== UI =====
+local gui = Instance.new("ScreenGui")
+gui.Name = "PetInventory"
+gui.ResetOnSpawn = false
+gui.Parent = playerGui
+
+local openButton = Instance.new("TextButton")
+openButton.Name = "OpenButton"
+openButton.Size = UDim2.fromOffset(60, 60)
+openButton.Position = UDim2.new(0, 16, 1, -76)
+openButton.BackgroundColor3 = PANEL_BG
+openButton.Text = "
+@@@
+üéí"
+openButton.TextSize = 30
+openButton.Parent = gui
+corner(openButton, 14)
+
+local panel = Instance.new("Frame")
+panel.Name = "Panel"
+panel.AnchorPoint = Vector2.new(0.5, 0.5)
+panel.Position = UDim2.fromScale(0.5, 0.5)
+panel.Size = UDim2.fromOffset(520, 400)
+panel.BackgroundColor3 = PANEL_BG
+panel.Visible = false
+panel.Parent = gui
+corner(panel, 16)
+
+local sizeLimit = Instance.new("UISizeConstraint")
+sizeLimit.MaxSize = Vector2.new(520, 400)
+sizeLimit.Parent = panel
+
+local title = Instance.new("TextLabel")
+title.Size = UDim2.new(1, -60, 0, 40)
+title.Position = UDim2.fromOffset(16, 6)
+title.BackgroundTransparency = 1
+title.Font = Enum.Font.GothamBold
+title.TextSize = 20
+title.TextColor3 = Color3.new(1, 1, 1)
+title.TextXAlignment = Enum.TextXAlignment.Left
+title.Parent = panel
+
+local closeButton = Instance.new("TextButton")
+closeButton.Size = UDim2.fromOffset(32, 32)
+closeButton.Position = UDim2.new(1, -44, 0, 10)
+closeButton.BackgroundColor3 = RED
+closeButton.Text = "X"
+closeButton.Font = Enum.Font.GothamBold
+closeButton.TextSize = 16
+closeButton.TextColor3 = Color3.new(1, 1, 1)
+closeButton.Parent = panel
+corner(closeButton, 8)
+
+local scroll = Instance.new("ScrollingFrame")
+scroll.Position = UDim2.fromOffset(12, 52)
+scroll.Size = UDim2.new(1, -24, 1, -64)
+scroll.BackgroundTransparency = 1
+scroll.BorderSizePixel = 0
+scroll.ScrollBarThickness = 6
+scroll.CanvasSize = UDim2.new()
+scroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+scroll.Parent = panel
+
+local grid = Instance.new("UIGridLayout")
+grid.CellSize = UDim2.fromOffset(112, 150)
+grid.CellPadding = UDim2.fromOffset(8, 8)
+grid.SortOrder = Enum.SortOrder.LayoutOrder
+grid.Parent = scroll
+
+-- ===== Slots =====
+local spinners = {}    -- pets a rodar nos ViewportFrames
+local slotButtons = {} -- { button = ..., petId = ... }
+
+local function buildViewport(parent, template)
+	local vf = Instance.new("ViewportFrame")
+	vf.Position = UDim2.fromOffset(6, 6)
+	vf.Size = UDim2.new(1, -12, 0, 84)
+	vf.BackgroundTransparency = 1
+	vf.Ambient = Color3.fromRGB(170, 170, 170)
+	vf.LightColor = Color3.fromRGB(255, 255, 255)
+	vf.LightDirection = Vector3.new(-1, -1, -1)
+	vf.Parent = parent
+
+	local model = PetUtil.clonePet(template)
+	if not model then return end
+	model.Parent = vf
+
+	local cam = Instance.new("Camera")
+	cam.Parent = vf
+	vf.CurrentCamera = cam
+
+	local boxCF, boxSize = model:GetBoundingBox()
+	local center = boxCF.Position
+	local dist = math.max(boxSize.X, boxSize.Y, boxSize.Z) * 1.6
+	cam.CFrame = CFrame.new(center + Vector3.new(0, boxSize.Y * 0.15, dist), center)
+
+	table.insert(spinners, {
+		model = model,
+		center = center,
+		baseCF = model:GetPivot(),
+		angle = 0,
+	})
+end
+
+local function refreshButtons()
+	local equippedId = player:GetAttribute("EquippedPetId")
+	for _, s in ipairs(slotButtons) do
+		if equippedId == s.petId then
+			s.button.Text = "Unequip"
+			s.button.BackgroundColor3 = RED
+		else
+			s.button.Text = "Equip"
+			s.button.BackgroundColor3 = GREEN
+		end
+	end
+end
+
+local function render()
+	-- limpa o que existia
+	for _, child in ipairs(scroll:GetChildren()) do
+		if child:IsA("Frame") then
+			child:Destroy()
+		end
+	end
+	table.clear(spinners)
+	table.clear(slotButtons)
+
+	local owned = getOwnedPets()
+	title.Text = string.format("Os meus pets  (%d/%d)", #owned, SLOT_COUNT)
+
+	for i = 1, SLOT_COUNT do
+		local slot = Instance.new("Frame")
+		slot.Name = "Slot" .. i
+		slot.LayoutOrder = i
+		slot.BackgroundColor3 = SLOT_BG
+		slot.Parent = scroll
+		corner(slot, 10)
+
+		local pet = owned[i]
+		local template = pet and petModelsFolder:FindFirstChild(pet.name)
+
+		if pet and template then
+			buildViewport(slot, template)
+
+			local nameLabel = Instance.new("TextLabel")
+			nameLabel.Position = UDim2.fromOffset(6, 92)
+			nameLabel.Size = UDim2.new(1, -12, 0, 18)
+			nameLabel.BackgroundTransparency = 1
+			nameLabel.Text = pet.name
+			nameLabel.Font = Enum.Font.GothamMedium
+			nameLabel.TextSize = 13
+			nameLabel.TextColor3 = Color3.new(1, 1, 1)
+			nameLabel.TextTruncate = Enum.TextTruncate.AtEnd
+			nameLabel.Parent = slot
+
+			local button = Instance.new("TextButton")
+			button.Position = UDim2.fromOffset(8, 114)
+			button.Size = UDim2.new(1, -16, 0, 28)
+			button.Font = Enum.Font.GothamBold
+			button.TextSize = 14
+			button.TextColor3 = Color3.new(1, 1, 1)
+			button.Parent = slot
+			corner(button, 8)
+
+			table.insert(slotButtons, { button = button, petId = pet.id })
+
+			button.MouseButton1Click:Connect(function()
+				if player:GetAttribute("EquippedPetId") == pet.id then
+					unequipEvent:FireServer()
+				else
+					equipEvent:FireServer(pet.id)
+				end
+			end)
+		else
+			slot.BackgroundTransparency = 0.5
+		end
+	end
+
+	refreshButtons()
+end
+
+render()
+player:GetAttributeChangedSignal("OwnedPets"):Connect(render)
+player:GetAttributeChangedSignal("EquippedPetId"):Connect(refreshButtons)
+
+-- ===== Abrir / fechar =====
+openButton.MouseButton1Click:Connect(function()
+	panel.Visible = not panel.Visible
+end)
+closeButton.MouseButton1Click:Connect(function()
+	panel.Visible = false
+end)
+
+-- ===== Rota
+@@@
+√£o (s
+@@@
+√≥ enquanto o painel est
+@@@
+√° aberto) =====
+RunService.RenderStepped:Connect(function(dt)
+	if not panel.Visible then return end
+	for _, s in ipairs(spinners) do
+		s.angle += math.rad(40) * dt
+		s.model:PivotTo(
+			CFrame.new(s.center) * CFrame.Angles(0, s.angle, 0) * CFrame.new(-s.center) * s.baseCF
+		)
+	end
+end)Ω
+@@@
+local tool = script.Parent
+local handle = tool:WaitForChild("Handle")
+local tip = handle:WaitForChild("BubbleTip")
+
+local TweenService = game:GetService("TweenService")
+local RunService = game:GetService("RunService")
+
+-- ID da anima
+@@@
+√£o (se publicares uma anima
+@@@
+√£o nova, troca aqui)
+local ANIMATION_ID = "rbxassetid://98456842603271"
+
+-- A anima
+@@@
+√£o congela este tempo (em segundos) antes do fim,
+-- ficando parada na pose final (m
+@@@
+√£o na boca)
+local FREEZE_MARGIN = 0.05
+
+local sound = Instance.new("Sound")
+sound.Name = "PopSound"
+sound.SoundId = "rbxassetid://1289263994"
+sound.Volume = 1
+sound.Parent = tool
+
+local animationTrack = nil
+local freezeConn = nil
+local blowing = false
+
+local function blowBubble()
+	if blowing then return end
+	blowing = true
+
+	local bubble = Instance.new("Part")
+	bubble.Shape = Enum.PartType.Ball
+	bubble.Material = Enum.Material.Glass
+	bubble.Color = Color3.fromRGB(120, 190, 255) -- azul claro
+	bubble.Transparency = 0.6
+	bubble.CanCollide = false
+	bubble.Anchored = false
+	bubble.Massless = true
+	bubble.Size = Vector3.new(0.05, 0.05, 0.05)
+	bubble.CFrame = tip.WorldCFrame -- a bolha nasce no attachment BubbleTip
+	bubble.Parent = workspace
+
+	local weld = Instance.new("WeldConstraint")
+	weld.Part0 = bubble
+	weld.Part1 = handle
+	weld.Parent = bubble
+
+	local growTime = 1.2
+	local targetSize = Vector3.new(1, 1, 1)
+
+	local tween = TweenService:Create(bubble, TweenInfo.new(growTime, Enum.EasingStyle.Sine), {Size = targetSize})
+	tween:Play()
+
+	tween.Completed:Connect(function()
+		sound:Play()
+		bubble:Destroy()
+		blowing = false
+	end)
+end
+
+local function stopAnimation()
+	if freezeConn then
+		freezeConn:Disconnect()
+		freezeConn = nil
+	end
+	if animationTrack then
+		animationTrack:Stop(0.1)
+		animationTrack = nil
+	end
+end
+
+tool.Equipped:Connect(function()
+	stopAnimation()
+
+	local character = tool.Parent
+	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+	local animator = humanoid and humanoid:FindFirstChildOfClass("Animator")
+	if not animator then return end
+
+	local anim = Instance.new("Animation")
+	anim.AnimationId = ANIMATION_ID
+
+	local track = animator:LoadAnimation(anim)
+	animationTrack = track
+	track.Priority = Enum.AnimationPriority.Action
+	track.Looped = false
+
+	-- espera a anima
+@@@
+√£o carregar para saber a dura
+@@@
+√£o real
+	local waited = 0
+	while track.Length == 0 and waited < 5 do
+		waited += task.wait()
+	end
+
+	-- a tool foi largada enquanto carregava
+	if animationTrack ~= track then return end
+
+	if track.Length == 0 then
+		warn("N
+@@@
+√£o foi poss
+@@@
+√≠vel carregar a anima
+@@@
+√£o: " .. ANIMATION_ID)
+		return
+	end
+
+	track:Play(0.1)
+
+	-- congela a anima
+@@@
+√£o mesmo antes de ela acabar, com a m
+@@@
+√£o na boca
+	local freezeAt = math.max(track.Length - FREEZE_MARGIN, 0)
+	freezeConn = RunService.Heartbeat:Connect(function()
+		if track.TimePosition >= freezeAt then
+			freezeConn:Disconnect()
+			freezeConn = nil
+			track:AdjustSpeed(0)
+		end
+	end)
+end)
+
+tool.Unequipped:Connect(stopAnimation)
+
+tool.Activated:Connect(blowBubble)
+@@@
+
+
+########## PROP CHUNK 782 (len 54) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 783 (len 29) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 784 (len 81) ##########
+UniqueId
+@@@
+		!	Xd
+@@@
+`
+
+
+
+
+@@@
+≈]Lj6å•d
+@@@
+€J>k
+@@@
+S'm≠C?&ø
+@@@
+
+
+########## PROP CHUNK 785 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 786 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 787 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 788 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 789 (len 36) ##########
+Name
+@@@
+LocalizationService
+@@@
+
+
+########## PROP CHUNK 790 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 791 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 792 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 793 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 794 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 795 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 796 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 797 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 798 (len 25) ##########
+Name
+@@@
+Instance
+@@@
+
+
+########## PROP CHUNK 799 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 800 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 801 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 802 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 803 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 804 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 805 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 806 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 807 (len 30) ##########
+Name
+@@@
+LuaWebService
+@@@
+
+
+########## PROP CHUNK 808 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 809 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 810 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 811 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 812 (len 31) ##########
+AsphaltName
+@@@
+Asphalt
+@@@
+
+
+########## PROP CHUNK 813 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 814 (len 29) ##########
+BasaltName
+@@@
+Basalt
+@@@
+
+
+########## PROP CHUNK 815 (len 27) ##########
+BrickName
+@@@
+Brick
+@@@
+
+
+########## PROP CHUNK 816 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 817 (len 35) ##########
+CardboardName
+@@@
+Cardboard
+@@@
+
+
+########## PROP CHUNK 818 (len 29) ##########
+CarpetName
+@@@
+Carpet
+@@@
+
+
+########## PROP CHUNK 819 (len 41) ##########
+CeramicTilesName
+@@@
+
+
+########## PROP CHUNK 820 (len 43) ##########
+ClayRoofTilesName
+@@@
+ClayRoofTiles
+@@@
+
+
+########## PROP CHUNK 821 (len 39) ##########
+CobblestoneName
+@@@
+Cobblestone
+@@@
+
+
+########## PROP CHUNK 822 (len 33) ##########
+ConcreteName
+@@@
+Concrete
+@@@
+
+
+########## PROP CHUNK 823 (len 43) ##########
+CorrodedMetalName
+@@@
+CorrodedMetal
+@@@
+
+
+########## PROP CHUNK 824 (len 39) ##########
+CrackedLavaName
+@@@
+CrackedLava
+@@@
+
+
+########## PROP CHUNK 825 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 826 (len 41) ##########
+DiamondPlateName
+@@@
+
+
+########## PROP CHUNK 827 (len 29) ##########
+FabricName
+@@@
+Fabric
+@@@
+
+
+########## PROP CHUNK 828 (len 25) ##########
+FoilName
+@@@
+Foil
+@@@
+
+
+########## PROP CHUNK 829 (len 31) ##########
+GlacierName
+@@@
+Glacier
+@@@
+
+
+########## PROP CHUNK 830 (len 31) ##########
+GraniteName
+@@@
+Granite
+@@@
+
+
+########## PROP CHUNK 831 (len 27) ##########
+GrassName
+@@@
+Grass
+@@@
+
+
+########## PROP CHUNK 832 (len 29) ##########
+GroundName
+@@@
+Ground
+@@@
+
+
+########## PROP CHUNK 833 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 834 (len 23) ##########
+IceName
+@@@
+
+
+########## PROP CHUNK 835 (len 37) ##########
+LeafyGrassName
+@@@
+LeafyGrass
+@@@
+
+
+########## PROP CHUNK 836 (len 31) ##########
+LeatherName
+@@@
+Leather
+@@@
+
+
+########## PROP CHUNK 837 (len 35) ##########
+LimestoneName
+@@@
+Limestone
+@@@
+
+
+########## PROP CHUNK 838 (len 29) ##########
+MarbleName
+@@@
+Marble
+@@@
+
+
+########## PROP CHUNK 839 (len 27) ##########
+MetalName
+@@@
+Metal
+@@@
+
+
+########## PROP CHUNK 840 (len 23) ##########
+MudName
+@@@
+
+
+########## PROP CHUNK 841 (len 32) ##########
+Name
+@@@
+MaterialService
+@@@
+
+
+########## PROP CHUNK 842 (len 33) ##########
+PavementName
+@@@
+Pavement
+@@@
+
+
+########## PROP CHUNK 843 (len 29) ##########
+PebbleName
+@@@
+Pebble
+@@@
+
+
+########## PROP CHUNK 844 (len 31) ##########
+PlasterName
+@@@
+Plaster
+@@@
+
+
+########## PROP CHUNK 845 (len 31) ##########
+PlasticName
+@@@
+Plastic
+@@@
+
+
+########## PROP CHUNK 846 (len 25) ##########
+RockName
+@@@
+Rock
+@@@
+
+
+########## PROP CHUNK 847 (len 41) ##########
+RoofShinglesName
+@@@
+
+
+########## PROP CHUNK 848 (len 29) ##########
+RubberName
+@@@
+Rubber
+@@@
+
+
+########## PROP CHUNK 849 (len 25) ##########
+SaltName
+@@@
+Salt
+@@@
+
+
+########## PROP CHUNK 850 (len 25) ##########
+SandName
+@@@
+Sand
+@@@
+
+
+########## PROP CHUNK 851 (len 35) ##########
+SandstoneName
+@@@
+Sandstone
+@@@
+
+
+########## PROP CHUNK 852 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 853 (len 27) ##########
+SlateName
+@@@
+Slate
+@@@
+
+
+########## PROP CHUNK 854 (len 43) ##########
+SmoothPlasticName
+@@@
+SmoothPlastic
+@@@
+
+
+########## PROP CHUNK 855 (len 25) ##########
+SnowName
+@@@
+Snow
+@@@
+
+
+########## PROP CHUNK 856 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 857 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 858 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 859 (len 29) ##########
+Use2022MaterialsXml
+@@@
+
+
+########## PROP CHUNK 860 (len 25) ##########
+WoodName
+@@@
+Wood
+@@@
+
+
+########## PROP CHUNK 861 (len 37) ##########
+WoodPlanksName
+@@@
+WoodPlanks
+@@@
+
+
+########## PROP CHUNK 862 (len 85) ##########
+AeroMeshData
+@@@
+
+
+########## PROP CHUNK 863 (len 33) ##########
+Anchored
+@@@
+
+
+########## PROP CHUNK 864 (len 92) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 865 (len 40) ##########
+AudioCanCollide
+@@@
+
+
+########## PROP CHUNK 866 (len 83) ##########
+BackParamA
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 867 (len 83) ##########
+BackParamB
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 868 (len 84) ##########
+BackSurface
+@@@
+
+
+########## PROP CHUNK 869 (len 89) ##########
+BackSurfaceInput
+@@@
+
+
+########## PROP CHUNK 870 (len 85) ##########
+BottomParamA
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 871 (len 85) ##########
+BottomParamB
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 872 (len 86) ##########
+BottomSurface
+@@@
+
+
+########## PROP CHUNK 873 (len 91) ##########
+BottomSurfaceInput
+@@@
+
+
+########## PROP CHUNK 874 (len 223) ##########
+CFrame
+@@@
+[;;;{{{[
+@@@
+MMQMMMMMMMM°°ÅÅÅÅÅÅÅÄÄÄÄÄÄÅÅÅ#Ol#OlfF¨
+@@@
+Û&••
+@@@
+ËµN7ù
+@@@
+N[[í^,í^,
+@@@
+ƒééÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑ
+@@@
+RRçççççççççççççç
+@@@
+’||||||||||||||
+@@@
+
+
+########## PROP CHUNK 875 (len 35) ##########
+CanCollide
+@@@
+
+
+########## PROP CHUNK 876 (len 33) ##########
+CanQuery
+@@@
+
+
+########## PROP CHUNK 877 (len 33) ##########
+CanTouch
+@@@
+
+
+########## PROP CHUNK 878 (len 149) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 879 (len 35) ##########
+CastShadow
+@@@
+
+
+########## PROP CHUNK 880 (len 199) ##########
+CollisionGroup
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+
+
+########## PROP CHUNK 881 (len 89) ##########
+CollisionGroupId
+@@@
+
+
+########## PROP CHUNK 882 (len 68) ##########
+Color3uint8
+@@@
+
+
+########## PROP CHUNK 883 (len 49) ##########
+CustomPhysicalProperties
+@@@
+
+
+########## PROP CHUNK 884 (len 44) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 885 (len 36) ##########
+DoubleSided
+@@@
+
+
+########## PROP CHUNK 886 (len 42) ##########
+EnableFluidForces
+@@@
+
+
+########## PROP CHUNK 887 (len 94) ##########
+FluidFidelityInternal
+@@@
+
+
+########## PROP CHUNK 888 (len 84) ##########
+FrontParamA
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 889 (len 84) ##########
+FrontParamB
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 890 (len 85) ##########
+FrontSurface
+@@@
+
+
+########## PROP CHUNK 891 (len 90) ##########
+FrontSurfaceInput
+@@@
+
+
+########## PROP CHUNK 892 (len 39) ##########
+HasJointOffset
+@@@
+
+
+########## PROP CHUNK 893 (len 39) ##########
+HasSkinnedMesh
+@@@
+
+
+########## PROP CHUNK 894 (len 274) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 895 (len 40) ##########
+InertiaMigrated
+@@@
+
+
+########## PROP CHUNK 896 (len 212) ##########
+InitialSize
+@@@
+~~~~~~Ä
+@@@
+33f33fô3Ä
+@@@
+33f33fô3
+@@@
+pp28l28lú@
+@@@
+
+
+########## PROP CHUNK 897 (len 212) ##########
+JointOffset
+@@@
+
+
+########## PROP CHUNK 898 (len 83) ##########
+LeftParamA
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 899 (len 83) ##########
+LeftParamB
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 900 (len 84) ##########
+LeftSurface
+@@@
+
+
+########## PROP CHUNK 901 (len 89) ##########
+LeftSurfaceInput
+@@@
+
+
+########## PROP CHUNK 902 (len 31) ##########
+Locked
+@@@
+
+
+########## PROP CHUNK 903 (len 33) ##########
+Massless
+@@@
+
+
+########## PROP CHUNK 904 (len 81) ##########
+Material
+@@@
+
+
+########## PROP CHUNK 905 (len 98) ##########
+MaterialVariantSerialized
+@@@
+
+
+########## PROP CHUNK 906 (len 709) ##########
+MeshId
+@@@
+http://www.roblox.com/asset/?id=532219986)
+@@@
+http://www.roblox.com/asset/?id=532219991)
+@@@
+http://www.roblox.com/asset/?id=532219996)
+@@@
+http://www.roblox.com/asset/?id=532219997)
+@@@
+http://www.roblox.com/asset/?id=532219999)
+@@@
+http://www.roblox.com/asset/?id=532220004)
+@@@
+http://www.roblox.com/asset/?id=532220007)
+@@@
+http://www.roblox.com/asset/?id=532220012)
+@@@
+http://www.roblox.com/asset/?id=532220017)
+@@@
+http://www.roblox.com/asset/?id=532220018)
+@@@
+http://www.roblox.com/asset/?id=532220020)
+@@@
+http://www.roblox.com/asset/?id=532220027)
+@@@
+http://www.roblox.com/asset/?id=532220031)
+@@@
+http://www.roblox.com/asset/?id=532220036
+@@@
+rbxassetid://128578927022989
+@@@
+rbxassetid://128578927022989
+@@@
+
+
+########## PROP CHUNK 907 (len 287) ##########
+Name
+@@@
+LeftHand
+@@@
+LeftLowerArm
+@@@
+LeftUpperArm	
+@@@
+RightHand
+@@@
+RightLowerArm
+@@@
+RightUpperArm
+
+@@@
+UpperTorso
+@@@
+LeftFoot
+@@@
+LeftLowerLeg
+@@@
+LeftUpperLeg	
+@@@
+RightFoot
+@@@
+RightLowerLeg
+@@@
+RightUpperLeg
+
+@@@
+LowerTorso
+@@@
+sample_2026-10-24T235306.764
+@@@
+sample_2026-10-24T235306.764
+@@@
+
+
+########## PROP CHUNK 908 (len 91) ##########
+PhysicalConfigData
+@@@
+
+
+########## PROP CHUNK 909 (len 84) ##########
+PhysicsData
+@@@
+
+
+########## PROP CHUNK 910 (len 228) ##########
+PivotOffset
+@@@
+
+
+########## PROP CHUNK 911 (len 84) ##########
+Reflectance
+@@@
+
+
+########## PROP CHUNK 912 (len 87) ##########
+RenderFidelity
+@@@
+
+
+########## PROP CHUNK 913 (len 84) ##########
+RightParamA
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 914 (len 84) ##########
+RightParamB
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 915 (len 85) ##########
+RightSurface
+@@@
+
+
+########## PROP CHUNK 916 (len 90) ##########
+RightSurfaceInput
+@@@
+
+
+########## PROP CHUNK 917 (len 85) ##########
+RootPriority
+@@@
+
+
+########## PROP CHUNK 918 (len 212) ##########
+RotVelocity
+@@@
+
+
+########## PROP CHUNK 919 (len 92) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 920 (len 150) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 921 (len 77) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 922 (len 82) ##########
+TextureID
+@@@
+
+
+########## PROP CHUNK 923 (len 82) ##########
+TopParamA
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 924 (len 82) ##########
+TopParamB
+@@@
+~~~~~~~~~~~~~~~~
+@@@
+
+
+########## PROP CHUNK 925 (len 83) ##########
+TopSurface
+@@@
+
+
+########## PROP CHUNK 926 (len 88) ##########
+TopSurfaceInput
+@@@
+
+
+########## PROP CHUNK 927 (len 85) ##########
+Transparency
+@@@
+
+
+########## PROP CHUNK 928 (len 273) ##########
+UniqueId
+@@@
+''''''''''''''
+@@@
+!&*.3>AEILPTbZ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@@@
+jjjjjjjjjjjjjj
+@@@
+≈]dddddddddddddd6å>>>>>>>>>>>>>>
+@@@
+€ììììììììììììììk
+@@@
+»iiiiiiiiiiiiii¢
+@@@
+ƒpppppppppppppph
+@@@
+''''''''''''''ñ
+@@@
+??????????????m≠
+@@@
+&øääääääääääääää
+@@@
+
+
+########## PROP CHUNK 929 (len 213) ##########
+UnscaledCofm
+@@@
+
+
+########## PROP CHUNK 930 (len 224) ##########
+UnscaledVolInertiaDiags
+@@@
+y|}y|}~y}}y}}{wwæ
+@@@
+Êæ†üæ†ü<jjv∂üv∂ü
+@@@
+z||z||
+@@@
+z}}z}}}vvôô
+@@@
+U}}ôô
+@@@
+y|}y|}
+@@@
+y}}y}}}wwæ
+@@@
+Ûaøæ†üæ††
+@@@
+11v∂üv∂ü
+@@@
+  ÆF
+@@@
+
+
+########## PROP CHUNK 931 (len 227) ##########
+UnscaledVolInertiaOffDiags
+@@@
+
+
+########## PROP CHUNK 932 (len 87) ##########
+UnscaledVolume
+@@@
+~{{33f33fô3ÄÄ3ÄÄôCC33f33fô3
+@@@
+BB,4d.4b¶@
+@@@
+
+
+########## PROP CHUNK 933 (len 209) ##########
+Velocity
+@@@
+
+
+########## PROP CHUNK 934 (len 84) ##########
+VertexCount
+@@@
+
+
+########## PROP CHUNK 935 (len 205) ##########
+size
+@@@
+~~~~~~Ä
+@@@
+}ÄÄ33f33fô3Ä
+@@@
+33f33fô3
+@@@
+8828l28lú@
+@@@
+
+
+########## PROP CHUNK 936 (len 277) ##########
+AttributesSerialize
+@@@
+DisplayName
+@@@
+Drag
+@@@
+√£o Verde	
+@@@
+FacingYaw
+@@@
+Rarity
+@@@
+Lend
+@@@
+√°rio?
+@@@
+RBX_ReimportId
+@@@
+bb54c13c-5843-4199-a540-ba859b0fb25c
+@@@
+RBX_ReimportId
+@@@
+bb54c13c-5843-4199-a540-ba859b0fb25c
+@@@
+
+
+########## PROP CHUNK 937 (len 101) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 938 (len 38) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 939 (len 178) ##########
+HistoryId
+@@@
+
+
+
+
+
+@@@
+6666
+@@@
+kkkk
+@@@
+hhhh
+@@@
+mmmm
+@@@
+&&&&
+@@@
+
+
+########## PROP CHUNK 940 (len 62) ##########
+LevelOfDetail
+@@@
+
+
+########## PROP CHUNK 941 (len 226) ##########
+ModelMeshCFrame
+@@@
+{ò∂R
+@@@
+{ò∂R
+@@@
+
+
+########## PROP CHUNK 942 (len 62) ##########
+ModelMeshData
+@@@
+
+
+########## PROP CHUNK 943 (len 142) ##########
+ModelMeshSize
+@@@
+
+
+########## PROP CHUNK 944 (len 67) ##########
+ModelStreamingMode
+@@@
+
+
+########## PROP CHUNK 945 (len 223) ##########
+Name
+@@@
+Dummy
+@@@
+dragao bolha
+@@@
+Drag
+@@@
+√£o Lend
+@@@
+√°rio
+@@@
+Node0!
+@@@
+sample_2026-10-24T235306.764_Node
+@@@
+RBX_ANIMSAVES
+@@@
+BACKUP_dragao bolha (original)
+@@@
+Drag
+@@@
+√£o Lend
+@@@
+√°rio
+@@@
+Node0!
+@@@
+sample_2026-10-24T235306.764_Node
+@@@
+
+
+########## PROP CHUNK 946 (len 38) ##########
+NeedsPivotMigration
+@@@
+
+
+########## PROP CHUNK 947 (len 60) ##########
+PrimaryPart
+@@@
+
+
+########## PROP CHUNK 948 (len 60) ##########
+ScaleFactor
+@@@
+
+
+########## PROP CHUNK 949 (len 68) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 950 (len 57) ##########
+SlimHash
+@@@
+
+
+########## PROP CHUNK 951 (len 102) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 952 (len 53) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 953 (len 177) ##########
+UniqueId
+@@@
+V				
+@@@
+VWXY
+
+
+
+
+
+
+
+
+
+
+@@@
+≈j]]]]d6666dåååå>
+@@@
+€ìkkkkì
+@@@
+»i¢¢¢¢i
+@@@
+ƒphhhhp
+@@@
+'ññññ'
+@@@
+?mmmm?≠≠≠≠
+@@@
+&&&&
+@@@
+
+
+
+
+
+@@@
+
+
+########## PROP CHUNK 954 (len 165) ##########
+WorldPivotData
+@@@
+~~~~
+@@@
+~~~~
+@@@
+@†•••
+@@@
+1ddd
+@@@
+1ddd
+@@@
+qÑÑÑÑ
+@@@
+TRRR
+@@@
+TRRR
+@@@
+
+
+########## PROP CHUNK 955 (len 36) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 956 (len 37) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 957 (len 30) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 958 (len 50) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 959 (len 29) ##########
+LinkedSource
+@@@
+
+
+########## PROP CHUNK 960 (len 38) ##########
+Name
+@@@
+PetUtil
+
+@@@
+PlayerData
+@@@
+
+
+########## PROP CHUNK 961 (len 103) ##########
+ScriptGuid
+@@@
+{85B390D7-CA38-45A5-901C-6493F88C1B62}&
+@@@
+{3A3EFFCA-09CF-4EBB-8A22-0042EADC2163}
+@@@
+
+
+########## PROP CHUNK 962 (len 36) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 963 (len 5426) ##########
+Source
+@@@
+-- PetUtil: fun
+@@@
+√µes partilhadas entre o jogo (PetClient) e o invent
+@@@
+√°rio (InventoryController).
+local PetUtil = {}
+
+-- Clona o modelo do pet e deixa-o s
+@@@
+√≥ visual:
+-- tudo anchored, sem colis
+@@@
+√µes, sem luzes/scripts/sons (poupa performance).
+--
+-- Se o modelo tiver o Attribute "FacingYaw" (graus), roda o pet DENTRO da bolha:
+--   0   = o pet olha para +Z do modelo (para quem est
+@@@
+√° atr
+@@@
+√°s do jogador)
+--   180 = o pet olha para o lado contr
+@@@
+√°rio
+-- Se vires o drag
+@@@
+√£o de costas, p
+@@@
+√µe FacingYaw = 180 no modelo (ReplicatedStorage.PetModels).
+function PetUtil.clonePet(template)
+	local model = template:Clone()
+
+	for _, d in ipairs(model:GetDescendants()) do
+		if d:IsA("BasePart") then
+			d.Anchored = true
+			d.CanCollide = false
+			d.CanQuery = false
+			d.CanTouch = false
+			d.CastShadow = false
+			d.Massless = true
+		elseif d:IsA("Light") or d:IsA("BaseScript") or d:IsA("Sound") then
+			d:Destroy()
+		end
+	end
+
+	local primary = model.PrimaryPart or model:FindFirstChildWhichIsA("BasePart", true)
+	if not primary then
+		model:Destroy()
+		return nil
+	end
+	model.PrimaryPart = primary
+
+	local yaw = model:GetAttribute("FacingYaw")
+	if typeof(yaw) == "number" and yaw ~= 0 then
+		local inner = model:FindFirstChildWhichIsA("Model")
+		if inner then
+			local pivot = primary.CFrame
+			inner:PivotTo(pivot * CFrame.Angles(0, math.rad(yaw), 0) * pivot:ToObjectSpace(inner:GetPivot()))
+		end
+	end
+
+	return model
+end
+
+return PetUtil
+Ö
+@@@
+local Players = game:GetService("Players")
+local DataStoreService = game:GetService("DataStoreService")
+local HttpService = game:GetService("HttpService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local petModelsFolder = ReplicatedStorage:WaitForChild("PetModels")
+local store = DataStoreService:GetDataStore("PlayerData_v1")
+
+local MAX_SLOTS = 20
+local AUTOSAVE_INTERVAL = 60
+
+local PlayerData = {}
+local profiles = {} -- [player] = { pets = {{id=, name=}}, nextId = n, canSave = bool }
+
+local function keyFor(player)
+	return "Player_" .. player.UserId
+end
+
+-- Publica a lista no jogador (o cliente l
+@@@
+√™ este Attribute)
+local function publish(player)
+	local profile = profiles[player]
+	if not profile then return end
+	player:SetAttribute("OwnedPets", HttpService:JSONEncode(profile.pets))
+end
+
+local function load(player)
+	local success, data
+	for attempt = 1, 3 do
+		success, data = pcall(function()
+			return store:GetAsync(keyFor(player))
+		end)
+		if success then break end
+		warn("[PlayerData] Falha a carregar (tentativa " .. attempt .. "): " .. tostring(data))
+		task.wait(2)
+	end
+
+	local profile = { pets = {}, nextId = 1, canSave = success }
+
+	if success and type(data) == "table" then
+		profile.nextId = data.nextId or 1
+		for _, pet in ipairs(data.pets or {}) do
+			-- ignora pets cujo modelo j
+@@@
+√° n
+@@@
+√£o existe
+			if pet.id and pet.name and petModelsFolder:FindFirstChild(pet.name) then
+				table.insert(profile.pets, { id = pet.id, name = pet.name })
+			end
+		end
+	end
+
+	if not success then
+		warn("[PlayerData] A usar dados tempor
+@@@
+√°rios para " .. player.Name .. " (n
+@@@
+√£o vai gravar, para n
+@@@
+√£o apagar o progresso real).")
+	end
+
+	if not player.Parent then return end
+	profiles[player] = profile
+	publish(player)
+end
+
+local function save(player)
+	local profile = profiles[player]
+	if not profile or not profile.canSave then return end
+
+	local payload = { nextId = profile.nextId, pets = profile.pets }
+	local ok, err = pcall(function()
+		store:SetAsync(keyFor(player), payload)
+	end)
+	if not ok then
+		warn("[PlayerData] Falha a gravar " .. player.Name .. ": " .. tostring(err))
+	end
+end
+
+-- ===== API =====
+
+-- Espera que os dados do jogador estejam carregados. Devolve false se ele saiu.
+function PlayerData.waitForProfile(player)
+	while not profiles[player] do
+		if not player.Parent then return false end
+		task.wait(0.1)
+	end
+	return true
+end
+
+function PlayerData.getPets(player)
+	local profile = profiles[player]
+	return profile and profile.pets or {}
+end
+
+function PlayerData.getPet(player, petId)
+	for _, pet in ipairs(PlayerData.getPets(player)) do
+		if pet.id == petId then
+			return pet
+		end
+	end
+	return nil
+end
+
+-- Devolve (true, pet) ou (false, motivo)
+function PlayerData.addPet(player, petName)
+	local profile = profiles[player]
+	if not profile then return false, "sem dados" end
+	if not petModelsFolder:FindFirstChild(petName) then return false, "pet inexistente" end
+	if #profile.pets >= MAX_SLOTS then return false, "invent
+@@@
+√°rio cheio" end
+
+	local pet = { id = "p" .. profile.nextId, name = petName }
+	profile.nextId += 1
+	table.insert(profile.pets, pet)
+	publish(player)
+	return true, pet
+end
+
+function PlayerData.removePet(player, petId)
+	local profile = profiles[player]
+	if not profile then return false end
+	for i, pet in ipairs(profile.pets) do
+		if pet.id == petId then
+			table.remove(profile.pets, i)
+			publish(player)
+			return true
+		end
+	end
+	return false
+end
+
+-- ===== Ciclo de vida =====
+
+Players.PlayerAdded:Connect(function(player)
+	task.spawn(load, player)
+end)
+for _, player in ipairs(Players:GetPlayers()) do
+	task.spawn(load, player)
+end
+
+Players.PlayerRemoving:Connect(function(player)
+	save(player)
+	profiles[player] = nil
+end)
+
+game:BindToClose(function()
+	for _, player in ipairs(Players:GetPlayers()) do
+		save(player)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		task.wait(AUTOSAVE_INTERVAL)
+		for _, player in ipairs(Players:GetPlayers()) do
+			save(player)
+		end
+	end
+end)
+
+return PlayerData
+@@@
+
+
+########## PROP CHUNK 964 (len 38) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 965 (len 21) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 966 (len 49) ##########
+UniqueId
+@@@
+]Lå•
+@@@
+S≠Cø
+@@@
+
+
+########## PROP CHUNK 967 (len 88) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 968 (len 206) ##########
+hhg~
+@@@
+~|~~|~~~}|~}|
+@@@
+3ôÄ3ô
+@@@
+?ghEgh?jh
+@@@
+
+
+########## PROP CHUNK 969 (len 206) ##########
+ss}ih}gi
+@@@
+|}}|}}}z|~z|~|~3
+@@@
+g?gg?ghjhhqpg
+@@@
+
+
+########## PROP CHUNK 970 (len 141) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 971 (len 43) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 972 (len 81) ##########
+DesiredAngle
+@@@
+
+
+########## PROP CHUNK 973 (len 31) ##########
+Enabled
+@@@
+
+
+########## PROP CHUNK 974 (len 258) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 975 (len 80) ##########
+MaxVelocity
+@@@
+
+
+########## PROP CHUNK 976 (len 200) ##########
+Name
+@@@
+LeftWrist	
+@@@
+LeftElbow
+@@@
+LeftShoulder
+
+@@@
+RightWrist
+
+@@@
+RightElbow
+@@@
+RightShoulder
+@@@
+Waist	
+@@@
+LeftAnkle
+@@@
+LeftKnee
+@@@
+LeftHip
+
+@@@
+RightAnkle	
+@@@
+RightKnee
+@@@
+RightHip
+@@@
+Root
+@@@
+Neck
+@@@
+
+
+########## PROP CHUNK 977 (len 74) ##########
+Part0
+@@@
+
+
+########## PROP CHUNK 978 (len 74) ##########
+Part1
+@@@
+
+
+########## PROP CHUNK 979 (len 88) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 980 (len 142) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 981 (len 73) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 982 (len 257) ##########
+UniqueId
+@@@
+'''''''''''''''nmlqpojtsrwvuik
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@@@
+Íjjjjjjjjjjjjjjjddddddddddddddd>>>>>>>>>>>>>>>ìììììììììììììììiiiiiiiiiiiiiiippppppppppppppp'''''''''''''''???????????????
+@@@
+
+
+########## PROP CHUNK 983 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 984 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 985 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 986 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 987 (len 50) ##########
+Name
+@@@
+NonReplicatedCSGDictionaryService
+@@@
+
+
+########## PROP CHUNK 988 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 989 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 990 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 991 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 992 (len 36) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 993 (len 37) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 994 (len 30) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 995 (len 50) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 996 (len 35) ##########
+Name
+@@@
+AnimSaves
+@@@
+Dummy
+@@@
+
+
+########## PROP CHUNK 997 (len 36) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 998 (len 38) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 999 (len 21) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1000 (len 49) ##########
+UniqueId
+@@@
+Íjjdd>>ììiipp''??
+@@@
+
+
+########## PROP CHUNK 1001 (len 22) ##########
+Value
+@@@
+
+
+########## PROP CHUNK 1002 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1003 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1004 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1005 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1006 (len 22) ##########
+IsDehydrated
+@@@
+
+
+########## PROP CHUNK 1007 (len 25) ##########
+Name
+@@@
+Packages
+@@@
+
+
+########## PROP CHUNK 1008 (len 31) ##########
+OverridesRecalculated
+@@@
+
+
+########## PROP CHUNK 1009 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1010 (len 31) ##########
+ShellPackagesCount
+@@@
+
+
+########## PROP CHUNK 1011 (len 34) ##########
+SkippedInstancesCount
+@@@
+
+
+########## PROP CHUNK 1012 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1013 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1014 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1015 (len 24) ##########
+Anchored
+@@@
+
+
+########## PROP CHUNK 1016 (len 56) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1017 (len 31) ##########
+AudioCanCollide
+@@@
+
+
+########## PROP CHUNK 1018 (len 47) ##########
+BackParamA
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1019 (len 47) ##########
+BackParamB
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1020 (len 48) ##########
+BackSurface
+@@@
+
+
+########## PROP CHUNK 1021 (len 53) ##########
+BackSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1022 (len 49) ##########
+BottomParamA
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1023 (len 49) ##########
+BottomParamB
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1024 (len 50) ##########
+BottomSurface
+@@@
+
+
+########## PROP CHUNK 1025 (len 55) ##########
+BottomSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1026 (len 106) ##########
+CFrame
+@@@
+[[Ωt
+@@@
+MM•≠u•ÇÅÅÅÅÅÅ@/π†
+@@@
+TYYT
+@@@
+
+
+########## PROP CHUNK 1027 (len 26) ##########
+CanCollide
+@@@
+
+
+########## PROP CHUNK 1028 (len 24) ##########
+CanQuery
+@@@
+
+
+########## PROP CHUNK 1029 (len 24) ##########
+CanTouch
+@@@
+
+
+########## PROP CHUNK 1030 (len 77) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1031 (len 26) ##########
+CastShadow
+@@@
+
+
+########## PROP CHUNK 1032 (len 100) ##########
+CollisionGroup
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+Default
+@@@
+
+
+########## PROP CHUNK 1033 (len 53) ##########
+CollisionGroupId
+@@@
+
+
+########## PROP CHUNK 1034 (len 41) ##########
+Color3uint8
+@@@
+
+
+########## PROP CHUNK 1035 (len 40) ##########
+CustomPhysicalProperties
+@@@
+
+
+########## PROP CHUNK 1036 (len 35) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1037 (len 33) ##########
+EnableFluidForces
+@@@
+
+
+########## PROP CHUNK 1038 (len 48) ##########
+FrontParamA
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1039 (len 48) ##########
+FrontParamB
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1040 (len 49) ##########
+FrontSurface
+@@@
+
+
+########## PROP CHUNK 1041 (len 54) ##########
+FrontSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1042 (len 130) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1043 (len 47) ##########
+LeftParamA
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1044 (len 47) ##########
+LeftParamB
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1045 (len 48) ##########
+LeftSurface
+@@@
+
+
+########## PROP CHUNK 1046 (len 53) ##########
+LeftSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1047 (len 22) ##########
+Locked
+@@@
+
+
+########## PROP CHUNK 1048 (len 24) ##########
+Massless
+@@@
+
+
+########## PROP CHUNK 1049 (len 45) ##########
+Material
+@@@
+
+
+########## PROP CHUNK 1050 (len 62) ##########
+MaterialVariantSerialized
+@@@
+
+
+########## PROP CHUNK 1051 (len 100) ##########
+Name
+@@@
+Baseplate
+@@@
+HumanoidRootPart
+@@@
+Head
+@@@
+Bubble
+
+@@@
+Highlight1
+
+@@@
+Highlight2
+@@@
+Part
+@@@
+
+
+########## PROP CHUNK 1052 (len 111) ##########
+PivotOffset
+@@@
+
+
+########## PROP CHUNK 1053 (len 48) ##########
+Reflectance
+@@@
+
+
+########## PROP CHUNK 1054 (len 48) ##########
+RightParamA
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1055 (len 48) ##########
+RightParamB
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1056 (len 49) ##########
+RightSurface
+@@@
+
+
+########## PROP CHUNK 1057 (len 54) ##########
+RightSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1058 (len 49) ##########
+RootPriority
+@@@
+
+
+########## PROP CHUNK 1059 (len 104) ##########
+RotVelocity
+@@@
+
+
+########## PROP CHUNK 1060 (len 56) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1061 (len 78) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1062 (len 41) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1063 (len 46) ##########
+TopParamA
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1064 (len 46) ##########
+TopParamB
+@@@
+~~~~~~~
+@@@
+
+
+########## PROP CHUNK 1065 (len 47) ##########
+TopSurface
+@@@
+
+
+########## PROP CHUNK 1066 (len 52) ##########
+TopSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1067 (len 49) ##########
+Transparency
+@@@
+~||~
+@@@
+
+
+########## PROP CHUNK 1068 (len 129) ##########
+UniqueId
+@@@
+Û^_\
+
+
+
+
+
+
+
+@@@
+≈]]]ddd6ååå>>>
+@@@
+€ìììk
+@@@
+»iii¢
+@@@
+ƒppph
+@@@
+'''ñ
+@@@
+???m≠≠≠
+@@@
+&øøøäää
+@@@
+
+
+########## PROP CHUNK 1069 (len 101) ##########
+Velocity
+@@@
+
+
+########## PROP CHUNK 1070 (len 50) ##########
+formFactorRaw
+@@@
+
+
+########## PROP CHUNK 1071 (len 42) ##########
+shape
+@@@
+
+
+########## PROP CHUNK 1072 (len 97) ##########
+size
+@@@
+Ãö ÉÄ
+@@@
+}|Ä@
+@@@
+Ãö à
+@@@
+
+
+########## PROP CHUNK 1073 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1074 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1075 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1076 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1077 (len 35) ##########
+Name
+@@@
+PermissionsService
+@@@
+
+
+########## PROP CHUNK 1078 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1079 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1080 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1081 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1082 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1083 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1084 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1085 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1086 (len 31) ##########
+Name
+@@@
+PhysicsService
+@@@
+
+
+########## PROP CHUNK 1087 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1088 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1089 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1090 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1091 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1092 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1093 (len 31) ##########
+CustomPoliciesEnabled
+@@@
+
+
+########## PROP CHUNK 1094 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1095 (len 34) ##########
+EmulatedCountryCode
+@@@
+
+
+########## PROP CHUNK 1096 (len 31) ##########
+EmulatedGameLocale
+@@@
+
+
+########## PROP CHUNK 1097 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1098 (len 38) ##########
+Name
+@@@
+PlayerEmulatorService
+@@@
+
+
+########## PROP CHUNK 1099 (len 32) ##########
+PlayerEmulationEnabled
+@@@
+
+
+########## PROP CHUNK 1100 (len 35) ##########
+PseudolocalizationEnabled
+@@@
+
+
+########## PROP CHUNK 1101 (len 41) ##########
+SerializedEmulatedPolicyInfo
+@@@
+
+
+########## PROP CHUNK 1102 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1103 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1104 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1105 (len 33) ##########
+TextElongationFactor
+@@@
+
+
+########## PROP CHUNK 1106 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1107 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1108 (len 24) ##########
+BanningEnabled
+@@@
+
+
+########## PROP CHUNK 1109 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1110 (len 28) ##########
+CharacterAutoLoads
+@@@
+
+
+########## PROP CHUNK 1111 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1112 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1113 (len 31) ##########
+MaxPlayersInternal
+@@@
+
+
+########## PROP CHUNK 1114 (len 24) ##########
+Name
+@@@
+Players
+@@@
+
+
+########## PROP CHUNK 1115 (len 37) ##########
+PreferredPlayersInternal
+@@@
+
+
+########## PROP CHUNK 1116 (len 24) ##########
+RespawnTime
+@@@
+
+
+########## PROP CHUNK 1117 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1118 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1119 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1120 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1121 (len 31) ##########
+UseStrafingAnimations
+@@@
+
+
+########## PROP CHUNK 1122 (len 36) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1123 (len 27) ##########
+Brightness
+@@@
+ffff
+@@@
+
+
+########## PROP CHUNK 1124 (len 37) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1125 (len 38) ##########
+Color
+@@@
+
+
+########## PROP CHUNK 1126 (len 30) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1127 (len 18) ##########
+Enabled
+@@@
+
+
+########## PROP CHUNK 1128 (len 50) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1129 (len 41) ##########
+Name
+@@@
+PointLight
+
+@@@
+PointLight
+@@@
+
+
+########## PROP CHUNK 1130 (len 22) ##########
+Range
+@@@
+
+
+########## PROP CHUNK 1131 (len 36) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1132 (len 18) ##########
+Shadows
+@@@
+
+
+########## PROP CHUNK 1133 (len 38) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1134 (len 21) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1135 (len 49) ##########
+UniqueId
+@@@
+Ù]
+
+
+@@@
+≈]6å
+@@@
+m≠&ø
+@@@
+
+
+########## PROP CHUNK 1136 (len 188) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1137 (len 859) ##########
+CFrame
+@@@
+\ué6^ué∂
+@@@
+5?zw
+@@@
+ VQ∏
+@@@
+‡ê8µK
+@@@
+\ué6^ué∂
+@@@
+5?zw
+@@@
+\ué6^ué∂
+@@@
+5?zw
+@@@
+
+
+########## PROP CHUNK 1138 (len 341) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1139 (len 68) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1140 (len 184) ##########
+EasingDirection
+@@@
+
+
+########## PROP CHUNK 1141 (len 180) ##########
+EasingStyle
+@@@
+
+
+########## PROP CHUNK 1142 (len 658) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1143 (len 641) ##########
+Name
+@@@
+HumanoidRootPart
+
+@@@
+LowerTorso
+
+@@@
+UpperTorso
+@@@
+LeftUpperArm
+@@@
+LeftLowerArm
+@@@
+LeftHand
+@@@
+Head
+@@@
+RightUpperArm
+@@@
+RightLowerArm	
+@@@
+RightHand
+@@@
+LeftUpperLeg
+@@@
+LeftLowerLeg
+@@@
+LeftFoot
+@@@
+RightUpperLeg
+@@@
+RightLowerLeg	
+@@@
+RightFoot
+@@@
+HumanoidRootPart
+
+@@@
+LowerTorso
+
+@@@
+UpperTorso
+@@@
+RightUpperArm
+@@@
+HumanoidRootPart
+
+@@@
+LowerTorso
+
+@@@
+UpperTorso
+@@@
+RightUpperArm
+@@@
+HumanoidRootPart
+
+@@@
+LowerTorso
+
+@@@
+UpperTorso
+@@@
+RightUpperArm
+@@@
+HumanoidRootPart
+
+@@@
+LowerTorso
+
+@@@
+UpperTorso
+@@@
+RightUpperArm
+@@@
+HumanoidRootPart
+
+@@@
+LowerTorso
+
+@@@
+UpperTorso
+@@@
+RightUpperArm
+@@@
+HumanoidRootPart
+
+@@@
+LowerTorso
+
+@@@
+UpperTorso
+@@@
+RightUpperArm
+@@@
+
+
+########## PROP CHUNK 1144 (len 188) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1145 (len 342) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1146 (len 173) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1147 (len 657) ##########
+UniqueId
+@@@
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeÑÑÑÑÑÑÑÑÑÑÑÑ
+@@@
+ !"#$%&()*+-./02345ãåçéêëíìïñóò
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@@@
+Íjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjdddddddddddddddddddddddddddddddddddddddd>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>ììììììììììììììììììììììììììììììììììììììììiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiipppppppppppppppppppppppppppppppppppppppp''''''''''''''''''''''''''''''''''''''''????????????????????????????????????????
+@@@
+
+
+########## PROP CHUNK 1148 (len 175) ##########
+Weight
+@@@
+
+
+########## PROP CHUNK 1149 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1150 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1151 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1152 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1153 (len 46) ##########
+Name
+@@@
+ProcessInstancePhysicsService
+@@@
+
+
+########## PROP CHUNK 1154 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1155 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1156 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1157 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1158 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1159 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1160 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1161 (len 17) ##########
+Enabled
+@@@
+
+
+########## PROP CHUNK 1162 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1163 (len 33) ##########
+MaxIndicatorsVisible
+@@@
+
+
+########## PROP CHUNK 1164 (len 30) ##########
+MaxPromptsVisible
+@@@
+
+
+########## PROP CHUNK 1165 (len 39) ##########
+Name
+@@@
+ProximityPromptService
+@@@
+
+
+########## PROP CHUNK 1166 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1167 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1168 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1169 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1170 (len 36) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1171 (len 37) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1172 (len 30) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1173 (len 50) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1174 (len 39) ##########
+Name
+@@@
+EquipPet
+
+@@@
+UnequipPet
+@@@
+
+
+########## PROP CHUNK 1175 (len 36) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1176 (len 38) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1177 (len 21) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1178 (len 49) ##########
+UniqueId
+@@@
+^_
+
+
+@@@
+''≤≤
+@@@
+«ΩΩjj44
+@@@
+
+
+########## PROP CHUNK 1179 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1180 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1181 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1182 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1183 (len 32) ##########
+Name
+@@@
+ReplicatedFirst
+@@@
+
+
+########## PROP CHUNK 1184 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1185 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1186 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1187 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1188 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1189 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1190 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1191 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1192 (len 34) ##########
+Name
+@@@
+ReplicatedStorage
+@@@
+
+
+########## PROP CHUNK 1193 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1194 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1195 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1196 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1197 (len 56) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1198 (len 77) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1199 (len 35) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1200 (len 24) ##########
+Disabled
+@@@
+
+
+########## PROP CHUNK 1201 (len 130) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1202 (len 49) ##########
+LinkedSource
+@@@
+
+
+########## PROP CHUNK 1203 (len 83) ##########
+Name
+@@@
+Welding
+@@@
+Debounce
+@@@
+Debounce
+@@@
+Script	
+@@@
+PetServer
+@@@
+
+
+########## PROP CHUNK 1204 (len 47) ##########
+RunContext
+@@@
+
+
+########## PROP CHUNK 1205 (len 313) ##########
+ScriptGuid
+@@@
+{1F7ED958-3822-450F-A0C0-5647F69B1722}&
+@@@
+{3ACFD35C-F210-4BFD-9DB7-8B10885F8CDE}&
+@@@
+{FD1893C8-04BA-44BC-9BAF-F3F2C0240F42}&
+@@@
+{B2BD117A-FCF1-4A57-A612-265760590B2A}&
+@@@
+{6AAD10B9-30DD-45F7-BCC7-FA4FCD5159CC}&
+@@@
+{B2274EAA-B3FC-438B-9E0B-FE47DFC5A857}&
+@@@
+{C6672F68-624A-4DD7-837E-FC100BD562F4}
+@@@
+
+
+########## PROP CHUNK 1206 (len 56) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1207 (len 6790) ##########
+Source
+@@@
+
+--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.
+
+--Thanks.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+local mymodule2 = require(3667797501)
+mymodule2.antiexploit()
+
+wait(2) 
+
+local mymodule = require(3664252382)
+mymodule.antibackdoor()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ñ
+@@@
+
+--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.
+
+--Thanks.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+local mymodule2 = require(3667797501)
+mymodule2.antiexploit()
+
+wait(2) 
+
+local mymodule = require(3664252382)
+mymodule.antibackdoor()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ñ
+@@@
+
+--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.
+
+--Thanks.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+local mymodule2 = require(3667797501)
+mymodule2.antiexploit()
+
+wait(2) 
+
+local mymodule = require(3664252382)
+mymodule.antibackdoor()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ñ
+@@@
+
+--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.
+
+--Thanks.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+local mymodule2 = require(3667797501)
+mymodule2.antiexploit()
+
+wait(2) 
+
+local mymodule = require(3664252382)
+mymodule.antibackdoor()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ñ
+@@@
+
+--This an script of ROBLOX Studio. Do not delete it, this script secures your game from exploiters.
+
+--Thanks.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+local mymodule2 = require(3667797501)
+mymodule2.antiexploit()
+
+wait(2) 
+
+local mymodule = require(3664252382)
+mymodule.antibackdoor()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@@@
+local tool = script.Parent
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local petTemplate = ReplicatedStorage:WaitForChild("dragao bolha")
+
+local currentPet = nil
+
+local function attachPet(character)
+	local upperTorso = character:FindFirstChild("UpperTorso") or character:FindFirstChild("Torso")
+	if not upperTorso then return end
+
+	currentPet = petTemplate:Clone()
+	currentPet.Name = "EquippedPetBubble"
+	currentPet.Parent = workspace
+
+	-- Offset relativo ao torso: ajusta estes n
+@@@
+√∫meros at
+@@@
+√© ficar bem posicionado no ombro
+	local shoulderOffset = CFrame.new(1.2, 0.8, 0)
+	currentPet:PivotTo(upperTorso.CFrame * shoulderOffset)
+
+	local primary = currentPet.PrimaryPart
+	if not primary then
+		warn("O modelo 'dragao bolha' precisa de ter um PrimaryPart definido")
+		currentPet:Destroy()
+		currentPet = nil
+		return
+	end
+
+	for _, part in ipairs(currentPet:GetDescendants()) do
+		if part:IsA("BasePart") then
+			part.Anchored = false
+			part.CanCollide = false
+		end
+	end
+
+	local weld = Instance.new("WeldConstraint")
+	weld.Part0 = primary
+	weld.Part1 = upperTorso
+	weld.Parent = primary
+end
+
+local function removePet()
+	if currentPet then
+		currentPet:Destroy()
+		currentPet = nil
+	end
+end
+
+tool.Equipped:Connect(function()
+	local character = tool.Parent
+	attachPet(character)
+end)
+
+tool.Unequipped:Connect(function()
+	removePet()
+end)
+
+tool.AncestryChanged:Connect(function()
+	if not tool.Parent or not tool.Parent:IsA("Model") then
+		removePet()
+	end
+end)
+@@@
+-- PetServer: valida pedidos de equipar/desequipar com base nos pets que o jogador realmente tem.
+-- Guarda o pet equipado em Attributes do jogador:
+--   "EquippedPetId"  (id do pet no invent
+@@@
+√°rio)
+--   "EquippedPet"    (nome do modelo; 
+@@@
+√© o que o PetClient usa para desenhar a bolha)
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local ServerScriptService = game:GetService("ServerScriptService")
+
+local PlayerData = require(ServerScriptService:WaitForChild("PlayerData"))
+
+local equipEvent = ReplicatedStorage:WaitForChild("EquipPet")
+local unequipEvent = ReplicatedStorage:WaitForChild("UnequipPet")
+
+local REQUEST_COOLDOWN = 0.25
+local lastRequest = {}
+
+local function allowRequest(player)
+	local now = os.clock()
+	local last = lastRequest[player]
+	if last and now - last < REQUEST_COOLDOWN then
+		return false
+	end
+	lastRequest[player] = now
+	return true
+end
+
+equipEvent.OnServerEvent:Connect(function(player, petId)
+	if typeof(petId) ~= "string" then return end
+	if not allowRequest(player) then return end
+
+	local pet = PlayerData.getPet(player, petId)
+	if not pet then
+		warn("[PetServer] " .. player.Name .. " tentou equipar um pet que n
+@@@
+√£o tem: " .. petId)
+		return
+	end
+
+	player:SetAttribute("EquippedPetId", pet.id)
+	player:SetAttribute("EquippedPet", pet.name)
+end)
+
+unequipEvent.OnServerEvent:Connect(function(player)
+	if not allowRequest(player) then return end
+	player:SetAttribute("EquippedPetId", nil)
+	player:SetAttribute("EquippedPet", nil)
+end)
+
+-- TEMPOR
+@@@
+√ÅRIO: d
+@@@
+√° um drag
+@@@
+√£o a quem entra sem nenhum pet, para poderes testar.
+-- Apaga isto quando os pets vierem das bolhas.
+local function giveStarterPet(player)
+	if not PlayerData.waitForProfile(player) then return end
+	if #PlayerData.getPets(player) == 0 then
+		PlayerData.addPet(player, "dragao bolha")
+	end
+end
+
+Players.PlayerAdded:Connect(giveStarterPet)
+for _, p in ipairs(Players:GetPlayers()) do
+	task.spawn(giveStarterPet, p)
+end
+
+Players.PlayerRemoving:Connect(function(player)
+	lastRequest[player] = nil
+end)
+@@@
+
+
+########## PROP CHUNK 1208 (len 78) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1209 (len 41) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1210 (len 129) ##########
+UniqueId
+@@@
+							[RLQ:=b
+
+
+
+
+
+
+
+@@@
+]d•å6''å>J
+@@@
+?C≠mΩΩ≠
+@@@
+Âø&jjøä
+@@@
+
+
+########## PROP CHUNK 1211 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1212 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1213 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1214 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1215 (len 25) ##########
+Name
+@@@
+Instance
+@@@
+
+
+########## PROP CHUNK 1216 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1217 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1218 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1219 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1220 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1221 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1222 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1223 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1224 (len 26) ##########
+Name
+@@@
+Selection
+@@@
+
+
+########## PROP CHUNK 1225 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1226 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1227 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1228 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1229 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1230 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1231 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1232 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1233 (len 37) ##########
+Name
+@@@
+SerializationService
+@@@
+
+
+########## PROP CHUNK 1234 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1235 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1236 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1237 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1238 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1239 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1240 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1241 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1242 (len 27) ##########
+LoadStringEnabled
+@@@
+
+
+########## PROP CHUNK 1243 (len 36) ##########
+Name
+@@@
+ServerScriptService
+@@@
+
+
+########## PROP CHUNK 1244 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1245 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1246 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1247 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1248 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1249 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1250 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1251 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1252 (len 30) ##########
+Name
+@@@
+ServerStorage
+@@@
+
+
+########## PROP CHUNK 1253 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1254 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1255 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1256 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1257 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1258 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1259 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1260 (len 31) ##########
+HiddenServices
+@@@
+
+
+########## PROP CHUNK 1261 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1262 (len 41) ##########
+Name
+@@@
+ServiceVisibilityService
+@@@
+
+
+########## PROP CHUNK 1263 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1264 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1265 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1266 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1267 (len 32) ##########
+VisibleServices
+@@@
+
+
+########## PROP CHUNK 1268 (len 35) ##########
+AcousticSimulationEnabled
+@@@
+
+
+########## PROP CHUNK 1269 (len 26) ##########
+AmbientReverb
+@@@
+
+
+########## PROP CHUNK 1270 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1271 (len 30) ##########
+AudioApiByDefault
+@@@
+
+
+########## PROP CHUNK 1272 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1273 (len 37) ##########
+CharacterSoundsUseNewApi
+@@@
+
+
+########## PROP CHUNK 1274 (len 36) ##########
+DefaultListenerLocation
+@@@
+
+
+########## PROP CHUNK 1275 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1276 (len 28) ##########
+DiffractionEnabled
+@@@
+
+
+########## PROP CHUNK 1277 (len 27) ##########
+DistanceFactor
+@@@
+
+
+########## PROP CHUNK 1278 (len 25) ##########
+DopplerScale
+@@@
+
+
+########## PROP CHUNK 1279 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1280 (len 38) ##########
+IsNewExpForAudioApiByDefault
+@@@
+
+
+########## PROP CHUNK 1281 (len 36) ##########
+ListenerCFrame
+@@@
+
+
+########## PROP CHUNK 1282 (len 27) ##########
+ListenerObject
+@@@
+
+
+########## PROP CHUNK 1283 (len 25) ##########
+ListenerType
+@@@
+
+
+########## PROP CHUNK 1284 (len 29) ##########
+Name
+@@@
+SoundService
+@@@
+
+
+########## PROP CHUNK 1285 (len 26) ##########
+OcclusionEnabled
+@@@
+
+
+########## PROP CHUNK 1286 (len 33) ##########
+RespectFilteringEnabled
+@@@
+
+
+########## PROP CHUNK 1287 (len 23) ##########
+ReverbEnabled
+@@@
+
+
+########## PROP CHUNK 1288 (len 25) ##########
+RolloffScale
+@@@
+
+
+########## PROP CHUNK 1289 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1290 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1291 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1292 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1293 (len 28) ##########
+VolumetricAudio
+@@@
+
+
+########## PROP CHUNK 1294 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1295 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1296 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1297 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1298 (len 19) ##########
+MeshId
+@@@
+
+
+########## PROP CHUNK 1299 (len 21) ##########
+MeshType
+@@@
+
+
+########## PROP CHUNK 1300 (len 21) ##########
+Name
+@@@
+Mesh
+@@@
+
+
+########## PROP CHUNK 1301 (len 27) ##########
+Offset
+@@@
+
+
+########## PROP CHUNK 1302 (len 26) ##########
+Scale
+@@@
+
+
+########## PROP CHUNK 1303 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1304 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1305 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1306 (len 22) ##########
+TextureId
+@@@
+
+
+########## PROP CHUNK 1307 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1308 (len 32) ##########
+VertexColor
+@@@
+
+
+########## PROP CHUNK 1309 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1310 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1311 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1312 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1313 (len 40) ##########
+Name
+@@@
+StarterCharacterScripts
+@@@
+
+
+########## PROP CHUNK 1314 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1315 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1316 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1317 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1318 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1319 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1320 (len 45) ##########
+ClipsDescendantsSupportsRotation
+@@@
+
+
+########## PROP CHUNK 1321 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1322 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1323 (len 27) ##########
+Name
+@@@
+StarterGui
+@@@
+
+
+########## PROP CHUNK 1324 (len 31) ##########
+ResetPlayerGuiOnSpawn
+@@@
+
+
+########## PROP CHUNK 1325 (len 27) ##########
+RtlTextSupport
+@@@
+
+
+########## PROP CHUNK 1326 (len 30) ##########
+ScreenOrientation
+@@@
+
+
+########## PROP CHUNK 1327 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1328 (len 28) ##########
+ShowDevelopmentGui
+@@@
+
+
+########## PROP CHUNK 1329 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1330 (len 36) ##########
+StudioDefaultStyleSheet
+@@@
+
+
+########## PROP CHUNK 1331 (len 63) ##########
+StudioInsertWidgetLayerCollectorAutoLinkStyleSheet
+@@@
+
+
+########## PROP CHUNK 1332 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1333 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1334 (len 30) ##########
+VirtualCursorMode
+@@@
+
+
+########## PROP CHUNK 1335 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1336 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1337 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1338 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1339 (len 28) ##########
+Name
+@@@
+StarterPack
+@@@
+
+
+########## PROP CHUNK 1340 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1341 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1342 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1343 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1344 (len 31) ##########
+AllowCustomAnimations
+@@@
+
+
+########## PROP CHUNK 1345 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1346 (len 25) ##########
+AutoJumpEnabled
+@@@
+
+
+########## PROP CHUNK 1347 (len 49) ##########
+AvatarJointUpgrade_SerializedRollout
+@@@
+
+
+########## PROP CHUNK 1348 (len 34) ##########
+CameraMaxZoomDistance
+@@@
+
+
+########## PROP CHUNK 1349 (len 34) ##########
+CameraMinZoomDistance
+@@@
+
+
+########## PROP CHUNK 1350 (len 23) ##########
+CameraMode
+@@@
+
+
+########## PROP CHUNK 1351 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1352 (len 37) ##########
+CharacterBreakJointsOnDeath
+@@@
+
+
+########## PROP CHUNK 1353 (len 32) ##########
+CharacterJumpHeight
+@@@
+
+
+########## PROP CHUNK 1354 (len 31) ##########
+CharacterJumpPower
+@@@
+
+
+########## PROP CHUNK 1355 (len 35) ##########
+CharacterMaxSlopeAngle
+@@@
+
+
+########## PROP CHUNK 1356 (len 31) ##########
+CharacterUseJumpPower
+@@@
+
+
+########## PROP CHUNK 1357 (len 31) ##########
+CharacterWalkSpeed
+@@@
+
+
+########## PROP CHUNK 1358 (len 22) ##########
+ClassicDeath
+@@@
+
+
+########## PROP CHUNK 1359 (len 35) ##########
+CreateDefaultPlayerModule
+@@@
+
+
+########## PROP CHUNK 1360 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1361 (len 35) ##########
+DevCameraOcclusionMode
+@@@
+
+
+########## PROP CHUNK 1362 (len 42) ##########
+DevComputerCameraMovementMode
+@@@
+
+
+########## PROP CHUNK 1363 (len 36) ##########
+DevComputerMovementMode
+@@@
+
+
+########## PROP CHUNK 1364 (len 39) ##########
+DevTouchCameraMovementMode
+@@@
+
+
+########## PROP CHUNK 1365 (len 33) ##########
+DevTouchMovementMode
+@@@
+
+
+########## PROP CHUNK 1366 (len 31) ##########
+EnableDynamicHeads
+@@@
+
+
+########## PROP CHUNK 1367 (len 31) ##########
+EnableMouseLockOption
+@@@
+
+
+########## PROP CHUNK 1368 (len 31) ##########
+GameSettingsAvatar
+@@@
+
+
+########## PROP CHUNK 1369 (len 37) ##########
+GameSettingsR15Collision
+@@@
+
+
+########## PROP CHUNK 1370 (len 34) ##########
+HealthDisplayDistance
+@@@
+
+
+########## PROP CHUNK 1371 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1372 (len 33) ##########
+LoadCharacterAppearance
+@@@
+
+
+########## PROP CHUNK 1373 (len 41) ##########
+LoadCharacterLayeredClothing
+@@@
+
+
+########## PROP CHUNK 1374 (len 35) ##########
+LuaCharacterController
+@@@
+
+
+########## PROP CHUNK 1375 (len 30) ##########
+Name
+@@@
+StarterPlayer
+@@@
+
+
+########## PROP CHUNK 1376 (len 32) ##########
+NameDisplayDistance
+@@@
+
+
+########## PROP CHUNK 1377 (len 29) ##########
+PlaceAvatarRules
+@@@
+
+
+########## PROP CHUNK 1378 (len 31) ##########
+PlayerModuleStatus
+@@@
+
+
+########## PROP CHUNK 1379 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1380 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1381 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1382 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1383 (len 39) ##########
+UseImprovedCharacterEvents
+@@@
+
+
+########## PROP CHUNK 1384 (len 27) ##########
+UserEmotesEnabled
+@@@
+
+
+########## PROP CHUNK 1385 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1386 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1387 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1388 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1389 (len 37) ##########
+Name
+@@@
+StarterPlayerScripts
+@@@
+
+
+########## PROP CHUNK 1390 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1391 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1392 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1393 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1394 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1395 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1396 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1397 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1398 (len 30) ##########
+Name
+@@@
+InsertionHash
+@@@
+
+
+########## PROP CHUNK 1399 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1400 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1401 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1402 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1403 (len 56) ##########
+Value
+@@@
+{FD5CF8B9-E683-4774-BCAF-84C305CF1766}
+@@@
+
+
+########## PROP CHUNK 1404 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1405 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1406 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1407 (len 43) ##########
+EnableScriptCollabByDefaultOnLoad
+@@@
+
+
+########## PROP CHUNK 1408 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1409 (len 27) ##########
+Name
+@@@
+StudioData
+@@@
+
+
+########## PROP CHUNK 1410 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1411 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1412 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1413 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1414 (len 26) ##########
+AlphaMode
+@@@
+
+
+########## PROP CHUNK 1415 (len 36) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1416 (len 37) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1417 (len 38) ##########
+Color
+@@@
+
+
+########## PROP CHUNK 1418 (len 81) ##########
+ColorMap
+@@@
+rbxassetid://138227402648003
+@@@
+rbxassetid://138227402648003
+@@@
+
+
+########## PROP CHUNK 1419 (len 30) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1420 (len 48) ##########
+EmissiveMaskContent"
+@@@
+
+
+########## PROP CHUNK 1421 (len 33) ##########
+EmissiveStrength
+@@@
+
+
+########## PROP CHUNK 1422 (len 45) ##########
+EmissiveTint
+@@@
+
+
+########## PROP CHUNK 1423 (len 50) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1424 (len 83) ##########
+MetalnessMap
+@@@
+rbxassetid://93811143783862
+@@@
+rbxassetid://93811143783862
+@@@
+
+
+########## PROP CHUNK 1425 (len 55) ##########
+Name
+@@@
+SurfaceAppearance
+@@@
+SurfaceAppearance
+@@@
+
+
+########## PROP CHUNK 1426 (len 80) ##########
+NormalMap
+@@@
+rbxassetid://70581068841849
+@@@
+rbxassetid://70581068841849
+@@@
+
+
+########## PROP CHUNK 1427 (len 29) ##########
+ResampleMode
+@@@
+
+
+########## PROP CHUNK 1428 (len 85) ##########
+RoughnessMap
+@@@
+rbxassetid://116321852341196
+@@@
+rbxassetid://116321852341196
+@@@
+
+
+########## PROP CHUNK 1429 (len 36) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1430 (len 38) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1431 (len 28) ##########
+SurfaceSlot
+@@@
+
+
+########## PROP CHUNK 1432 (len 21) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1433 (len 82) ##########
+TexturePack
+@@@
+rbxassetid://83394421768644
+@@@
+rbxassetid://83394421768644
+@@@
+
+
+########## PROP CHUNK 1434 (len 49) ##########
+UniqueId
+@@@
+	c[
+
+
+@@@
+≈]6å
+@@@
+m≠&ø
+@@@
+
+
+########## PROP CHUNK 1435 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1436 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1437 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1438 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1439 (len 22) ##########
+Name
+@@@
+Teams
+@@@
+
+
+########## PROP CHUNK 1440 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1441 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1442 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1443 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1444 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1445 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1446 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1447 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1448 (len 33) ##########
+Name
+@@@
+Teleport Service
+@@@
+
+
+########## PROP CHUNK 1449 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1450 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1451 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1452 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1453 (len 30) ##########
+AcquisitionMethod
+@@@
+
+
+########## PROP CHUNK 1454 (len 18) ##########
+Anchored
+@@@
+
+
+########## PROP CHUNK 1455 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1456 (len 25) ##########
+AudioCanCollide
+@@@
+
+
+########## PROP CHUNK 1457 (len 23) ##########
+BackParamA
+@@@
+
+
+########## PROP CHUNK 1458 (len 23) ##########
+BackParamB
+@@@
+
+
+########## PROP CHUNK 1459 (len 24) ##########
+BackSurface
+@@@
+
+
+########## PROP CHUNK 1460 (len 29) ##########
+BackSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1461 (len 25) ##########
+BottomParamA
+@@@
+
+
+########## PROP CHUNK 1462 (len 25) ##########
+BottomParamB
+@@@
+
+
+########## PROP CHUNK 1463 (len 26) ##########
+BottomSurface
+@@@
+
+
+########## PROP CHUNK 1464 (len 31) ##########
+BottomSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1465 (len 28) ##########
+CFrame
+@@@
+
+
+########## PROP CHUNK 1466 (len 20) ##########
+CanCollide
+@@@
+
+
+########## PROP CHUNK 1467 (len 18) ##########
+CanQuery
+@@@
+
+
+########## PROP CHUNK 1468 (len 18) ##########
+CanTouch
+@@@
+
+
+########## PROP CHUNK 1469 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1470 (len 20) ##########
+CastShadow
+@@@
+
+
+########## PROP CHUNK 1471 (len 34) ##########
+CollisionGroup
+@@@
+Default
+@@@
+
+
+########## PROP CHUNK 1472 (len 29) ##########
+CollisionGroupId
+@@@
+
+
+########## PROP CHUNK 1473 (len 23) ##########
+Color3uint8
+@@@
+
+
+########## PROP CHUNK 1474 (len 34) ##########
+CustomPhysicalProperties
+@@@
+
+
+########## PROP CHUNK 1475 (len 20) ##########
+Decoration
+@@@
+
+
+########## PROP CHUNK 1476 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1477 (len 27) ##########
+EnableFluidForces
+@@@
+
+
+########## PROP CHUNK 1478 (len 24) ##########
+FrontParamA
+@@@
+
+
+########## PROP CHUNK 1479 (len 24) ##########
+FrontParamB
+@@@
+
+
+########## PROP CHUNK 1480 (len 25) ##########
+FrontSurface
+@@@
+
+
+########## PROP CHUNK 1481 (len 30) ##########
+FrontSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1482 (len 24) ##########
+GrassLength
+@@@
+~fff
+@@@
+
+
+########## PROP CHUNK 1483 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1484 (len 23) ##########
+LeftParamA
+@@@
+
+
+########## PROP CHUNK 1485 (len 23) ##########
+LeftParamB
+@@@
+
+
+########## PROP CHUNK 1486 (len 24) ##########
+LeftSurface
+@@@
+
+
+########## PROP CHUNK 1487 (len 29) ##########
+LeftSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1488 (len 16) ##########
+Locked
+@@@
+
+
+########## PROP CHUNK 1489 (len 18) ##########
+Massless
+@@@
+
+
+########## PROP CHUNK 1490 (len 21) ##########
+Material
+@@@
+
+
+########## PROP CHUNK 1491 (len 96) ##########
+MaterialColors
+@@@
+o~>XYVòòòäaI
+@@@
+Àß¨îlcdf
+@@@
+|_ypbKJJåÇh
+@@@
+CPTTÜÜv
+@@@
+ﬂjÜ@
+@@@
+
+
+########## PROP CHUNK 1492 (len 38) ##########
+MaterialVariantSerialized
+@@@
+
+
+########## PROP CHUNK 1493 (len 22) ##########
+Materials
+@@@
+
+
+########## PROP CHUNK 1494 (len 24) ##########
+Name
+@@@
+Terrain
+@@@
+
+
+########## PROP CHUNK 1495 (len 38) ##########
+PhysicsGrid
+@@@
+
+
+########## PROP CHUNK 1496 (len 33) ##########
+PivotOffset
+@@@
+
+
+########## PROP CHUNK 1497 (len 24) ##########
+Reflectance
+@@@
+
+
+########## PROP CHUNK 1498 (len 24) ##########
+RightParamA
+@@@
+
+
+########## PROP CHUNK 1499 (len 24) ##########
+RightParamB
+@@@
+
+
+########## PROP CHUNK 1500 (len 25) ##########
+RightSurface
+@@@
+
+
+########## PROP CHUNK 1501 (len 30) ##########
+RightSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1502 (len 25) ##########
+RootPriority
+@@@
+
+
+########## PROP CHUNK 1503 (len 32) ##########
+RotVelocity
+@@@
+
+
+########## PROP CHUNK 1504 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1505 (len 25) ##########
+SmoothGrid
+@@@
+
+
+########## PROP CHUNK 1506 (len 30) ##########
+SmoothVoxelsUpgraded
+@@@
+
+
+########## PROP CHUNK 1507 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1508 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1509 (len 22) ##########
+TopParamA
+@@@
+
+
+########## PROP CHUNK 1510 (len 22) ##########
+TopParamB
+@@@
+
+
+########## PROP CHUNK 1511 (len 23) ##########
+TopSurface
+@@@
+
+
+########## PROP CHUNK 1512 (len 28) ##########
+TopSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1513 (len 25) ##########
+Transparency
+@@@
+
+
+########## PROP CHUNK 1514 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1515 (len 29) ##########
+Velocity
+@@@
+
+
+########## PROP CHUNK 1516 (len 42) ##########
+VoxelGridAssetContentMap#
+@@@
+
+
+########## PROP CHUNK 1517 (len 31) ##########
+WaterColor
+@@@
+zÅÅÑ}QQR}qqr
+@@@
+
+
+########## PROP CHUNK 1518 (len 29) ##########
+WaterReflectance
+@@@
+
+
+########## PROP CHUNK 1519 (len 30) ##########
+WaterTransparency
+@@@
+}334
+@@@
+
+
+########## PROP CHUNK 1520 (len 26) ##########
+WaterWaveSize
+@@@
+|334
+@@@
+
+
+########## PROP CHUNK 1521 (len 27) ##########
+WaterWaveSpeed
+@@@
+
+
+########## PROP CHUNK 1522 (len 25) ##########
+size
+@@@
+
+
+########## PROP CHUNK 1523 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1524 (len 18) ##########
+AutoRuns
+@@@
+
+
+########## PROP CHUNK 1525 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1526 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1527 (len 24) ##########
+Description
+@@@
+
+
+########## PROP CHUNK 1528 (len 30) ##########
+ExecuteWithStudioRun
+@@@
+
+
+########## PROP CHUNK 1529 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1530 (len 41) ##########
+IsPhysicsEnvironmentalThrottled
+@@@
+
+
+########## PROP CHUNK 1531 (len 24) ##########
+IsSleepAllowed
+@@@
+
+
+########## PROP CHUNK 1532 (len 28) ##########
+Name
+@@@
+TestService
+@@@
+
+
+########## PROP CHUNK 1533 (len 28) ##########
+NumberOfPlayers
+@@@
+
+
+########## PROP CHUNK 1534 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1535 (len 35) ##########
+SimulateSecondsLag
+@@@
+
+
+########## PROP CHUNK 1536 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1537 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1538 (len 35) ##########
+ThrottlePhysicsToRealtime
+@@@
+
+
+########## PROP CHUNK 1539 (len 24) ##########
+Timeout
+@@@
+
+
+########## PROP CHUNK 1540 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1541 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1542 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1543 (len 34) ##########
+ChatTranslationFTUXShown
+@@@
+
+
+########## PROP CHUNK 1544 (len 38) ##########
+ChatTranslationToggleEnabled
+@@@
+
+
+########## PROP CHUNK 1545 (len 24) ##########
+ChatVersion
+@@@
+
+
+########## PROP CHUNK 1546 (len 31) ##########
+CreateDefaultCommands
+@@@
+
+
+########## PROP CHUNK 1547 (len 35) ##########
+CreateDefaultTextChannels
+@@@
+
+
+########## PROP CHUNK 1548 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1549 (len 34) ##########
+HasSeenDeprecationDialog
+@@@
+
+
+########## PROP CHUNK 1550 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1551 (len 30) ##########
+IsLegacyChatDisabled
+@@@
+
+
+########## PROP CHUNK 1552 (len 32) ##########
+Name
+@@@
+TextChatService
+@@@
+
+
+########## PROP CHUNK 1553 (len 35) ##########
+PlatformIntegratedChat
+@@@
+
+
+########## PROP CHUNK 1554 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1555 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1556 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1557 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1558 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1559 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1560 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1561 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1562 (len 25) ##########
+Name
+@@@
+Instance
+@@@
+
+
+########## PROP CHUNK 1563 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1564 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1565 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1566 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1567 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1568 (len 22) ##########
+CanBeDropped
+@@@
+
+
+########## PROP CHUNK 1569 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1570 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1571 (len 17) ##########
+Enabled
+@@@
+
+
+########## PROP CHUNK 1572 (len 26) ##########
+Grip
+@@@
+
+
+########## PROP CHUNK 1573 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1574 (len 26) ##########
+LevelOfDetail
+@@@
+
+
+########## PROP CHUNK 1575 (len 30) ##########
+ManualActivationOnly
+@@@
+
+
+########## PROP CHUNK 1576 (len 37) ##########
+ModelMeshCFrame
+@@@
+
+
+########## PROP CHUNK 1577 (len 26) ##########
+ModelMeshData
+@@@
+
+
+########## PROP CHUNK 1578 (len 34) ##########
+ModelMeshSize
+@@@
+
+
+########## PROP CHUNK 1579 (len 31) ##########
+ModelStreamingMode
+@@@
+
+
+########## PROP CHUNK 1580 (len 33) ##########
+Name
+@@@
+palhinha inicial
+@@@
+
+
+########## PROP CHUNK 1581 (len 29) ##########
+NeedsPivotMigration
+@@@
+
+
+########## PROP CHUNK 1582 (len 24) ##########
+PrimaryPart
+@@@
+
+
+########## PROP CHUNK 1583 (len 24) ##########
+RequiresHandle
+@@@
+
+
+########## PROP CHUNK 1584 (len 24) ##########
+ScaleFactor
+@@@
+
+
+########## PROP CHUNK 1585 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1586 (len 21) ##########
+SlimHash
+@@@
+
+
+########## PROP CHUNK 1587 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1588 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1589 (len 22) ##########
+TextureId
+@@@
+
+
+########## PROP CHUNK 1590 (len 20) ##########
+ToolTip
+@@@
+
+
+########## PROP CHUNK 1591 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1592 (len 39) ##########
+WorldPivotData
+@@@
+
+
+########## PROP CHUNK 1593 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1594 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1595 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1596 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1597 (len 34) ##########
+Name
+@@@
+TouchInputService
+@@@
+
+
+########## PROP CHUNK 1598 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1599 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1600 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1601 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1602 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1603 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1604 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1605 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1606 (len 29) ##########
+Name
+@@@
+TweenService
+@@@
+
+
+########## PROP CHUNK 1607 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1608 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1609 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1610 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1611 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1612 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1613 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1614 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1615 (len 33) ##########
+Name
+@@@
+UGCAvatarService
+@@@
+
+
+########## PROP CHUNK 1616 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1617 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1618 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1619 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1620 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1621 (len 33) ##########
+BottomLeftRadius
+@@@
+
+
+########## PROP CHUNK 1622 (len 34) ##########
+BottomRightRadius
+@@@
+
+
+########## PROP CHUNK 1623 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1624 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1625 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1626 (len 25) ##########
+Name
+@@@
+UICorner
+@@@
+
+
+########## PROP CHUNK 1627 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1628 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1629 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1630 (len 30) ##########
+TopLeftRadius
+@@@
+
+
+########## PROP CHUNK 1631 (len 31) ##########
+TopRightRadius
+@@@
+
+
+########## PROP CHUNK 1632 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1633 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1634 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1635 (len 58) ##########
+Color
+@@@
+
+
+########## PROP CHUNK 1636 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1637 (len 17) ##########
+Enabled
+@@@
+
+
+########## PROP CHUNK 1638 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1639 (len 27) ##########
+Name
+@@@
+UIGradient
+@@@
+
+
+########## PROP CHUNK 1640 (len 23) ##########
+Offset
+@@@
+
+
+########## PROP CHUNK 1641 (len 21) ##########
+Rotation
+@@@
+
+
+########## PROP CHUNK 1642 (len 18) ##########
+Scale
+@@@
+
+
+########## PROP CHUNK 1643 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1644 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1645 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1646 (len 21) ##########
+TileMode
+@@@
+
+
+########## PROP CHUNK 1647 (len 49) ##########
+Transparency
+@@@
+
+
+########## PROP CHUNK 1648 (len 17) ##########
+Type
+@@@
+
+
+########## PROP CHUNK 1649 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1650 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1651 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1652 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1653 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1654 (len 26) ##########
+Name
+@@@
+UIPadding
+@@@
+
+
+########## PROP CHUNK 1655 (len 30) ##########
+PaddingBottom
+@@@
+
+
+########## PROP CHUNK 1656 (len 28) ##########
+PaddingLeft
+@@@
+
+
+########## PROP CHUNK 1657 (len 29) ##########
+PaddingRight
+@@@
+
+
+########## PROP CHUNK 1658 (len 27) ##########
+PaddingTop
+@@@
+
+
+########## PROP CHUNK 1659 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1660 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1661 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1662 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1663 (len 25) ##########
+AeroMeshData
+@@@
+
+
+########## PROP CHUNK 1664 (len 18) ##########
+Anchored
+@@@
+
+
+########## PROP CHUNK 1665 (len 62) ##########
+AssetId
+@@@
+http://www.roblox.com//asset/?id=258508063
+@@@
+
+
+########## PROP CHUNK 1666 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1667 (len 25) ##########
+AudioCanCollide
+@@@
+
+
+########## PROP CHUNK 1668 (len 23) ##########
+BackParamA
+@@@
+
+
+########## PROP CHUNK 1669 (len 23) ##########
+BackParamB
+@@@
+
+
+########## PROP CHUNK 1670 (len 24) ##########
+BackSurface
+@@@
+
+
+########## PROP CHUNK 1671 (len 29) ##########
+BackSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1672 (len 25) ##########
+BottomParamA
+@@@
+
+
+########## PROP CHUNK 1673 (len 25) ##########
+BottomParamB
+@@@
+
+
+########## PROP CHUNK 1674 (len 26) ##########
+BottomSurface
+@@@
+
+
+########## PROP CHUNK 1675 (len 31) ##########
+BottomSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1676 (len 64) ##########
+CFrame
+@@@
+^Élø
+@@@
+√æ^Él?n∞è≤
+@@@
+d1o∞è≤
+@@@
+u0sÅ
+@@@
+‚X8Å
+@@@
+
+
+########## PROP CHUNK 1677 (len 20) ##########
+CanCollide
+@@@
+
+
+########## PROP CHUNK 1678 (len 18) ##########
+CanQuery
+@@@
+
+
+########## PROP CHUNK 1679 (len 18) ##########
+CanTouch
+@@@
+
+
+########## PROP CHUNK 1680 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1681 (len 20) ##########
+CastShadow
+@@@
+
+
+########## PROP CHUNK 1682 (len 22) ##########
+ChildData
+@@@
+
+
+########## PROP CHUNK 1683 (len 23) ##########
+ChildData2
+@@@
+
+
+########## PROP CHUNK 1684 (len 34) ##########
+CollisionGroup
+@@@
+Default
+@@@
+
+
+########## PROP CHUNK 1685 (len 29) ##########
+CollisionGroupId
+@@@
+
+
+########## PROP CHUNK 1686 (len 23) ##########
+Color3uint8
+@@@
+
+
+########## PROP CHUNK 1687 (len 27) ##########
+ComponentIndex
+@@@
+
+
+########## PROP CHUNK 1688 (len 34) ##########
+CustomPhysicalProperties
+@@@
+
+
+########## PROP CHUNK 1689 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1690 (len 27) ##########
+EnableFluidForces
+@@@
+
+
+########## PROP CHUNK 1691 (len 34) ##########
+FluidFidelityInternal
+@@@
+
+
+########## PROP CHUNK 1692 (len 23) ##########
+FormFactor
+@@@
+
+
+########## PROP CHUNK 1693 (len 24) ##########
+FrontParamA
+@@@
+
+
+########## PROP CHUNK 1694 (len 24) ##########
+FrontParamB
+@@@
+
+
+########## PROP CHUNK 1695 (len 25) ##########
+FrontSurface
+@@@
+
+
+########## PROP CHUNK 1696 (len 30) ##########
+FrontSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1697 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1698 (len 25) ##########
+InertiaMigrated
+@@@
+
+
+########## PROP CHUNK 1699 (len 32) ##########
+InitialSize
+@@@
+
+
+########## PROP CHUNK 1700 (len 23) ##########
+LeftParamA
+@@@
+
+
+########## PROP CHUNK 1701 (len 23) ##########
+LeftParamB
+@@@
+
+
+########## PROP CHUNK 1702 (len 24) ##########
+LeftSurface
+@@@
+
+
+########## PROP CHUNK 1703 (len 29) ##########
+LeftSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1704 (len 16) ##########
+Locked
+@@@
+
+
+########## PROP CHUNK 1705 (len 18) ##########
+Massless
+@@@
+
+
+########## PROP CHUNK 1706 (len 21) ##########
+Material
+@@@
+
+
+########## PROP CHUNK 1707 (len 38) ##########
+MaterialVariantSerialized
+@@@
+
+
+########## PROP CHUNK 1708 (len 21) ##########
+MeshData
+@@@
+
+
+########## PROP CHUNK 1709 (len 22) ##########
+MeshData2
+@@@
+
+
+########## PROP CHUNK 1710 (len 23) ##########
+Name
+@@@
+Handle
+@@@
+
+
+########## PROP CHUNK 1711 (len 21) ##########
+OffCentered
+@@@
+
+
+########## PROP CHUNK 1712 (len 31) ##########
+PhysicalConfigData
+@@@
+
+
+########## PROP CHUNK 1713 (len 24) ##########
+PhysicsData
+@@@
+
+
+########## PROP CHUNK 1714 (len 33) ##########
+PivotOffset
+@@@
+
+
+########## PROP CHUNK 1715 (len 24) ##########
+Reflectance
+@@@
+
+
+########## PROP CHUNK 1716 (len 27) ##########
+RenderFidelity
+@@@
+
+
+########## PROP CHUNK 1717 (len 24) ##########
+RightParamA
+@@@
+
+
+########## PROP CHUNK 1718 (len 24) ##########
+RightParamB
+@@@
+
+
+########## PROP CHUNK 1719 (len 25) ##########
+RightSurface
+@@@
+
+
+########## PROP CHUNK 1720 (len 30) ##########
+RightSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1721 (len 25) ##########
+RootPriority
+@@@
+
+
+########## PROP CHUNK 1722 (len 32) ##########
+RotVelocity
+@@@
+
+
+########## PROP CHUNK 1723 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1724 (len 27) ##########
+SmoothingAngle
+@@@
+
+
+########## PROP CHUNK 1725 (len 28) ##########
+SolidMeshHolder
+@@@
+
+
+########## PROP CHUNK 1726 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1727 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1728 (len 22) ##########
+TopParamA
+@@@
+
+
+########## PROP CHUNK 1729 (len 22) ##########
+TopParamB
+@@@
+
+
+########## PROP CHUNK 1730 (len 23) ##########
+TopSurface
+@@@
+
+
+########## PROP CHUNK 1731 (len 28) ##########
+TopSurfaceInput
+@@@
+
+
+########## PROP CHUNK 1732 (len 25) ##########
+Transparency
+@@@
+
+
+########## PROP CHUNK 1733 (len 26) ##########
+TriangleCount
+@@@
+
+
+########## PROP CHUNK 1734 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1735 (len 33) ##########
+UnscaledCofm
+@@@
+Xpºù
+@@@
+
+
+########## PROP CHUNK 1736 (len 44) ##########
+UnscaledVolInertiaDiags
+@@@
+‘Ñc™&áÉ™
+@@@
+
+
+########## PROP CHUNK 1737 (len 47) ##########
+UnscaledVolInertiaOffDiags
+@@@
+H®wAPïzi
+@@@
+
+
+########## PROP CHUNK 1738 (len 27) ##########
+UnscaledVolume
+@@@
+
+
+########## PROP CHUNK 1739 (len 22) ##########
+UsePartColor
+@@@
+
+
+########## PROP CHUNK 1740 (len 29) ##########
+Velocity
+@@@
+
+
+########## PROP CHUNK 1741 (len 25) ##########
+size
+@@@
+}fff~ûffzÆ
+@@@
+
+
+########## PROP CHUNK 1742 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1743 (len 29) ##########
+AutomaticScaling
+@@@
+
+
+########## PROP CHUNK 1744 (len 24) ##########
+AvatarGestures
+@@@
+
+
+########## PROP CHUNK 1745 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1746 (len 29) ##########
+ControllerModels
+@@@
+
+
+########## PROP CHUNK 1747 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1748 (len 32) ##########
+FadeOutViewOnCollision
+@@@
+
+
+########## PROP CHUNK 1749 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1750 (len 25) ##########
+LaserPointer
+@@@
+
+
+########## PROP CHUNK 1751 (len 26) ##########
+Name
+@@@
+VRService
+@@@
+
+
+########## PROP CHUNK 1752 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1753 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1754 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1755 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1756 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1757 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1758 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1759 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1760 (len 36) ##########
+Name
+@@@
+VideoCaptureService
+@@@
+
+
+########## PROP CHUNK 1761 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1762 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1763 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1764 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1765 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1766 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1767 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1768 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1769 (len 29) ##########
+Name
+@@@
+VideoService
+@@@
+
+
+########## PROP CHUNK 1770 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1771 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1772 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1773 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1774 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1775 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1776 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1777 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1778 (len 36) ##########
+Name
+@@@
+VirtualInputManager
+@@@
+
+
+########## PROP CHUNK 1779 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1780 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1781 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1782 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1783 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1784 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1785 (len 39) ##########
+DefaultDistanceAttenuation
+@@@
+
+
+########## PROP CHUNK 1786 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1787 (len 28) ##########
+EnableDefaultVoice
+@@@
+
+
+########## PROP CHUNK 1788 (len 38) ##########
+EnableVoiceVolumeControls
+@@@
+
+
+########## PROP CHUNK 1789 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1790 (len 33) ##########
+Name
+@@@
+VoiceChatService
+@@@
+
+
+########## PROP CHUNK 1791 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1792 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1793 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1794 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1795 (len 24) ##########
+UseAudioApi
+@@@
+
+
+########## PROP CHUNK 1796 (len 23) ##########
+AirDensity
+@@@
+u:í§
+@@@
+
+
+########## PROP CHUNK 1797 (len 35) ##########
+AirTurbulenceIntensity
+@@@
+
+
+########## PROP CHUNK 1798 (len 30) ##########
+AllowThirdPartySales
+@@@
+
+
+########## PROP CHUNK 1799 (len 32) ##########
+AttributesSerialize
+@@@
+
+
+########## PROP CHUNK 1800 (len 26) ##########
+AuthorityMode
+@@@
+
+
+########## PROP CHUNK 1801 (len 22) ##########
+AutoSimulate
+@@@
+
+
+########## PROP CHUNK 1802 (len 34) ##########
+AvatarUnificationMode
+@@@
+
+
+########## PROP CHUNK 1803 (len 29) ##########
+Capabilities!
+@@@
+
+
+########## PROP CHUNK 1804 (len 37) ##########
+ClientAnimatorThrottling
+@@@
+
+
+########## PROP CHUNK 1805 (len 47) ##########
+CollisionGroupData
+@@@
+Default
+@@@
+
+
+########## PROP CHUNK 1806 (len 26) ##########
+CurrentCamera
+@@@
+
+
+########## PROP CHUNK 1807 (len 29) ##########
+DefinesCapabilities
+@@@
+
+
+########## PROP CHUNK 1808 (len 36) ##########
+DistributedGameTime
+@@@
+
+
+########## PROP CHUNK 1809 (len 30) ##########
+EnableSLIMAvatars
+@@@
+
+
+########## PROP CHUNK 1810 (len 28) ##########
+ExpandedTerrain
+@@@
+
+
+########## PROP CHUNK 1811 (len 28) ##########
+ExplicitAutoJoints
+@@@
+
+
+########## PROP CHUNK 1812 (len 27) ##########
+FallHeightEnabled
+@@@
+
+
+########## PROP CHUNK 1813 (len 37) ##########
+FallenPartsDestroyHeight
+@@@
+
+
+########## PROP CHUNK 1814 (len 24) ##########
+FluidForces
+@@@
+
+
+########## PROP CHUNK 1815 (len 31) ##########
+GlobalWind
+@@@
+
+
+########## PROP CHUNK 1816 (len 20) ##########
+Gravity
+@@@
+
+
+########## PROP CHUNK 1817 (len 37) ##########
+GravityDirection
+@@@
+
+
+########## PROP CHUNK 1818 (len 34) ##########
+HistoryId
+@@@
+
+
+########## PROP CHUNK 1819 (len 39) ##########
+IKControlConstraintSupport
+@@@
+
+
+########## PROP CHUNK 1820 (len 40) ##########
+ImprovedAnimationConstraint
+@@@
+
+
+########## PROP CHUNK 1821 (len 39) ##########
+ImprovedPhysicsReplication
+@@@
+
+
+########## PROP CHUNK 1822 (len 46) ##########
+LayeredClothingCacheOptimizations
+@@@
+
+
+########## PROP CHUNK 1823 (len 26) ##########
+LevelOfDetail
+@@@
+
+
+########## PROP CHUNK 1824 (len 30) ##########
+LuauTypeCheckMode
+@@@
+
+
+########## PROP CHUNK 1825 (len 41) ##########
+MapTVRemoteToGamepadKeycodes
+@@@
+
+
+########## PROP CHUNK 1826 (len 40) ##########
+MeshPartHeadsAndAccessories
+@@@
+
+
+########## PROP CHUNK 1827 (len 41) ##########
+MeshStreamingAndImprovedLods
+@@@
+
+
+########## PROP CHUNK 1828 (len 37) ##########
+ModelMeshCFrame
+@@@
+
+
+########## PROP CHUNK 1829 (len 26) ##########
+ModelMeshData
+@@@
+
+
+########## PROP CHUNK 1830 (len 34) ##########
+ModelMeshSize
+@@@
+
+
+########## PROP CHUNK 1831 (len 35) ##########
+ModelStreamingBehavior
+@@@
+
+
+########## PROP CHUNK 1832 (len 31) ##########
+ModelStreamingMode
+@@@
+
+
+########## PROP CHUNK 1833 (len 26) ##########
+Name
+@@@
+Workspace
+@@@
+
+
+########## PROP CHUNK 1834 (len 29) ##########
+NeedsPivotMigration
+@@@
+
+
+########## PROP CHUNK 1835 (len 38) ##########
+NextGenerationReplication
+@@@
+
+
+########## PROP CHUNK 1836 (len 41) ##########
+PathfindingUseImprovedSearch
+@@@
+
+
+########## PROP CHUNK 1837 (len 34) ##########
+PhysicsSteppingMethod
+@@@
+
+
+########## PROP CHUNK 1838 (len 43) ##########
+PlayerCharacterDestroyBehavior
+@@@
+
+
+########## PROP CHUNK 1839 (len 46) ##########
+PlayerScriptsUseInputActionSystem
+@@@
+
+
+########## PROP CHUNK 1840 (len 36) ##########
+PredictiveStreamingMode
+@@@
+
+
+########## PROP CHUNK 1841 (len 32) ##########
+PrimalPhysicsSolver
+@@@
+
+
+########## PROP CHUNK 1842 (len 24) ##########
+PrimaryPart
+@@@
+
+
+########## PROP CHUNK 1843 (len 37) ##########
+RejectCharacterDeletions
+@@@
+
+
+########## PROP CHUNK 1844 (len 40) ##########
+RenderingCacheOptimizations
+@@@
+
+
+########## PROP CHUNK 1845 (len 44) ##########
+ReplicateInstanceDestroySetting
+@@@
+
+
+########## PROP CHUNK 1846 (len 33) ##########
+ReplicationFrequency
+@@@
+
+
+########## PROP CHUNK 1847 (len 34) ##########
+ReplicationThroughput
+@@@
+
+
+########## PROP CHUNK 1848 (len 24) ##########
+Retargeting
+@@@
+
+
+########## PROP CHUNK 1849 (len 34) ##########
+SandboxedInstanceMode
+@@@
+
+
+########## PROP CHUNK 1850 (len 24) ##########
+ScaleFactor
+@@@
+
+
+########## PROP CHUNK 1851 (len 32) ##########
+SerializedOverrides
+@@@
+
+
+########## PROP CHUNK 1852 (len 28) ##########
+SignalBehavior2
+@@@
+
+
+########## PROP CHUNK 1853 (len 27) ##########
+SimulationRate
+@@@
+
+
+########## PROP CHUNK 1854 (len 21) ##########
+SlimHash
+@@@
+
+
+########## PROP CHUNK 1855 (len 30) ##########
+SourceAssetId
+@@@
+
+
+########## PROP CHUNK 1856 (len 30) ##########
+StreamOutBehavior
+@@@
+
+
+########## PROP CHUNK 1857 (len 33) ##########
+StreamingAdaptiveRadius
+@@@
+
+
+########## PROP CHUNK 1858 (len 26) ##########
+StreamingEnabled
+@@@
+
+
+########## PROP CHUNK 1859 (len 35) ##########
+StreamingIntegrityMode
+@@@
+
+
+########## PROP CHUNK 1860 (len 31) ##########
+StreamingMinRadius
+@@@
+
+
+########## PROP CHUNK 1861 (len 34) ##########
+StreamingTargetRadius
+@@@
+
+
+########## PROP CHUNK 1862 (len 17) ##########
+Tags
+@@@
+
+
+########## PROP CHUNK 1863 (len 27) ##########
+TerrainWeldsFixed
+@@@
+
+
+########## PROP CHUNK 1864 (len 42) ##########
+TouchEventsUseCollisionGroups
+@@@
+
+
+########## PROP CHUNK 1865 (len 35) ##########
+TouchesUseCollisionGroups
+@@@
+
+
+########## PROP CHUNK 1866 (len 33) ##########
+UniqueId
+@@@
+Íjd>ìip'?
+@@@
+
+
+########## PROP CHUNK 1867 (len 31) ##########
+UseFixedSimulation
+@@@
+
+
+########## PROP CHUNK 1868 (len 25) ##########
+UseInputSink
+@@@
+
+
+########## PROP CHUNK 1869 (len 33) ##########
+UseNewLuauTypeSolver
+@@@
+
+
+########## PROP CHUNK 1870 (len 43) ##########
+ValidateEnabledProximityPrompt
+@@@
+
+
+########## PROP CHUNK 1871 (len 17) ##########
+Wind
+@@@
+
+
+########## PROP CHUNK 1872 (len 34) ##########
+WindDirection
+@@@
+
+
+########## PROP CHUNK 1873 (len 39) ##########
+WorldPivotData
+@@@

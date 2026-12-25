@@ -1,0 +1,461 @@
+{
+ "AnimationRigData": [
+  "DummyAnimationRigData",
+  "DummyAnimationRigData"
+ ],
+ "Animator": [
+  "Animator"
+ ],
+ "AssetService": [
+  "AssetService"
+ ],
+ "Attachment": [
+  "RootRigAttachment",
+  "LeftWristRigAttachment",
+  "LeftGripAttachment",
+  "LeftElbowRigAttachment",
+  "LeftWristRigAttachment",
+  "LeftShoulderRigAttachment",
+  "LeftElbowRigAttachment",
+  "LeftShoulderAttachment",
+  "RightWristRigAttachment",
+  "RightGripAttachment",
+  "RightElbowRigAttachment",
+  "RightWristRigAttachment",
+  "RightShoulderRigAttachment",
+  "RightElbowRigAttachment",
+  "RightShoulderAttachment",
+  "WaistRigAttachment",
+  "NeckRigAttachment",
+  "LeftShoulderRigAttachment",
+  "RightShoulderRigAttachment",
+  "BodyFrontAttachment",
+  "BodyBackAttachment",
+  "LeftCollarAttachment",
+  "RightCollarAttachment",
+  "NeckAttachment",
+  "LeftAnkleRigAttachment",
+  "LeftKneeRigAttachment",
+  "LeftAnkleRigAttachment",
+  "LeftHipRigAttachment",
+  "LeftKneeRigAttachment",
+  "RightAnkleRigAttachment",
+  "RightKneeRigAttachment",
+  "RightAnkleRigAttachment",
+  "RightHipRigAttachment",
+  "RightKneeRigAttachment",
+  "RootRigAttachment",
+  "WaistRigAttachment",
+  "LeftHipRigAttachment",
+  "RightHipRigAttachment",
+  "WaistCenterAttachment",
+  "WaistFrontAttachment",
+  "WaistBackAttachment",
+  "FaceCenterAttachment",
+  "FaceFrontAttachment",
+  "HairAttachment",
+  "HatAttachment",
+  "NeckRigAttachment",
+  "BubbleTip"
+ ],
+ "AvatarAbilityRules": [
+  "AvatarAbilityRules"
+ ],
+ "AvatarAccessoryRules": [
+  "AvatarAccessoryRules"
+ ],
+ "AvatarAnimationRules": [
+  "AvatarAnimationRules"
+ ],
+ "AvatarBodyRules": [
+  "AvatarBodyRules"
+ ],
+ "AvatarClothingRules": [
+  "AvatarClothingRules"
+ ],
+ "AvatarCollisionRules": [
+  "AvatarCollisionRules"
+ ],
+ "AvatarRules": [
+  "DefaultAvatarRules"
+ ],
+ "AvatarSettings": [
+  "AvatarSettings"
+ ],
+ "BubbleChatConfiguration": [
+  "BubbleChatConfiguration"
+ ],
+ "CSGDictionaryService": [
+  "CSGDictionaryService"
+ ],
+ "Camera": [
+  "Camera"
+ ],
+ "ChannelTabsConfiguration": [
+  "ChannelTabsConfiguration"
+ ],
+ "Chat": [
+  "Chat"
+ ],
+ "ChatInputBarConfiguration": [
+  "ChatInputBarConfiguration"
+ ],
+ "ChatWindowConfiguration": [
+  "ChatWindowConfiguration"
+ ],
+ "CollectionService": [
+  "CollectionService"
+ ],
+ "ContextActionService": [
+  "ContextActionService"
+ ],
+ "CookiesService": [
+  "CookiesService"
+ ],
+ "Debris": [
+  "Debris"
+ ],
+ "Decal": [
+  "face",
+  "face"
+ ],
+ "Folder": [
+  "PetModels",
+  "Catalog",
+  "Marketplace"
+ ],
+ "GamePassService": [
+  "GamePassService"
+ ],
+ "GuidRegistryService": [
+  "GuidRegistryService"
+ ],
+ "HttpService": [
+  "HttpService"
+ ],
+ "Humanoid": [
+  "Humanoid"
+ ],
+ "ImageLabel": [
+  "ImageLabel"
+ ],
+ "InsertService": [
+  "InsertService"
+ ],
+ "Instance": [
+  "FilteredSelection",
+  "FilteredSelection",
+  "FilteredSelection",
+  "FilteredSelection",
+  "FilteredSelection"
+ ],
+ "Keyframe": [
+  "Keyframe",
+  "Keyframe",
+  "Keyframe",
+  "Keyframe",
+  "Keyframe",
+  "Keyframe",
+  "Keyframe"
+ ],
+ "KeyframeSequence": [
+  "Automatic Save",
+  "Anima\u00e7\u00e3o Palhinha"
+ ],
+ "Lighting": [
+  "Lighting"
+ ],
+ "LocalScript": [
+  "BubbleViewer",
+  "PetClient",
+  "InventoryController",
+  "StreakHUD",
+  "LocalScript"
+ ],
+ "LocalizationService": [
+  "LocalizationService"
+ ],
+ "LodDataService": [
+  "Instance"
+ ],
+ "LuaWebService": [
+  "LuaWebService"
+ ],
+ "MaterialService": [
+  "MaterialService"
+ ],
+ "MeshPart": [
+  "LeftHand",
+  "LeftLowerArm",
+  "LeftUpperArm",
+  "RightHand",
+  "RightLowerArm",
+  "RightUpperArm",
+  "UpperTorso",
+  "LeftFoot",
+  "LeftLowerLeg",
+  "LeftUpperLeg",
+  "RightFoot",
+  "RightLowerLeg",
+  "RightUpperLeg",
+  "LowerTorso",
+  "sample_2026-10-24T235306.764",
+  "sample_2026-10-24T235306.764"
+ ],
+ "Model": [
+  "Dummy",
+  "Bubble Dragon",
+  "Drag\u00e3o Lend\u00e1rio",
+  "Node0",
+  "sample_2026-10-24T235306.764_Node",
+  "RBX_ANIMSAVES",
+  "BACKUP_dragao bolha (original)",
+  "Drag\u00e3o Lend\u00e1rio",
+  "Node0",
+  "sample_2026-10-24T235306.764_Node"
+ ],
+ "ModuleScript": [
+  "PetUtil",
+  "PetConfig",
+  "BubbleFX",
+  "UIStyle",
+  "PrecisionConfig",
+  "PrecisionUI",
+  "BlowConfig",
+  "PlayerData"
+ ],
+ "Motor6D": [
+  "LeftWrist",
+  "LeftElbow",
+  "LeftShoulder",
+  "RightWrist",
+  "RightElbow",
+  "RightShoulder",
+  "Waist",
+  "LeftAnkle",
+  "LeftKnee",
+  "LeftHip",
+  "RightAnkle",
+  "RightKnee",
+  "RightHip",
+  "Root",
+  "Neck"
+ ],
+ "NonReplicatedCSGDictionaryService": [
+  "NonReplicatedCSGDictionaryService"
+ ],
+ "ObjectValue": [
+  "AnimSaves",
+  "Dummy"
+ ],
+ "Packages": [
+  "Packages"
+ ],
+ "Part": [
+  "Baseplate",
+  "HumanoidRootPart",
+  "Head",
+  "Bubble",
+  "Highlight1",
+  "Highlight2",
+  "Part"
+ ],
+ "PermissionsService": [
+  "PermissionsService"
+ ],
+ "PhysicsService": [
+  "PhysicsService"
+ ],
+ "PlayerEmulatorService": [
+  "PlayerEmulatorService"
+ ],
+ "Players": [
+  "Players"
+ ],
+ "PointLight": [
+  "PointLight",
+  "PointLight"
+ ],
+ "Pose": [
+  "HumanoidRootPart",
+  "LowerTorso",
+  "UpperTorso",
+  "LeftUpperArm",
+  "LeftLowerArm",
+  "LeftHand",
+  "Head",
+  "RightUpperArm",
+  "RightLowerArm",
+  "RightHand",
+  "LeftUpperLeg",
+  "LeftLowerLeg",
+  "LeftFoot",
+  "RightUpperLeg",
+  "RightLowerLeg",
+  "RightFoot",
+  "HumanoidRootPart",
+  "LowerTorso",
+  "UpperTorso",
+  "RightUpperArm",
+  "HumanoidRootPart",
+  "LowerTorso",
+  "UpperTorso",
+  "RightUpperArm",
+  "HumanoidRootPart",
+  "LowerTorso",
+  "UpperTorso",
+  "RightUpperArm",
+  "HumanoidRootPart",
+  "LowerTorso",
+  "UpperTorso",
+  "RightUpperArm",
+  "HumanoidRootPart",
+  "LowerTorso",
+  "UpperTorso",
+  "RightUpperArm",
+  "HumanoidRootPart",
+  "LowerTorso",
+  "UpperTorso",
+  "RightUpperArm"
+ ],
+ "ProcessInstancePhysicsService": [
+  "ProcessInstancePhysicsService"
+ ],
+ "ProximityPromptService": [
+  "ProximityPromptService"
+ ],
+ "RemoteEvent": [
+  "EquipPet",
+  "UnequipPet"
+ ],
+ "ReplicatedFirst": [
+  "ReplicatedFirst"
+ ],
+ "ReplicatedStorage": [
+  "ReplicatedStorage"
+ ],
+ "Script": [
+  " ",
+  "Fix",
+  "Welding",
+  "Welding",
+  "Welding",
+  "Debounce",
+  "Debounce",
+  "Debounce",
+  "Fix",
+  " ",
+  "Welding",
+  "MouthGrip",
+  "PetServer"
+ ],
+ "ScriptService": [
+  "Instance"
+ ],
+ "Selection": [
+  "Selection"
+ ],
+ "SerializationService": [
+  "SerializationService"
+ ],
+ "ServerScriptService": [
+  "ServerScriptService"
+ ],
+ "ServerStorage": [
+  "ServerStorage"
+ ],
+ "ServiceVisibilityService": [
+  "ServiceVisibilityService"
+ ],
+ "SoundService": [
+  "SoundService"
+ ],
+ "SpecialMesh": [
+  "Mesh"
+ ],
+ "StarterCharacterScripts": [
+  "StarterCharacterScripts"
+ ],
+ "StarterGui": [
+  "StarterGui"
+ ],
+ "StarterPack": [
+  "StarterPack"
+ ],
+ "StarterPlayer": [
+  "StarterPlayer"
+ ],
+ "StarterPlayerScripts": [
+  "StarterPlayerScripts"
+ ],
+ "StringValue": [
+  "InsertionHash"
+ ],
+ "StudioData": [
+  "StudioData"
+ ],
+ "SurfaceAppearance": [
+  "SurfaceAppearance",
+  "SurfaceAppearance"
+ ],
+ "Teams": [
+  "Teams"
+ ],
+ "TeleportService": [
+  "Teleport Service"
+ ],
+ "Terrain": [
+  "Terrain"
+ ],
+ "TestService": [
+  "TestService"
+ ],
+ "TextChatService": [
+  "TextChatService"
+ ],
+ "TimerService": [
+  "Instance"
+ ],
+ "Tool": [
+  "palhinha inicial"
+ ],
+ "TouchInputService": [
+  "TouchInputService"
+ ],
+ "TweenService": [
+  "TweenService"
+ ],
+ "UGCAvatarService": [
+  "UGCAvatarService"
+ ],
+ "UICorner": [
+  "UICorner"
+ ],
+ "UIGradient": [
+  "UIGradient"
+ ],
+ "UIPadding": [
+  "UIPadding"
+ ],
+ "UnionOperation": [
+  "Handle"
+ ],
+ "VRService": [
+  "VRService"
+ ],
+ "VideoCaptureService": [
+  "VideoCaptureService"
+ ],
+ "VideoService": [
+  "VideoService"
+ ],
+ "VirtualInputManager": [
+  "VirtualInputManager"
+ ],
+ "VoiceChatService": [
+  "VoiceChatService"
+ ],
+ "Workspace": [
+  "Workspace"
+ ]
+}

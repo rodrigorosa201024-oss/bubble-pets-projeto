@@ -1,0 +1,231 @@
+--- 
++++ 
+@@ -4,4 +4,4 @@
+ --      (a bolha começa a crescer no próprio instante em que se premiu)
+---   2) largar: BubbleRelease -> o servidor mede a precisão (posição do marcador
+---      no instante em que se largou) e entrega o prémio de imediato
++--   2) largar: BubbleRelease -> o servidor mede a precisão (posição do
++--      enchimento no instante em que se largou) e entrega o prémio de imediato
+ --   3) se a aba da raridade estiver cheia, o pet fica "pendente" até o jogador trocar ou vender
+@@ -41,2 +41,3 @@
+ local sellEvent = getOrCreate("RemoteEvent", "SellPet")                -- cliente -> servidor: quick sell
++local sellAllEvent = getOrCreate("RemoteEvent", "SellAllPets")          -- cliente -> servidor: vende a categoria ativa
+ local coinEvent = getOrCreate("RemoteEvent", "CoinReward")             -- servidor -> cliente: moedas diretas
+@@ -116,2 +117,27 @@
+ 		PlayerData.addCoins(player, price)
++	end
++end)
++
++sellAllEvent.OnServerEvent:Connect(function(player, rarityName)
++	if typeof(rarityName) ~= "string" then return end
++	if not PetConfig.getRarityInfo(rarityName) then return end
++	if pendingSwap[player] then return end
++	if not allowRequest(player) then return end
++
++	local removedPets = PlayerData.removePetsByRarity(player, rarityName)
++	if #removedPets == 0 then return end
++
++	local total = 0
++	local equippedId = player:GetAttribute("EquippedPetId")
++	for _, pet in ipairs(removedPets) do
++		total += math.max(sellPriceOf(pet.name), 0)
++		if pet.id == equippedId then
++			clearEquipped(player)
++			equippedId = nil
++		end
++	end
++
++	if total > 0 then
++		PlayerData.addCoins(player, total)
++		coinEvent:FireClient(player, total)
+ 	end
+@@ -259,3 +285,3 @@
+ -- ===== Streak (sopros de precisão consecutivos) =====
+--- Cada 5 acertos: a zona encolhe, o marcador acelera e o nível sobe.
++-- Cada 5 acertos: a zona encolhe, o enchimento acelera e o nível sobe.
+ -- Cada 10 acertos: aceleração extra + bónus de raridade nos pets.
+@@ -264,2 +290,10 @@
+ 	return math.min(math.floor(count / BlowConfig.STREAK_STEP), BlowConfig.MAX_TIER)
++end
++
++local function getUpgradeLevel(player, upgradeId)
++	return PlayerData.getUpgradeLevel(player, upgradeId)
++end
++
++local function streakIdleTimeout(player)
++	return BlowConfig.IDLE_TIMEOUT + getUpgradeLevel(player, "StreakPatience") * 2
+ end
+@@ -276,6 +310,7 @@
+ 
+-	player:SetAttribute("StreakWindow", BlowConfig.IDLE_TIMEOUT)
++	local idleTimeout = streakIdleTimeout(player)
++	player:SetAttribute("StreakWindow", idleTimeout)
+ 	player:SetAttribute("StreakGoal", goal)
+ 	player:SetAttribute("StreakTier", s.tier)
+-	player:SetAttribute("StreakExpires", workspace:GetServerTimeNow() + BlowConfig.IDLE_TIMEOUT)
++	player:SetAttribute("StreakExpires", workspace:GetServerTimeNow() + idleTimeout)
+ 	player:SetAttribute("Streak", s.count) -- por último: o HUD atualiza com este
+@@ -301,3 +336,3 @@
+ 	local s = getStreak(player)
+-	if s.count > 0 and now - s.last > BlowConfig.IDLE_TIMEOUT then
++	if s.count > 0 and now - s.last > streakIdleTimeout(player) then
+ 		s.count = 0
+@@ -316,3 +351,3 @@
+ 		for player, s in pairs(streaks) do
+-			if s.count > 0 and now - s.last > BlowConfig.IDLE_TIMEOUT then
++			if s.count > 0 and now - s.last > streakIdleTimeout(player) then
+ 				s.count = 0
+@@ -338,3 +373,4 @@
+ 	pool.left += count
+-	pool.coins += count * value
++	local coinMultiplier = 1 + getUpgradeLevel(player, "CoinBoost") * 0.1
++	pool.coins += math.floor(count * value * coinMultiplier)
+ 	pool.expires = now + BlowConfig.COIN_POOL_LIFETIME
+@@ -369,4 +405,3 @@
+ 
+-local sessions = {} -- [player] = { startedAt, speed, zoneCenter, zoneHalf, petName, rarityName, coins }
+-local lastBlow = {} -- [player] = os.clock() do fim da última bolha
++local sessions = {} -- [player] = { startedAt, speed, zoneCenter, zoneHalf, sinceBefore, petName, rarityName, coins }
+ 
+@@ -397,7 +432,5 @@
+ prepareFunction.OnServerInvoke = function(player)
+-	-- uma bolha de cada vez, com pausa entre bolhas
++	-- uma sessão de cada vez; nenhuma pausa após o release
+ 	local now = os.clock()
+ 	if sessions[player] then return nil end
+-	local last = lastBlow[player]
+-	if last and now - last < BlowConfig.BLOW_COOLDOWN then return nil end
+ 
+@@ -411,3 +444,3 @@
+ 	local s = getStreak(player)
+-	if s.count > 0 and now - s.last > BlowConfig.IDLE_TIMEOUT then
++	if s.count > 0 and now - s.last > streakIdleTimeout(player) then
+ 		s.count = 0
+@@ -422,3 +455,5 @@
+ 
+-	local wantsPet = (since + 1 >= BlowConfig.PET_PITY) or (rng:NextNumber() < BlowConfig.PET_CHANCE)
++	local luckLevel = getUpgradeLevel(player, "Luck")
++	local petChance = math.min(BlowConfig.PET_CHANCE + luckLevel * 0.001, 0.75)
++	local wantsPet = (since + 1 >= BlowConfig.PET_PITY) or (rng:NextNumber() < petChance)
+ 	local petName, rarityName
+@@ -432,3 +467,4 @@
+ 
+-	local speed, zoneHalf = BlowConfig.difficulty(s.count)
++	local perfectZoneLevel = getUpgradeLevel(player, "PerfectZone")
++	local speed, zoneHalf = BlowConfig.difficulty(s.count, { zoneBonus = perfectZoneLevel * 0.008 })
+ 	local zoneCenter = rng:NextNumber(BlowConfig.ZONE_CENTER_MIN, BlowConfig.ZONE_CENTER_MAX)
+@@ -436,3 +472,4 @@
+ 	sessions[player] = {
+-		startedAt = now,
++		startedAt = now, -- os.clock(), usado pelo timeout local do servidor
++		startedServerTime = workspace:GetServerTimeNow(),
+ 		speed = speed,
+@@ -440,5 +477,6 @@
+ 		zoneHalf = zoneHalf,
++		sinceBefore = since, -- devolve o pity se o sopro falhar
+ 		petName = petName,
+ 		rarityName = rarityName,
+-		coins = BlowConfig.BASE_COINS,
++		coins = BlowConfig.BASE_COINS + getUpgradeLevel(player, "CoinBoost"),
+ 	}
+@@ -463,2 +501,3 @@
+ 		visual = visual,
++		startedAt = sessions[player].startedServerTime,
+ 	}
+@@ -467,5 +506,5 @@
+ -- 2) largar: mede a precisão e entrega o prémio.
+--- elapsed = segundos desde o início da sessão, medidos pelo MESMO relógio
+--- que animou o marcador no cliente (portanto bate com o que o jogador viu).
+-local function resolveRelease(player, elapsed)
++-- elapsed usa o relógio de servidor partilhado; o progresso mostrado e a
++-- validação usam o mesmo instante e a mesma curva triangular.
++local function resolveRelease(player, elapsed, rimProgressOffset)
+ 	local session = sessions[player]
+@@ -473,6 +512,5 @@
+ 	sessions[player] = nil
+-	lastBlow[player] = os.clock()
+ 
+ 	-- valores impossíveis (NaN, negativos, no futuro): usa o relógio do servidor
+-	local serverElapsed = os.clock() - session.startedAt
++	local serverElapsed = workspace:GetServerTimeNow() - session.startedServerTime
+ 	if typeof(elapsed) ~= "number"
+@@ -480,3 +518,3 @@
+ 		or elapsed < 0
+-		or elapsed > serverElapsed + 0.35 then
++		or elapsed > serverElapsed + BlowConfig.CLIENT_TIME_TOLERANCE then
+ 		elapsed = serverElapsed
+@@ -484,19 +522,28 @@
+ 
+-	-- qualidade: onde estava o marcador no instante em que largou
++	-- Qualidade: progresso da bolha (a crescer ou a encolher) no instante em que largou.
++	local pos = BlowConfig.fillProgress(elapsed, session.speed)
++
+ 	local quality
+ 	if elapsed < BlowConfig.MIN_HOLD then
+-		quality = "miss" -- largou demasiado depressa
++		-- largou demasiado depressa (toque acidental): cancela sem consequências
++		quality = "cancel"
+ 	else
+-		local pos = BlowConfig.markerPos(math.min(elapsed, BlowConfig.GROW_TIME), session.speed)
+-		local dist = math.abs(pos - session.zoneCenter)
+-		if dist <= session.zoneHalf * BlowConfig.PERFECT_RATIO then
+-			quality = "perfect"
+-		elseif dist <= session.zoneHalf then
+-			quality = "good"
+-		else
+-			quality = "miss"
+-		end
+-	end
+-
+-	-- o prémio nunca se perde: a qualidade mexe no streak e nas moedas
++		-- Usa a mesma classificação e os mesmos limites que desenham os aros.
++		quality = BlowConfig.classifyProgress(pos, session.zoneCenter, session.zoneHalf, rimProgressOffset)
++	end
++
++	if quality == "cancel" then
++		-- bolha demasiado pequena: não dá nem tira nada (o pity não foi gasto)
++		blowsSincePet[player] = session.sinceBefore
++		return { quality = "cancel" }
++	end
++
++	if quality == "miss" then
++		-- rebentou fora da zona: sem prémio nenhum e o streak reinicia
++		blowsSincePet[player] = session.sinceBefore
++		resetStreak(player)
++		return { quality = "miss" }
++	end
++
++	-- "good" / "perfect": entrega o prémio
+ 	local prize = {
+@@ -508,11 +555,6 @@
+ 
+-	if quality == "miss" then
+-		-- largou fora da zona (ou demasiado depressa): o streak reinicia
+-		resetStreak(player)
+-	else
+-		local s = bumpStreak(player, os.clock())
+-		prize.tier = s.tier
+-		if quality == "perfect" then
+-			prize.coins = session.coins * BlowConfig.PERFECT_COIN_MULT
+-		end
++	local s = bumpStreak(player, os.clock())
++	prize.tier = s.tier
++	if quality == "perfect" then
++		prize.coins = session.coins * BlowConfig.PERFECT_COIN_MULT
+ 	end
+@@ -523,4 +565,4 @@
+ 
+-releaseFunction.OnServerInvoke = function(player, elapsed)
+-	return resolveRelease(player, elapsed)
++releaseFunction.OnServerInvoke = function(player, elapsed, rimProgressOffset)
++	return resolveRelease(player, elapsed, rimProgressOffset)
+ end
+@@ -534,3 +576,3 @@
+ 			if os.clock() - session.startedAt > BlowConfig.SESSION_TIMEOUT then
+-				resolveRelease(player, BlowConfig.GROW_TIME)
++				resolveRelease(player, nil)
+ 			end
+@@ -542,3 +584,2 @@
+ 	lastRequest[player] = nil
+-	lastBlow[player] = nil
+ 	sessions[player] = nil

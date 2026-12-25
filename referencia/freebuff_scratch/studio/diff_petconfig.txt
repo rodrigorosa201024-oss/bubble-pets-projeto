@@ -1,0 +1,17 @@
+--- 
++++ 
+@@ -4,8 +4,8 @@
+ PetConfig.Rarities = {
+-	{ name = "Common",    chance = 75, sell = 10,   color = Color3.fromRGB(190, 190, 190) },
+-	{ name = "Uncommon",  chance = 10, sell = 25,   color = Color3.fromRGB(90, 200, 90) },
+-	{ name = "Rare",      chance = 6,  sell = 75,   color = Color3.fromRGB(70, 140, 255) },
+-	{ name = "Epic",      chance = 5,  sell = 250,  color = Color3.fromRGB(170, 90, 255) },
+-	{ name = "Legendary", chance = 3,  sell = 1000, color = Color3.fromRGB(255, 170, 30) },
+-	{ name = "Mythic",    chance = 1,  sell = 5000, color = Color3.fromRGB(255, 70, 110) },
++	{ name = "Common",    chance = 75, sell = 10,   color = Color3.fromRGB(245, 218, 166) },
++	{ name = "Uncommon",  chance = 10, sell = 25,   color = Color3.fromRGB(62, 218, 126) },
++	{ name = "Rare",      chance = 6,  sell = 75,   color = Color3.fromRGB(48, 132, 255) },
++	{ name = "Epic",      chance = 5,  sell = 250,  color = Color3.fromRGB(190, 64, 255) },
++	{ name = "Legendary", chance = 3,  sell = 1000, color = Color3.fromRGB(255, 145, 18) },
++	{ name = "Mythic",    chance = 1,  sell = 5000, color = Color3.fromRGB(255, 42, 91) },
+ }
